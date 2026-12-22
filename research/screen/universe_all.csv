@@ -1,0 +1,2004 @@
+rank,slug,name,ticker,mcap_usd,country,sectors
+1,apple,Apple,AAPL,4986157137920,USA,software|tech|tech-hardware|electronics|artificial-intelligence
+2,alphabet-google,Alphabet (Google),GOOG,3303151763456,USA,software|internet|tech|artificial-intelligence|autonomous-driving
+3,microsoft,Microsoft,MSFT,3290732429312,USA,software|tech|artificial-intelligence|video-games
+4,nvidia,NVIDIA,NVDA,3057794940928,USA,semiconductors|tech|tech-hardware|electronics|artificial-intelligence|autonomous-driving
+5,amazon,Amazon,AMZN,2703069282304,USA,internet|tech|e-commerce|retail
+6,spacex,SpaceX,SPCX,1875545030656,USA,tech|artificial-intelligence|aerospace
+7,saudi-aramco,Saudi Aramco,2222.SR,1731913986391,S. Arabia,oil-gas|energy
+8,tsmc,TSMC,TSM,1683373555712,Taiwan,semiconductors|tech|tech-hardware|manufacturing
+9,meta-platforms,Meta Platforms (Facebook),META,1649056677888,USA,internet|tech|artificial-intelligence
+10,anthropic,Anthropic,ANT,1560288296960,USA,software|tech|artificial-intelligence
+11,broadcom,Broadcom,AVGO,1553052729344,USA,semiconductors|tech
+12,tesla,Tesla,TSLA,1371923152896,USA,tech|artificial-intelligence|electric-vehicles|automakers|manufacturing|autonomous-driving
+13,eli-lilly,Eli Lilly,LLY,1220668030976,USA,pharmaceuticals|biotech
+14,berkshire-hathaway,Berkshire Hathaway,BRK-B,1198526300160,USA,investment
+15,walmart,Walmart,WMT,989096116224,USA,retail
+16,samsung,Samsung,005930.KS,915606604444,S. Korea,semiconductors|tech|tech-hardware|electronics|manufacturing|conglomerate
+17,micron-technology,Micron Technology,MU,818911838208,USA,semiconductors|tech|tech-hardware
+18,jp-morgan-chase,JPMorgan Chase,JPM,809775005696,USA,banks|financial-services
+19,visa,Visa,V,801620623360,USA,financial-services
+20,amd,AMD,AMD,683525537792,USA,semiconductors|tech|tech-hardware|electronics
+21,sk-hynix,SK Hynix,000660.KS,672674850996,S. Korea,semiconductors|tech|tech-hardware
+22,exxon-mobil,Exxon Mobil,XOM,654123728896,USA,oil-gas|energy
+23,johnson-and-johnson,Johnson & Johnson,JNJ,626430312448,USA,pharmaceuticals|biotech
+24,mastercard,Mastercard,MA,577415544832,USA,financial-services
+25,abbvie,AbbVie,ABBV,517266407424,USA,pharmaceuticals|biotech
+26,asml,ASML,ASML,485206228992,Netherlands,semiconductors|tech|tech-hardware
+27,costco,Costco,COST,475081179136,USA,retail
+28,china-construction-bank,China Construction Bank,601939.SS,469326173797,China,banks|financial-services
+29,cisco,Cisco,CSCO,461146161152,USA,tech|networking-hardware|tech-hardware|electronics|telecom-equipment
+30,cxmt,CXMT,688825.SS,442753188346,China,semiconductors|tech|tech-hardware
+31,palantir,Palantir,PLTR,440058347520,USA,software|tech|artificial-intelligence
+32,chevron,Chevron,CVX,409704726528,USA,oil-gas|energy
+33,coca-cola,Coca-Cola,KO,407927881728,USA,beverages
+34,procter-and-gamble,Procter & Gamble,PG,403757793280,USA,consumer-goods
+35,tencent,Tencent,TCEHY,396458370000,China,internet|tech|video-games
+36,agricultural-bank-of-china,Agricultural Bank of China,601288.SS,390989807122,China,banks|financial-services
+37,roche,Roche,RO.SW,375519065911,Switzerland,pharmaceuticals|biotech
+38,palo-alto-networks,Palo Alto Networks,PANW,364638961664,USA,software|tech|it-security|networking-hardware
+39,general-electric,General Electric,GE,349045620736,USA,aerospace|conglomerate
+40,bank-of-china,Bank of China,601988.SS,345489512922,China,banks|financial-services
+41,merck,Merck,MRK,344887853056,USA,pharmaceuticals|biotech
+42,home-depot,Home Depot,HD,344109350912,USA,retail
+43,icbc,ICBC,1398.HK,341464203517,China,banks|financial-services
+44,bank-of-america,Bank of America,BAC,314373537792,USA,banks|financial-services
+45,united-health,UnitedHealth,UNH,313621348352,USA,healthcare|insurance
+46,oracle,Oracle,ORCL,301747699712,USA,software|tech|artificial-intelligence
+47,novartis,Novartis,NVS,288789430272,Switzerland,pharmaceuticals|biotech
+48,intel,Intel,INTC,287036571648,USA,semiconductors|tech|tech-hardware|manufacturing
+49,philip-morris,Philip Morris International,PM,285771726848,USA,tobacco
+50,astrazeneca,AstraZeneca,AZN,285649305600,UK,pharmaceuticals|biotech
+51,kweichow-moutai,Kweichow Moutai,600519.SS,285585332976,China,beverages
+52,raytheon-technologies,RTX,RTX,276527349760,USA,aerospace|defense
+53,shell,Shell,SHEL,274780930048,UK,oil-gas|energy
+54,hsbc,HSBC,HSBC,273484464128,UK,banks|financial-services
+55,l-oreal,L'Oréal,OR.PA,263349438612,France,consumer-goods
+56,ibm,IBM,IBM,258660663296,USA,software|tech|artificial-intelligence
+57,nestle,Nestlé,NESN.SW,257010720645,Switzerland,food
+58,morgan-stanley,Morgan Stanley,MS,256464240640,USA,banks|financial-services|investment
+59,amgen,Amgen,AMGN,255066800128,USA,pharmaceuticals|biotech
+60,royal-bank-of-canada,Royal Bank Of Canada,RY,251677196288,Canada,banks|financial-services
+61,thermo-fisher-scientific,Thermo Fisher Scientific,TMO,250917060608,USA,biotech|diagnostics|scientific-instruments
+62,texas-instruments,Texas Instruments,TXN,247343906816,USA,semiconductors|tech|tech-hardware
+63,netflix,Netflix,NFLX,245886812160,USA,internet|tech|entertainment
+64,caterpillar,Caterpillar,CAT,244478853120,USA,machinery|manufacturing
+65,toyota,Toyota,TM,242959679488,Japan,automakers|manufacturing
+66,dell,Dell,DELL,242912706560,USA,tech|tech-hardware|electronics
+67,crowdstrike,CrowdStrike,CRWD,242849775616,USA,software|tech|it-security
+68,arista-networks,Arista Networks,ANET,240160145408,USA,tech|networking-hardware|tech-hardware|electronics
+69,applied-materials,Applied Materials,AMAT,239809265664,USA,semiconductors|tech|tech-hardware
+70,linde,Linde,LIN,234463264768,UK,chemicals
+71,wells-fargo,Wells Fargo,WFC,231742832640,USA,banks|financial-services
+72,goldman-sachs,Goldman Sachs,GS,230828441600,USA,banks|financial-services
+73,sap,SAP,SAP,230148325376,Germany,software|tech
+74,walt-disney,Walt Disney,DIS,226792177664,USA,entertainment
+75,lam-research,Lam Research,LRCX,224607174656,USA,semiconductors|tech|tech-hardware
+76,siemens,Siemens,SIE.DE,219124355959,Germany,engineering
+77,mitsubishi-ufj-financial,Mitsubishi UFJ Financial,MUFG,218552238080,Japan,banks|financial-services
+78,petro-china,PetroChina,0857.HK,217987536263,China,oil-gas|energy
+79,china-mobile,China Mobile,0941.HK,214666499806,China,telecom
+80,alibaba,Alibaba,BABA,212629929984,China,internet|tech|artificial-intelligence|e-commerce|retail
+81,gilead-sciences,Gilead Sciences,GILD,210088558592,USA,pharmaceuticals|biotech
+82,lvmh,LVMH,MC.PA,204667411070,France,luxury-goods
+83,american-express,American Express,AXP,203579588608,USA,financial-services
+84,mcdonald,McDonald,MCD,199631224832,USA,food|restaurants
+85,verizon,Verizon,VZ,197738774528,USA,telecom
+86,inditex,Inditex,ITX.MC,197384731799,Spain,retail
+87,bhp-group,BHP Group,BHP,189187538944,Australia,mining
+88,shopify,Shopify,SHOP,187947991040,Canada,software|internet|tech|e-commerce
+89,totalenergies,TotalEnergies,TTE,187686518784,France,oil-gas|energy
+90,commonwealth-bank,Commonwealth Bank,CBA.AX,187426062248,Australia,banks|financial-services
+91,reliance-industries,Reliance Industries,RELIANCE.NS,186767610571,India,conglomerate
+92,allianz,Allianz SE,ALV.DE,186553334632,Germany,insurance
+93,international-holding-company,International Holding Company,IHC.AE,185741366895,UAE,investment|conglomerate
+94,welltower,Welltower,WELL,185573949440,USA,investment|reit|real-estate
+95,ge-vernova,GE Vernova,GEV,184106729472,USA,electricity|renewable-energy|energy
+96,mediatek,MediaTek,2454.TW,183364329575,Taiwan,semiconductors|tech|tech-hardware
+97,amphenol,Amphenol,APH,182305570816,USA,electronics|manufacturing
+98,pepsico,Pepsico,PEP,182123544576,USA,beverages
+99,citigroup,Citigroup,C,181923528704,USA,banks|financial-services
+100,toronto-dominion-bank,Toronto Dominion Bank,TD,180678868992,Canada,banks|financial-services
+101,novo-nordisk,Novo Nordisk,NVO,180191379456,Denmark,pharmaceuticals|biotech
+102,abbott-laboratories,Abbott Laboratories,ABT,178216796160,USA,medical-devices
+103,kla,KLA,KLAC,177417863168,USA,semiconductors|tech|tech-hardware
+104,nextera-energy,Nextera Energy,NEE,173625491456,USA,electricity|utilities|renewable-energy|energy
+105,deere-company,Deere & Company (John Deere),DE,172227280896,USA,machinery|manufacturing
+106,airbus,Airbus,AIR.PA,171383880064,Netherlands,aerospace|manufacturing
+107,t-mobile-us,T-Mobile US,TMUS,171215519744,USA,telecom
+108,blackrock,BlackRock,BLK,170762977280,USA,investment
+109,union-pacific-corporation,Union Pacific Corporation,UNP,169955622912,USA,transportation|railways
+110,cm-bank,CM Bank,3968.HK,167585817524,China,banks|financial-services
+111,iberdrola,Iberdrola,IBE.MC,165702760621,Spain,electricity|utilities|energy
+112,arm-holdings,Arm Holdings,ARM,165293588480,UK,semiconductors|tech|tech-hardware
+113,qualcomm,QUALCOMM,QCOM,163913302016,USA,semiconductors|tech|tech-hardware
+114,china-shenhua-energy,China Shenhua Energy,601088.SS,161803818877,China,energy|mining
+115,santander,Santander,SAN,161778122752,Spain,banks|financial-services
+116,pfizer,Pfizer,PFE,160792870912,USA,pharmaceuticals|biotech
+117,conocophillips,ConocoPhillips,COP,160135462912,USA,oil-gas|energy
+118,analog-devices,Analog Devices,ADI,159756238848,USA,semiconductors|tech|manufacturing
+119,charles-schwab,Charles Schwab,SCHW,159621201920,USA,banks|financial-services
+120,danaher,Danaher,DHR,157200449536,USA,conglomerate
+121,hitachi,Hitachi,6501.T,153462645232,Japan,engineering|conglomerate
+122,recruit,Recruit,6098.T,152047571083,Japan,professional-services
+123,fast-retailing,Fast Retailing,9983.T,151598155408,Japan,retail
+124,anheuser-busch-inbev,Anheuser-Busch Inbev,BUD,151504781312,Belgium,beverages
+125,china-life-insurance,China Life Insurance,601628.SS,151338694914,China,insurance
+126,att,AT&T,T,150189686784,USA,telecom
+127,rolls-royce-holdings,Rolls-Royce Holdings,RR.L,149247312148,UK,aerospace|manufacturing
+128,ping-an-insurance,Ping An Insurance,601318.SS,149118888227,China,insurance
+129,prosus,Prosus,PRX.AS,148369405440,Netherlands,investment
+130,sony,Sony,SONY,147616038912,Japan,tech|tech-hardware|electronics|video-games|conglomerate|entertainment
+131,tjx-companies,TJX Companies,TJX,146155634688,USA,retail
+132,schneider-electric,Schneider Electric,SU.PA,145004922860,France,software|tech|engineering|professional-services
+133,applovin,AppLovin,APP,145003102208,USA,software|tech
+134,abb,ABB,ABBN.SW,144870400466,Switzerland,engineering
+135,lockheed-martin,Lockheed Martin,LMT,143781904384,USA,aerospace|defense|manufacturing
+136,hdfc-bank,HDFC Bank,HDB,142875721728,India,banks|financial-services
+137,dbs,DBS Group,D05.SI,142220856023,Singapore,banks|financial-services
+138,safran,Safran,SAF.PA,141450601287,France,aerospace|defense
+139,accenture,Accenture,ACN,141304397824,Ireland,it-services|professional-services
+140,unilever,Unilever,UL,141002539008,UK,consumer-goods|food
+141,sumitomo-mitsui-financial-group,Sumitomo Mitsui Financial Group,SMFG,140602818560,Japan,banks|financial-services
+142,chubb,Chubb,CB,140442779648,Switzerland,insurance
+143,catl,CATL,300750.SZ,140036185582,China,electricity|batteries
+144,blackstone-group,Blackstone Group,BX,139712561152,USA,investment
+145,hermes-international,Hermès,RMS.PA,139421705869,France,luxury-goods
+146,deutsche-telekom,Deutsche Telekom,DTE.DE,138541830913,Germany,telecom
+147,jio-platforms-limited,Jio Platforms Limited,JPL.NS,138388406092,India,
+148,intuitive-surgical,Intuitive Surgical,ISRG,137185984512,USA,medical-devices
+149,bharti-airtel,Bharti Airtel,BHARTIARTL.NS,134678402267,India,telecom
+150,vertex-pharmaceuticals,Vertex Pharmaceuticals,VRTX,134623428608,USA,pharmaceuticals|biotech
+151,sp-global,S&P Global,SPGI,133936701440,USA,financial-services
+152,salesforce,Salesforce,CRM,133262737408,USA,software|tech
+153,icici-bank,ICICI Bank,IBN,132955152384,India,banks|financial-services
+154,marvell,Marvell Technology,MRVL,132467761152,USA,semiconductors|tech|tech-hardware|manufacturing
+155,interactive-brokers,Interactive Brokers,IBKR,132132888576,USA,internet|financial-services
+156,progressive,Progressive,PGR,131594272768,USA,insurance
+157,ubs,UBS,UBS,131285835776,Switzerland,banks|financial-services
+158,cnooc,CNOOC,0883.HK,130339409901,China,oil-gas|energy
+159,spotify,Spotify,SPOT,130338078720,Sweden,internet|tech|entertainment
+160,altria-group,Altria Group,MO,129149239296,USA,tobacco
+161,lowes-companies,Lowe's Companies,LOW,128749281280,USA,retail
+162,air-liquide,Air Liquide,AI.PA,128160898488,France,chemicals
+163,unicredit,UniCredit,UCG.MI,128134912636,Italy,banks|financial-services
+164,rio-tinto,Rio Tinto,RIO,128037896192,UK,mining
+165,bbva,Banco Bilbao Vizcaya Argentaria,BBVA,126771937280,Spain,banks|financial-services
+166,fortinet,Fortinet,FTNT,126373756928,USA,software|tech|it-security|networking-hardware
+167,sanofi,Sanofi,SNY,126123696128,France,pharmaceuticals|biotech
+168,british-american-tobacco,British American Tobacco,BTI,126045462528,UK,tobacco
+169,bristol-myers-squibb,Bristol-Myers Squibb,BMY,125793050624,USA,pharmaceuticals|biotech
+170,eaton,Eaton,ETN,125211615232,Ireland,conglomerate
+171,boeing,Boeing,BA,125123887104,USA,aerospace|manufacturing
+172,automatic-data-processing,Automatic Data Processing,ADP,124674899968,USA,software|tech|it-services|professional-services
+173,uber,Uber,UBER,124280135680,USA,internet|tech|transportation|ridesharing
+174,pinduoduo,PDD Holdings (Pinduoduo),PDD,124234039296,China,internet|tech|e-commerce
+175,mckesson,McKesson,MCK,123813994496,USA,healthcare
+176,southern-copper,Southern Copper,SCCO,122840113152,USA,mining
+177,softbank,SoftBank Group Corp.,9984.T,121944623392,Japan,financial-services|investment|telecom|conglomerate
+178,prologis,Prologis,PLD,121708879872,USA,investment|reit|real-estate
+179,advantest,Advantest,6857.T,120703624177,Japan,semiconductors|tech|tech-hardware
+180,investor-ab,Investor AB,INVE-B.ST,119900314581,Sweden,investment|conglomerate
+181,mitsubishi-corporation,Mitsubishi Corporation,8058.T,119727364194,Japan,conglomerate
+182,cloudflare,Cloudflare,NET,119720927232,USA,software|internet|tech|it-security
+183,starbucks,Starbucks,SBUX,118490587136,USA,beverages
+184,parker-hannifin,Parker-Hannifin,PH,117459165184,USA,
+185,seagate,Seagate Technology,STX,116805279744,Ireland,tech|tech-hardware|electronics
+186,compagnie-financiere-richemont,Compagnie Financière Richemont,CFR.SW,116072206703,Switzerland,luxury-goods
+187,bank-of-communications,Bank of Communications,601328.SS,115636200566,China,banks|financial-services
+188,keyence,Keyence,6861.T,115534785952,Japan,tech|tech-hardware|scientific-instruments
+189,cme-group,CME Group,CME,114916458496,USA,financial-services|exchanges
+190,zurich-insurance-group,Zurich Insurance Group,ZURN.SW,114737071457,Switzerland,insurance
+191,siemens-energy,Siemens Energy,ENR.F,113820059991,Germany,electricity|energy
+192,bp,BP,BP,113704828928,UK,oil-gas|energy
+193,booking-holdings,Booking Holdings (Booking.com),BKNG,113198768128,USA,internet|tech|travel|online-travel
+194,mizuho-financial-group,Mizuho Financial Group,MFG,112970285056,Japan,banks|financial-services
+195,stryker-corporation,Stryker Corporation,SYK,112680730624,USA,medical-devices
+196,state-bank-of-india,State Bank of India,SBIN.NS,112621967635,India,banks|financial-services
+197,newmont,Newmont,NEM,112451100672,USA,mining|gold-mining
+198,tokyo-electron,Tokyo Electron,8035.T,112396960369,Japan,semiconductors|tech|tech-hardware|electronics
+199,foxconn-industrial-internet,Foxconn Industrial Internet,601138.SS,111511034786,China,networking-hardware|manufacturing|telecom-equipment
+200,western-digital,Western Digital,WDC,111464103936,USA,electronics
+201,china-yangtze-power,China Yangtze Power,600900.SS,111007683135,China,electricity|utilities
+202,medtronic,Medtronic,MDT,110277468160,Ireland,medical-devices
+203,bnp-paribas,BNP Paribas,BNP.PA,110014167414,France,banks|financial-services
+204,airbnb,Airbnb,ABNB,109731938304,USA,internet|tech|travel|online-travel
+205,southern-company,Southern Company,SO,109719953408,USA,electricity|utilities|oil-gas|energy
+206,marriott-international,Marriott International,MAR,108365570048,USA,travel
+207,regeneron-pharmaceuticals,Regeneron Pharmaceuticals,REGN,107939569664,USA,pharmaceuticals|biotech
+208,enel,Enel,ENEL.MI,106982932740,Italy,electricity|utilities|energy
+209,enbridge,Enbridge,ENB,106764509184,Canada,oil-gas|energy
+210,bank-of-montreal,Bank of Montreal,BMO,106429587456,Canada,banks|financial-services
+211,intesa-sanpaolo,Intesa Sanpaolo,ISP.MI,106156922265,Italy,banks|financial-services
+212,midea,Midea,000333.SZ,106000680509,China,manufacturing
+213,axa,AXA,CS.PA,105889165384,France,insurance
+214,cvs-health,CVS Health,CVS,105876488192,USA,healthcare|pharmaceuticals|retail
+215,tata-consultancy-services,Tata Consultancy Services,TCS.NS,104262556638,India,it-services|professional-services
+216,petrobras,Petrobras,PBR,104076517376,Brazil,oil-gas|energy
+217,postal-savings-bank-of-china,Postal Savings Bank of China,601658.SS,103215535421,China,banks|financial-services
+218,tokio-marine,Tokio Marine,8766.T,102545752963,Japan,insurance
+219,glaxo-smith-kline,GSK plc,GSK,102154420224,UK,pharmaceuticals|biotech
+220,capital-one,Capital One,COF,102059122688,USA,banks|financial-services
+221,general-dynamics,General Dynamics,GD,101652750336,USA,defense
+222,intercontinental-exchange,Intercontinental Exchange,ICE,101253963776,USA,financial-services|exchanges
+223,sinopec,Sinopec,600028.SS,101190363404,China,oil-gas|energy
+224,duke-energy,Duke Energy,DUK,100941037568,USA,electricity|utilities|oil-gas|energy
+225,snowflake,Snowflake,SNOW,100635402240,USA,software|tech
+226,zijin-mining,Zijin Mining,601899.SS,100172856333,China,mining
+227,byd,BYD,002594.SZ,99230249510,China,electric-vehicles|automakers|manufacturing
+228,marsh-and-mclennan-companies,Marsh & McLennan Companies,MRSH,99192291328,USA,insurance|professional-services
+229,hca-healthcare,HCA Healthcare,HCA,98812420096,USA,healthcare
+230,itochu-shoji,Itōchū Shōji,8001.T,98404190420,Japan,conglomerate
+231,sandisk,Sandisk,SNDK,97969070080,USA,tech|tech-hardware
+232,equinix,Equinix,EQIX,97905385472,USA,internet|tech|investment|reit|real-estate
+233,scotiabank,Scotiabank,BNS,97881939968,Canada,banks|financial-services
+234,aia,AIA,1299.HK,97796800876,Hong Kong,insurance
+235,marathon-petroleum,Marathon Petroleum,MPC,97264672768,USA,oil-gas|energy
+236,al-rajhi-bank,Al Rajhi Bank,1120.SR,96524179251,S. Arabia,banks|financial-services
+237,waste-management,Waste Management,WM,96474177536,USA,
+238,3m,3M,MMM,96385564672,USA,
+239,moderna,Moderna,MRNA,96295747584,USA,pharmaceuticals|biotech
+240,cambricon-technologies,Cambricon Technologies,688256.SS,95983878641,China,semiconductors|tech|tech-hardware|artificial-intelligence
+241,valero,Valero Energy,VLO,95807954944,USA,oil-gas|energy
+242,phillips-66,Phillips 66,PSX,95540420608,USA,oil-gas|energy
+243,canadian-natural-resources,Canadian Natural Resources,CNQ,94664073216,Canada,oil-gas|energy
+244,cibc,CIBC (Canadian Imperial Bank of Commerce),CM,94659215360,Canada,banks|financial-services
+245,bny-mellon,BNY Mellon (Bank of New York Mellon),BNY,94468218880,USA,banks|financial-services
+246,kioxia-holdings-corporation,KIOXIA Holdings Corporation,285A.T,94199888233,Japan,tech|tech-hardware|manufacturing
+247,comcast,Comcast,CMCSA,93906354176,USA,telecom|media|entertainment
+248,ups,United Parcel Service,UPS,93108174848,USA,transportation|delivery
+249,equinor,Equinor,EQNR,92582912000,Norway,electricity|oil-gas|energy
+250,brookfield-corporation,Brookfield Corporation,BN,91663974400,Canada,asset-management|investment
+251,quanta-services,Quanta Services,PWR,91033100288,USA,engineering
+252,foxconn,Foxconn (Hon Hai Precision Industry),2317.TW,90719273562,Taiwan,tech|tech-hardware|electronics|manufacturing
+253,ocbc-bank,OCBC Bank,O39.SI,90286832237,Singapore,banks
+254,motorola-solutions,Motorola Solutions,MSI,89860653056,USA,telecom-equipment
+255,howmet-aerospace,Howmet Aerospace,HWM,89708224512,USA,aerospace
+256,williams-companies,Williams Companies,WMB,89520750592,USA,oil-gas|energy
+257,csx-corporation,CSX Corporation,CSX,89285001216,USA,transportation|railways
+258,cintas,Cintas,CTAS,88035524608,USA,
+259,american-tower,American Tower,AMT,87621165056,USA,reit|real-estate|telecom
+260,royal-caribbean,Royal Caribbean Group,RCL,87513841664,USA,travel
+261,agnico-eagle-mines,Agnico Eagle Mines,AEM,87449427968,Canada,mining|gold-mining
+262,nippon-telegraph-and-telephone,NTT (Nippon Telegraph & Telephone),9432.T,87208031932,Japan,telecom
+263,trane-technologies,Trane Technologies,TT,86813892608,Ireland,
+264,corning,Corning,GLW,86609567744,USA,
+265,simon-property,Simon Property Group,SPG,86288760832,USA,investment|reit|real-estate
+266,emerson,Emerson,EMR,84912308224,USA,manufacturing|engineering
+267,ecolab,Ecolab,ECL,84561035264,USA,
+268,synopsys,Synopsys,SNPS,84438769664,USA,semiconductors|software|tech|tech-hardware|electronics
+269,essilor-luxottica,EssilorLuxottica,EL.PA,84355658688,France,luxury-goods
+270,monster-beverage,Monster Beverage,MNST,83908755456,USA,beverages
+271,us-bancorp,U.S. Bancorp,USB,83862798336,USA,banks|financial-services
+272,sherwin-williams,Sherwin-Williams,SHW,83739254784,USA,
+273,ing,ING,ING,83234521088,Netherlands,banks|financial-services
+274,servicenow,ServiceNow,NOW,83095633920,USA,software|internet|tech
+275,mondelez,Mondelez International,MDLZ,82912411648,USA,food
+276,caixabank,CaixaBank,CABK.MC,82876021762,Spain,banks|financial-services
+277,dior,Dior,CDI.PA,82783956841,France,luxury-goods
+278,brookfield-asset-management,Brookfield Asset Management,BAM,82690195456,Canada,financial-services|investment
+279,moodys,Moody's,MCO,82531647488,USA,financial-services
+280,constellation-energy,Constellation Energy,CEG,82365947904,USA,electricity|utilities|energy
+281,westpac-banking,Westpac Banking,WBC.AX,82148448416,Australia,banks|financial-services
+282,delta-electronics,Delta Electronics,2308.TW,82143534967,Taiwan,tech|tech-hardware|electronics
+283,national-grid,National Grid,NGG,82000142336,UK,electricity|utilities|energy
+284,cadence-design-systems,Cadence Design Systems,CDNS,81841766400,USA,software|tech|tech-hardware|electronics
+285,elevance-health,Elevance Health,ELV,81818206208,USA,healthcare|insurance
+286,kohlberg-kravis-roberts,KKR & Co.,KKR,81724178432,USA,investment
+287,northrop-grumman,Northrop Grumman,NOC,81709113344,USA,aerospace|defense
+288,hilton-hotels,Hilton Worldwide,HLT,81438818304,USA,travel
+289,taqa,TAQA,TAQA.AE,81434161761,UAE,electricity|utilities|oil-gas|energy
+290,bae-systems,BAE Systems,BA.L,81405912653,UK,aerospace|defense
+291,carvana,Carvana,CVNA,81393082368,USA,internet|e-commerce
+292,mitsui-bussan,Mitsui Bussan,8031.T,81355876599,Japan,
+293,xiaomi,Xiaomi,XIACF,81278951424,China,tech|tech-hardware|electronics|electric-vehicles|automakers|manufacturing
+294,johnson-controls,Johnson Controls,JCI,80945938432,Ireland,conglomerate
+295,the-travelers-companies,The Travelers Companies,TRV,80609501184,USA,insurance
+296,pnc-financial-services,PNC Financial Services,PNC,80426901504,USA,banks|financial-services
+297,munich-re,Munich RE (Münchener Rück),MUV2.DE,79764910222,Germany,insurance
+298,enterprise-products,Enterprise Products,EPD,79147401216,USA,oil-gas|energy
+299,anz-bank,ANZ Bank,ANZ.AX,79025006433,Australia,banks|financial-services
+300,illinois-tool-works,Illinois Tool Works,ITW,78706352128,USA,manufacturing
+301,canadian-pacific-railway,CPKC (Canadian Pacific Kansas City),CP,78482030592,Canada,transportation|railways
+302,atlas-copco,Atlas Copco,ATCO-B.ST,77828300183,Sweden,manufacturing
+303,suncor-energy,Suncor Energy,SU,77684613120,Canada,oil-gas|energy
+304,colgate-palmolive,Colgate-Palmolive,CL,77540515840,USA,consumer-goods
+305,adobe,Adobe,ADBE,77523968000,USA,software|tech|artificial-intelligence
+306,national-australia-bank,National Australia Bank,NAB.AX,77399190105,Australia,banks|financial-services
+307,adnoc-gas,ADNOC Gas,ADNOCGAS.AE,77319825879,UAE,oil-gas|energy
+308,citic-bank,CITIC Bank,601998.SS,76985238749,China,banks|financial-services
+309,eog-resources,EOG Resources,EOG,76854910976,USA,oil-gas|energy
+310,sberbank,Sberbank,SBER.ME,76813346152,Russia,banks|financial-services
+311,grupo-mexico,Grupo México,GMBXF,76608012288,Mexico,mining|conglomerate
+312,eni,ENI,E,75196145664,Italy,oil-gas|energy
+313,republic-services,Republic Services,RSG,75191156736,USA,
+314,target,Target,TGT,75189149696,USA,retail
+315,chugai-pharmaceutical,Chugai Pharmaceutical,4519.T,74776752420,Japan,pharmaceuticals|biotech
+316,sk-square,SK Square,402340.KS,73978439253,S. Korea,investment
+317,freeport-mcmoran,Freeport-McMoRan,FCX,73712664576,USA,mining
+318,bajaj-finance,Bajaj Finance,BAJFINANCE.NS,73424171886,India,financial-services
+319,canadian-national-railway,Canadian National Railway,CNI,73421266944,Canada,transportation|railways
+320,itau-unibanco,Itaú Unibanco,ITUB,73241362432,Brazil,banks|financial-services
+321,relx,RELX,RELX,73131565056,UK,professional-services
+322,honeywell,Honeywell,HON,72916295680,USA,aerospace|defense
+323,america-movil,America Movil,AMX,72898854912,Mexico,telecom
+324,argenx,Argenx,ARGX,72755453952,Netherlands,pharmaceuticals|biotech
+325,o-reilly-automotive,O'Reilly Automotive,ORLY,72753840128,USA,
+326,zhongji-innolight,Zhongji Innolight,300308.SZ,72586990764,China,electronics|manufacturing|telecom-equipment
+327,merck-kgaa,Merck KGaA,MRK.DE,72502098796,Germany,pharmaceuticals|chemicals
+328,norfolk-southern,Norfolk Southern,NSC,72497283072,USA,railways
+329,glencore,Glencore,GLCNF,72443396096,Switzerland,energy|mining
+330,generali,Generali,G.MI,72214971929,Italy,insurance
+331,intuit,Intuit,INTU,72082579456,USA,software|tech
+332,mercadolibre,MercadoLibre,MELI,71854858240,Argentina,internet|tech|e-commerce
+333,engie,ENGIE,ENGI.PA,71785480092,France,electricity|utilities|energy
+334,doordash,DoorDash,DASH,71696302080,USA,internet|tech|food
+335,softbank-corp,SoftBank Corp.,9434.T,71662368237,Japan,telecom
+336,wuxi-apptec,WuXi AppTec,2359.HK,71601318408,China,pharmaceuticals|biotech|medical-devices
+337,kinder-morgan,Kinder Morgan,KMI,71576494080,USA,oil-gas|energy|transportation
+338,deutsche-post,DHL Group (Deutsche Post),DHL.DE,71475277292,Germany,transportation|delivery
+339,vingroup-company,Vingroup Company,VIC.VN,71445439463,Vietnam,conglomerate
+340,arthur-gallagher,Arthur J. Gallagher & Co.,AJG,71014137856,USA,insurance
+341,takeda-pharmaceutical,Takeda Pharmaceutical,TAK,70766985216,Japan,pharmaceuticals|biotech
+342,nongfu-spring,Nongfu Spring,9633.HK,70439736468,China,beverages
+343,fedex,FedEx,FDX,70413205504,USA,transportation|delivery
+344,vinci,Vinci,DG.PA,70232162041,France,construction
+345,ferrari,Ferrari,RACE,70202580992,Italy,automakers|manufacturing
+346,cigna,The Cigna Group,CI,69883904000,USA,healthcare|insurance
+347,barclays,Barclays,BCS,69439913984,UK,banks|financial-services
+348,ase-group,ASE Group,ASX,69306777600,Taiwan,semiconductors|tech
+349,transdigm,TransDigm Group,TDG,69103091712,USA,aerospace
+350,schlumberger,SLB (Schlumberger),SLB,68945338368,USA,oil-gas|energy
+351,tc-energy,TC Energy,TRP,68798283776,Canada,oil-gas|energy|transportation
+352,general-motors,General Motors,GM,68605878272,USA,automakers|manufacturing
+353,netease,NetEase,NTES,68358819840,China,tech|video-games|entertainment
+354,aon,Aon,AON,68030324736,UK,insurance|professional-services
+355,american-electric-power,American Electric Power,AEP,67921494016,USA,electricity|energy
+356,cencora,Cencora,COR,67779006464,USA,healthcare
+357,first-abu-dhabi-bank,First Abu Dhabi Bank,FAB.AE,67678959144,UAE,banks|financial-services
+358,lloyds-banking-group,Lloyds Banking Group,LYG,67570659328,UK,banks|financial-services
+359,apollo-global-management,Apollo Global Management,APO,67498250240,USA,financial-services|asset-management|investment
+360,japan-tobacco,Japan Tobacco,2914.T,66901590724,Japan,tobacco
+361,ww-grainger,W. W. Grainger,GWW,66866520064,USA,
+362,air-products-and-chemicals,Air Products and Chemicals,APD,66531885056,USA,chemicals
+363,volvo,Volvo Group,VOLV-A.ST,66449884997,Sweden,manufacturing
+364,manulife-financial,Manulife Financial,MFC,66446671872,Canada,insurance|financial-services
+365,united-rentals,United Rentals,URI,66221031424,USA,
+366,targa-resources,Targa Resources,TRGP,65887756288,USA,oil-gas|energy
+367,vertiv-holdings,Vertiv Holdings,VRT,65745219584,USA,
+368,cheniere-energy,Cheniere Energy,LNG,65445310464,USA,oil-gas|energy
+369,nintendo,Nintendo,7974.T,65356561313,Japan,tech|tech-hardware|electronics|video-games|entertainment
+370,national-stock-exchange-of-india,National Stock Exchange of India,NSE.BO,65292063454,India,
+371,energy-transfer-partners,Energy Transfer LP,ET,65130815488,USA,oil-gas|energy
+372,allstate,Allstate,ALL,64948072448,USA,insurance
+373,japan-post-bank,Japan Post Bank,7182.T,64823143796,Japan,banks|financial-services
+374,london-stock-exchange,London Stock Exchange,LSEG.L,64466697000,UK,financial-services|exchanges
+375,delta-electronics-thailand,Delta Electronics (Thailand),DELTA.BK,64424801150,Thailand,tech|tech-hardware|electronics|manufacturing
+376,kddi,KDDI,9433.T,64386840513,Japan,telecom
+377,emirates-nbd-bank,Emirates NBD Bank PJSC,EMIRATESNBD.AE,64356103743,UAE,banks|financial-services
+378,kimberly-clark,Kimberly-Clark,KMB,64337719296,USA,consumer-goods|manufacturing
+379,shin-etsu-chemical,Shin-Etsu Chemical,4063.T,64281513175,Japan,chemicals
+380,infineon,Infineon,IFX.DE,64028703080,Germany,semiconductors|tech|tech-hardware
+381,mitsubishi-heavy-industries,Mitsubishi Heavy Industries,7011.T,63874360793,Japan,manufacturing
+382,nxp-semiconductors,NXP Semiconductors,NXPI,63759327232,Netherlands,semiconductors|tech|tech-hardware
+383,datadog,Datadog,DDOG,63615696896,USA,software|internet|tech
+384,monolithic-power-systems,Monolithic Power Systems,MPWR,63481790464,USA,semiconductors|tech|tech-hardware|electronics
+385,digital-realty,Digital Realty,DLR,63040331776,USA,internet|investment|reit|real-estate
+386,robinhood,Robinhood,HOOD,62822772736,USA,internet|tech|financial-services
+387,ucb,UCB,UCB.VI,62723917863,Belgium,pharmaceuticals|biotech
+388,nasdaq,Nasdaq,NDAQ,62705242112,USA,financial-services|exchanges
+389,boston-scientific,Boston Scientific,BSX,62305611776,USA,medical-devices
+390,public-storage,Public Storage,PSA,62017060864,USA,investment|reit|real-estate
+391,compass-group,Compass Group,CPG.L,61853622272,UK,food
+392,industrial-bank,Industrial Bank,601166.SS,61599728758,China,banks|financial-services
+393,cardinal-health,Cardinal Health,CAH,61542449152,USA,healthcare
+394,csl,CSL,CSL.AX,61269582088,Australia,pharmaceuticals|biotech
+395,larsen-and-toubro,Larsen & Toubro,LT.NS,61074978733,India,construction|engineering|conglomerate
+396,mitsubishi-electric,Mitsubishi Electric,6503.T,61070099896,Japan,electronics|manufacturing
+397,deutsche-boerse,Deutsche Börse,DB1.DE,61024758858,Germany,financial-services|exchanges
+398,wheaton-precious-metals,Wheaton Precious Metals,WPM,60886298624,Canada,mining|gold-mining
+399,murata-seisakusho,Murata Manufacturing (Murata Seisakusho),6981.T,60717810639,Japan,tech|tech-hardware|electronics
+400,edwards-lifesciences,Edwards Lifesciences,EW,60599250944,USA,medical-devices
+401,boc-hong-kong,Bank of China (Hong Kong),2388.HK,60578170685,Hong Kong,banks|financial-services
+402,crh,Cement Roadstone Holding,CRH,60542648320,Ireland,
+403,ross-stores,Ross Stores,ROST,60475650048,USA,retail
+404,emirates-telecom-etisalat-group,Emirates Telecom (Etisalat Group),EAND.AE,60428326674,UAE,telecom
+405,thales,Thales,HO.PA,60363397681,France,defense
+406,naura-technology-group,NAURA Technology Group,002371.SZ,60328377257,China,semiconductors|tech|tech-hardware|manufacturing
+407,maaden,Ma'aden,1211.SR,60069942042,S. Arabia,mining
+408,lg-energy-solution,LG Energy Solution,373220.KS,60033955372,S. Korea,electricity|energy|batteries
+409,nu-holdings,Nu Holdings,NU,59659124736,Brazil,banks|financial-services
+410,fastenal,Fastenal,FAST,59602313216,USA,
+411,citic-securities,CITIC Securities,600030.SS,59584977816,China,banks|financial-services|investment
+412,macquarie,Macquarie Group Limited,MQG.AX,59566751630,Australia,banks|financial-services|investment
+413,aflac,Aflac,AFL,59399835648,USA,
+414,natwest-group,NatWest Group,NWG,59339751424,UK,banks|financial-services
+415,nan-ya-plastics,Nan Ya Plastics,1303.TW,59280170152,Taiwan,chemicals
+416,mplx,MPLX,MPLX,59039211520,USA,oil-gas|energy
+417,deutsche-bank,Deutsche Bank,DB,58923982848,Germany,banks|financial-services
+418,nordea-bank,Nordea Bank,NDA-FI.HE,58846559770,Finland,banks|financial-services
+419,hong-kong-exchanges-and-clearing,Hong Kong Exchanges & Clearing,0388.HK,58641577465,Hong Kong,financial-services|exchanges
+420,hewlett-packard-enterprise,Hewlett Packard Enterprise,HPE,58509357056,USA,tech|networking-hardware
+421,metlife,MetLife,MET,58463969280,USA,insurance
+422,cummins,Cummins,CMI,58011279360,USA,machinery|manufacturing
+423,te-connectivity,TE Connectivity,TEL,57989820416,Switzerland,tech|tech-hardware|electronics
+424,oneok,Oneok,OKE,57988833280,USA,oil-gas|energy
+425,dominion-energy,Dominion Energy,D,57967800320,USA,electricity|utilities|energy
+426,the-saudi-national-bank,The Saudi National Bank,1180.SR,57824563774,S. Arabia,banks|financial-services
+427,nucor,Nucor,NUE,57193181184,USA,
+428,bayer,Bayer,BAYN.DE,57129521118,Germany,pharmaceuticals|biotech|chemicals
+429,imperial-oil,Imperial Oil,IMO,56988344320,Canada,oil-gas|energy
+430,diageo,Diageo,DEO,56856186880,UK,beverages
+431,barrick-gold,Barrick Gold,B,56692715520,Canada,mining|gold-mining
+432,loblaw-companies,Loblaw Companies,L.TO,56637691225,Canada,retail
+433,hindustan-unilever,Hindustan Unilever,HINDUNILVR.NS,56294642432,India,consumer-goods|food
+434,paccar,Paccar,PCAR,56293949440,USA,manufacturing
+435,smic,SMIC,0981.HK,56186855649,China,semiconductors|tech
+436,lonza,Lonza,LONN.SW,56142017684,Switzerland,pharmaceuticals|biotech
+437,realty-income,Realty Income,O,56095387648,USA,investment|reit|real-estate
+438,great-west-lifeco,Great-West Lifeco,GWO.TO,55921079936,Canada,insurance|financial-services
+439,idexx-laboratories,IDEXX Laboratories,IDXX,55737344000,USA,diagnostics
+440,wesfarmers,Wesfarmers,WES.AX,55651802340,Australia,retail|chemicals
+441,becton-dickinson,Becton Dickinson,BDX,55462219776,USA,medical-devices
+442,e-on,E.ON,EOAN.DE,55325485582,Germany,electricity|utilities|energy
+443,hyundai,Hyundai,005380.KS,55118076003,S. Korea,automakers|manufacturing
+444,saudi-telecom-company,Saudi Telecom Company,7010.SR,55042447486,S. Arabia,telecom
+445,nbc-bank,National Bank of Canada,NA.TO,54800168981,Canada,banks|financial-services
+446,kotak-mahindra-bank,Kotak Mahindra Bank,KOTAKBANK.NS,54760481674,India,banks|financial-services
+447,standard-chartered,Standard Chartered,STAN.L,54355912600,UK,banks|financial-services
+448,garmin,Garmin,GRMN,53964316672,Switzerland,tech|electronics
+449,alimentation-couche-tard,Alimentation Couche-Tard,ATD.TO,53789320132,Canada,retail
+450,bloom-energy,Bloom Energy,BE,53674995712,USA,renewable-energy|energy
+451,samsung-biologics,Samsung Biologics,207940.KS,53441917871,S. Korea,biotech|manufacturing
+452,meituan-dianping,Meituan,3690.HK,53382401737,China,internet|tech|e-commerce
+453,brookfield-infrastructure-partners,Brookfield Infrastructure Partners,BIP,53198569472,Bermuda,
+454,delta-air-lines,Delta Air Lines,DAL,53100109824,USA,transportation|travel|airlines
+455,luxshare-precision,Luxshare Precision,002475.SZ,52960628305,China,
+456,singtel,Singtel,Z74.SI,52933580971,Singapore,telecom
+457,infosys,Infosys,INFY,52840861696,India,it-services|professional-services
+458,occidental-petroleum,Occidental Petroleum,OXY,52764446720,USA,oil-gas|energy
+459,siemens-healthineers,Siemens Healthineers,SHL.DE,52388588929,Germany,healthcare
+460,medline,Medline,MDLN,52358463488,USA,healthcare
+461,coca-cola-european-partners,Coca-Cola European Partners,CCEP,52270452736,UK,beverages
+462,ametek,Ametek,AME,52260425728,USA,electronics|manufacturing
+463,humana,Humana,HUM,52247314432,USA,insurance
+464,societe-generale,Société Générale,GLE.PA,52082768700,France,banks|financial-services
+465,honeywell-aerospace,Honeywell Aerospace,HONA,51986878464,USA,aerospace|defense
+466,sempra-energy,Sempra,SRE,51865145344,USA,electricity|oil-gas|energy
+467,truist-financial,Truist Financial Corporation,TFC,51828633600,USA,banks|financial-services
+468,corteva,Corteva,CTVA,51807772672,USA,chemicals
+469,heineken,Heineken,HEIA.AS,51643583025,Netherlands,beverages
+470,shanghai-pudong-development-bank,Shanghai Pudong Development Bank,600000.SS,51215201309,China,banks|financial-services
+471,galderma-group,Galderma Group,GALD.SW,51195259716,Switzerland,pharmaceuticals|biotech
+472,nike,Nike,NKE,51131752448,USA,
+473,vivmark-residential,Vivmark Residential,VMRK,51113459712,USA,investment|reit|real-estate
+474,swiss-re,Swiss Re,SREN.SW,51084370070,Switzerland,insurance
+475,hoya,Hoya,7741.T,51073663518,Japan,manufacturing
+476,credit-agricole,Crédit Agricole,ACA.PA,51069718460,France,banks|financial-services
+477,fubon-financial,Fubon Financial,2881.TW,50866513427,Taiwan,banks|financial-services
+478,lumentum,Lumentum,LITE,50663403520,USA,tech|tech-hardware
+479,entergy,Entergy,ETR,50659229696,USA,electricity|utilities|energy
+480,xcel-energy,Xcel Energy,XEL,50464169984,USA,electricity|utilities|energy
+481,diamondback-energy,Diamondback Energy,FANG,50448420864,USA,oil-gas|energy
+482,rwe,RWE,RWE.DE,50427028534,Germany,electricity|energy
+483,cenovus-energy,Cenovus Energy,CVE,50370818048,Canada,oil-gas|energy
+484,china-telecom,China Telecom,0728.HK,50350716714,China,telecom
+485,beigene,BeOne Medicines,ONC,50336575488,USA,pharmaceuticals|biotech
+486,dsv,DSV,DSV.VI,50066118828,Denmark,transportation
+487,roblox,Roblox,RBLX,49992577024,USA,video-games|entertainment
+488,autozone,AutoZone,AZO,49939468288,USA,retail
+489,swire-pacific,Swire Pacific,0019.HK,49836106314,Hong Kong,investment
+490,agilent-technologies,Agilent Technologies,A,49832382464,USA,biotech|manufacturing
+491,lukoil,Lukoil,LKOH.ME,49760214805,Russia,oil-gas|energy
+492,franco-nevada,Franco-Nevada,FNV,49673801728,Canada,investment|mining|gold-mining
+493,sun-pharmaceutical,Sun Pharmaceutical,SUNPHARMA.NS,49666235726,India,pharmaceuticals|biotech
+494,heico,HEICO,HEI,49597808640,USA,electronics
+495,chipotle-mexican-grill,Chipotle Mexican Grill,CMG,49587019776,USA,food|restaurants
+496,l3harris-technologies,L3Harris Technologies,LHX,49276166144,USA,defense
+497,keysight,Keysight,KEYS,49157165056,USA,software|tech|electronics|scientific-instruments
+498,devon-energy,Devon Energy,DVN,49076101120,USA,oil-gas|energy
+499,lafargeholcim,Holcim Group,HOLN.SW,49009788661,Switzerland,
+500,hikvision,Hikvision,002415.SZ,48701288734,China,electronics
+501,jiangsu-hengrui-medicine,Jiangsu Hengrui Medicine,600276.SS,48476887275,China,pharmaceuticals|biotech
+502,peoples-insurance-company-picc,The People's Insurance Company (PICC),601319.SS,48338023019,China,insurance
+503,qnb-qatar-national-bank,QNB (Qatar National Bank),QNBK.QA,48305990063,Qatar,banks|financial-services
+504,anglo-american,Anglo American,AAL.L,48254973781,UK,mining
+505,china-pacific-insurance,China Pacific Insurance,601601.SS,48096665235,China,insurance
+506,kbc,KBC,KBCSF,48055300096,Belgium,insurance
+507,ferguson,Ferguson Enterprises,FERG,47955140608,USA,
+508,endesa,Endesa,ELE.MC,47880264615,Spain,electricity|utilities|energy
+509,axis-bank,Axis Bank,AXISBANK.BO,47854186535,India,banks|financial-services
+510,autodesk,Autodesk,ADSK,47838957568,USA,software|tech
+511,wabtec,Wabtec,WAB,47816966144,USA,
+512,sumitomo,Sumitomo,8053.T,47572447590,Japan,investment
+513,ms-ad-insurance,MS&AD Insurance,8725.T,47167952073,Japan,insurance
+514,marubeni,Marubeni,8002.T,47124199769,Japan,conglomerate
+515,picc-property-and-casualty-company-limited,PICC Property and Casualty Company Limited,2328.HK,47109579812,China,financial-services
+516,roper-technologies,Roper Technologies,ROP,47108661248,USA,tech|scientific-instruments
+517,basf,BASF,BAS.DE,47043034584,Germany,chemicals
+518,coherent,Coherent Corp.,COHR,46943129600,USA,semiconductors|tech|tech-hardware
+519,keurig-dr-pepper,Keurig Dr Pepper,KDP,46911430656,USA,beverages
+520,adani-ports-and-sez,Adani Ports & SEZ,ADANIPORTS.NS,46816692436,India,
+521,ventas,Ventas,VTR,46797926400,USA,real-estate
+522,danone,Danone,BN.PA,46620777746,France,food
+523,aena,Aena,AENA.MC,46577416397,Spain,travel
+524,dnb,DNB,DNB.OL,46515427820,Norway,financial-services
+525,baker-hughes,Baker Hughes,BKR,46434758656,USA,oil-gas|energy
+526,msci,MSCI,MSCI,46402068480,USA,financial-services
+527,exelon-corporation,Exelon Corporation,EXC,46358196224,USA,electricity
+528,maruti-suzuki-india,Maruti Suzuki India,MARUTI.NS,46347548112,India,automakers|manufacturing
+529,kuwait-finance-house,Kuwait Finance House,KFH.KW,46337308469,Kuwait,banks|financial-services
+530,thomson-reuters,Thomson Reuters,TRI,46306414592,Canada,media
+531,titan-company,Titan Company,TITAN.NS,46097496052,India,luxury-goods
+532,wuliangye-yibin,Wuliangye Yibin,000858.SZ,46053663564,China,beverages
+533,vylor-inc,Vylor Inc.,VYLR,45830373376,USA,
+534,citic,CITIC limited,0267.HK,45828634396,China,conglomerate
+535,live-nation,Live Nation,LYV,45617885184,USA,entertainment
+536,nec-corp,NEC Corp,6701.T,45617819002,Japan,tech|electronics
+537,erste-group-bank,Erste Group Bank,EBO.F,45494116792,Austria,banks|financial-services
+538,hcl-technologies,HCL Technologies,HCLTECH.NS,45467291754,India,professional-services
+539,reckitt-benckiser,Reckitt Benckiser,RKT.L,45301619161,UK,consumer-goods
+540,ford,Ford,F,45263122432,USA,automakers|manufacturing
+541,givaudan,Givaudan,GIVN.SW,45152599504,Switzerland,
+542,walmex,Walmex,WMMVF,45117001728,Mexico,retail
+543,waters-corporation,Waters Corporation,WAT,45105242112,USA,scientific-instruments|manufacturing
+544,yum,Yum! Brands,YUM,45016485888,USA,food|restaurants
+545,paypal,PayPal,PYPL,45005066240,USA,internet|tech|financial-services
+546,arcelor-mittal,ArcelorMittal,MT,44935634944,Luxembourg,
+547,vistra,Vistra,VST,44745084928,USA,electricity|energy
+548,uob,UOB,U11.SI,44693478758,Singapore,banks|financial-services
+549,orange,Orange,ORA.PA,44586363209,France,telecom
+550,veeva-systems,Veeva Systems,VEEV,44460011520,USA,software|tech
+551,viking-holdings,Viking Holdings,VIK,44454576128,Bermuda,travel
+552,square,Block,XYZ,44426317824,USA,tech|financial-services
+553,waste-connections,Waste Connections,WCN,44357173248,USA,
+554,biogen,Biogen,BIIB,44334243840,USA,pharmaceuticals|biotech
+555,ebay,eBay,EBAY,44264329216,USA,internet|tech|e-commerce
+556,maersk,Maersk,MAERSK-B.CO,44223675798,Denmark,transportation
+557,mahindra-mahindra,Mahindra & Mahindra,M&M.NS,44139095832,India,automakers
+558,swedbank,Swedbank,SWED-A.ST,44095490343,Sweden,banks|financial-services
+559,consolidated-edison,Consolidated Edison,ED,44059578368,USA,electricity|energy
+560,porsche,Porsche,P911.DE,44005767796,Germany,automakers|manufacturing
+561,constellation-software,Constellation Software,CSU.TO,43847744747,Canada,software|tech
+562,panasonic,Panasonic,6752.T,43692123965,Japan,tech|tech-hardware|electronics
+563,ubiquiti,Ubiquiti,UI,43653181440,USA,networking-hardware|tech-hardware|electronics
+564,danske-bank,Danske Bank,DANS.VI,43605728950,Denmark,banks|financial-services
+565,ferrovial,Ferrovial,FER.MC,43562451626,Spain,construction
+566,teva-pharmaceutical-industries,Teva Pharmaceutical Industries,TEVA,43557646336,Israel,pharmaceuticals|biotech
+567,honda,Honda,HMC,43420114944,Japan,automakers|manufacturing
+568,east-money,East Money Information,300059.SZ,43401063361,China,internet|financial-services
+569,tesco,Tesco,TSCO.L,43207799782,UK,retail
+570,ares-management,Ares Management,ARES,43157663744,USA,financial-services|asset-management
+571,zscaler,Zscaler,ZS,43086249984,USA,software|tech|it-security
+572,fifth-third-bank,Fifth Third Bank,FITB,42918653952,USA,banks|financial-services
+573,fujitsu,Fujitsu,6702.T,42887035504,Japan,it-services|professional-services
+574,nokia,Nokia,NOK,42866438144,Finland,tech
+575,dollarama,Dollarama,DOL.TO,42809613917,Canada,retail
+576,sea,Sea Limited,SE,42775916544,Singapore,internet|tech|video-games|e-commerce|financial-services|entertainment
+577,fomento-economico-mexicano,Fomento Económico Mexicano (FEMSA),FMX,42770583190,Mexico,beverages
+578,rockwell-automation,Rockwell Automation,ROK,42767466496,USA,
+579,sse,SSE,SSE.L,42766796112,UK,electricity|utilities|energy
+580,rosneft,Rosneft,ROSN.ME,42762692368,Russia,oil-gas|energy
+581,assa-abloy,Assa Abloy,ASSA-B.ST,42673943901,Sweden,
+582,state-street-corporation,State Street Corporation,STT,42591096832,USA,banks|financial-services
+583,cathay-financial-holding,Cathay Financial Holding,2882.TW,42497542290,Taiwan,banks|insurance|financial-services
+584,carrier,Carrier Global,CARR,42421604352,USA,
+585,rocket-companies,Rocket Companies,RKT,42383986688,USA,financial-services|real-estate
+586,otsuka-holdings,Otsuka Holdings,4578.T,42348243414,Japan,pharmaceuticals|biotech
+587,take-2-interactive,Take-Two Interactive,TTWO,42343944192,USA,tech|video-games|entertainment
+588,jardine-matheson,Jardine Matheson,J36.SI,42315490000,Hong Kong,investment|conglomerate
+589,iqvia,IQVIA,IQV,42162429952,USA,tech|it-services|professional-services
+590,sandoz-group,Sandoz Group,SDZ.SW,42117589655,Switzerland,pharmaceuticals|biotech
+591,vale,Vale,VALE,41874587648,Brazil,mining
+592,abu-dhabi-commercial-bank-adcb,Abu Dhabi Commercial Bank (ADCB),ADCB.AE,41835779135,UAE,banks|financial-services
+593,woodside-energy,Woodside Energy,WDS,41520029696,Australia,oil-gas|energy
+594,jbs,JBS N.V.,JBS,41511768064,Brazil,food
+595,ameriprise-financial,Ameriprise Financial,AMP,41436024832,USA,financial-services
+596,poste-italiane,Poste Italiane,PST.MI,41370149597,Italy,delivery
+597,sandvik,Sandvik,SAND.ST,41351274481,Sweden,machinery|manufacturing|engineering
+598,daikin,Daikin,6367.T,41339556055,Japan,manufacturing
+599,natera,Natera,NTRA,41281351680,USA,diagnostics
+600,ambev,Ambev,ABEV,41155420160,Brazil,beverages
+601,haleon,Haleon,HLN,41084006400,UK,consumer-goods
+602,china-cssc,China State Shipbuilding Corporation (CSSC),600150.SS,41083465878,China,defense|manufacturing|shipbuilding
+603,dubai-electricity-and-water-authority,Dubai Electricity and Water Authority (DEWA),DEWA.AE,40840772766,UAE,electricity|utilities|energy
+604,zijin-gold-international-company-limited,Zijin Gold International Company Limited,2259.HK,40796187776,Hong Kong,mining|gold-mining
+605,royalty-pharma,Royalty Pharma,RPRX,40784592896,UK,pharmaceuticals|biotech
+606,rheinmetall,Rheinmetall,RHM.F,40747638950,Germany,defense
+607,swisscom,Swisscom,SCMN.SW,40739325388,Switzerland,telecom
+608,itc,ITC,ITC.NS,40726501833,India,tobacco
+609,guotai-junan-securities,Guotai Junan Securities,601211.SS,40618045173,China,banks|financial-services|investment
+610,power-corp-canada,Power Corporation of Canada,POW.TO,40585680944,Canada,
+611,bank-central-asia,Bank Central Asia,BBCA.JK,40446012473,Indonesia,banks|financial-services
+612,eternal-zomato,Eternal (Zomato),ETERNAL.NS,40432721854,India,internet|tech|food
+613,fairfax-financial,Fairfax Financial,FFH.TO,40353879507,Canada,insurance|financial-services
+614,sun-hung-kai-properties,Sun Hung Kai Properties,0016.HK,40176244850,Hong Kong,real-estate
+615,paychex,Paychex,PAYX,40097640448,USA,professional-services
+616,dai-ichi-life,Dai-ichi Life Holdings,8750.T,40023557987,Japan,insurance
+617,amec,AMEC,688012.SS,39884404450,China,semiconductors|tech
+618,chunghwa-telecom,Chunghwa Telecom,CHT,39881031680,Taiwan,telecom
+619,btg-pactual,BTG Pactual,BPAC3.SA,39796754741,Brazil,banks|financial-services
+620,sabic,SABIC,2010.SR,39728327346,S. Arabia,chemicals
+621,sompo-holdings,Sompo Holdings,8630.T,39578654766,Japan,insurance
+622,hindustan-aeronautics,Hindustan Aeronautics,HAL.NS,39517177043,India,aerospace|defense
+623,workday,Workday,WDAY,39505620992,USA,software|tech
+624,aig,American International Group,AIG,39463567360,USA,insurance
+625,tko-group,TKO Group Holdings,TKO,39450165248,USA,entertainment
+626,adani-power,Adani Power,ADANIPOWER.NS,39440622064,India,electricity|energy
+627,kb-financial-group,KB Financial Group,KB,39408025600,S. Korea,banks|financial-services
+628,kroger,Kroger,KR,39396225024,USA,retail
+629,revolution-medicines,Revolution Medicines,RVMD,39395483648,USA,pharmaceuticals|biotech
+630,japan-post,Japan Post Holdings,6178.T,39346618654,Japan,delivery
+631,skandinaviska-enskilda-banken,Skandinaviska Enskilda Banken,SEB-A.ST,39202283055,Sweden,banks|financial-services
+632,carnival-cruise-line,Carnival Corporation,CCL,39181938688,USA,travel
+633,cboe,Cboe Global Markets,CBOE,39173914624,USA,financial-services|exchanges
+634,anglogold-ashanti,AngloGold Ashanti,AU,39160389632,South Africa,mining|gold-mining
+635,cbre-group,CBRE Group,CBRE,39019610112,USA,investment|real-estate
+636,estee-lauder,Estee Lauder,EL,38992191488,USA,consumer-goods
+637,sysco,Sysco,SYY,38854930432,USA,food
+638,compagnie-de-saint-gobain,Compagnie de Saint-Gobain,SGO.PA,38832451538,France,manufacturing
+639,wec-energy,WEC Energy Group,WEC,38829318144,USA,electricity|utilities|energy
+640,martin-marietta,Martin Marietta Materials,MLM,38784466944,USA,
+641,ultratech-cement,UltraTech Cement,ULTRACEMCO.NS,38766624777,India,
+642,talanx,Talanx,TLX.DE,38698104326,Germany,insurance|financial-services
+643,hannover-rueck,Hannover Rück,HNR1.DE,38645248147,Germany,insurance
+644,novatek,Novatek,NVTK.ME,38583366943,Russia,oil-gas|energy
+645,muyuan-foods,Muyuan Foods,002714.SZ,38525825511,China,food
+646,dr-horton,D. R. Horton,DHI,38485598208,USA,construction
+647,henkel,Henkel,HEN3.DE,38421936095,Germany,consumer-goods|chemicals
+648,samsung-ct-corporation,Samsung C&T Corporation,028260.KS,38400708552,S. Korea,construction|engineering
+649,eoptolink-technology,Eoptolink Technology,300502.SZ,38327238782,China,networking-hardware|electronics|manufacturing|telecom-equipment
+650,experian,Experian,EXPGF,38166908928,Ireland,financial-services
+651,rocket-lab-usa,Rocket Lab,RKLB,38110412800,USA,aerospace
+652,comfort-systems,Comfort Systems USA,FIX,38036672512,USA,
+653,oriental-land,Oriental Land,4661.T,38015279543,Japan,entertainment|travel
+654,samsung-life-insurance,Samsung Life Insurance,032830.KS,38008471104,S. Korea,insurance
+655,celltrion,Celltrion,068270.KS,37855684818,S. Korea,pharmaceuticals|biotech
+656,prudential-financial,Prudential Financial,PRU,37849194496,USA,insurance
+657,sun-life-financial,Sun Life Financial,SLF,37830197248,Canada,insurance|financial-services
+658,goodman,Goodman Group,GMG.AX,37813857493,Australia,investment|reit|real-estate
+659,telstra,Telstra,TLS.AX,37666836854,Australia,telecom
+660,insmed,Insmed,INSM,37518045184,USA,pharmaceuticals|biotech
+661,legrand,Legrand,LR.PA,37353451434,France,electronics|manufacturing
+662,bank-of-jiangsu,Bank of Jiangsu,600919.SS,37341775044,China,banks|financial-services
+663,saab,SAAB AB,SAAB-B.ST,37200314108,Sweden,aerospace|defense
+664,commerzbank,Commerzbank,CBK.F,37051281872,Germany,banks|financial-services
+665,mercedes-benz-group,Mercedes-Benz,MBG.DE,37013094698,Germany,automakers|manufacturing|autonomous-driving
+666,antofagasta,Antofagasta,ANTO.L,36841335373,UK,mining|conglomerate
+667,pseg,PSEG,PEG,36730617856,USA,electricity|energy
+668,adani-enterprises,Adani Enterprises,ADANIENT.NS,36710651545,India,conglomerate
+669,china-general-nuclear-power-group-cgn,China General Nuclear Power Group (CGN),003816.SZ,36671703368,China,electricity|energy
+670,crown-castle,Crown Castle,CCI,36582875136,USA,investment|reit|real-estate|telecom
+671,divis-laboratories,Divis Laboratories,DIVISLAB.NS,36480907391,India,pharmaceuticals|biotech
+672,schindler-group,Schindler Group,SCHN.SW,36350108831,Switzerland,manufacturing
+673,pure-storage,Everpure,P,36348432384,USA,tech
+674,daimler-truck,Daimler Truck,DTG.F,36345836289,Germany,manufacturing
+675,vulcan-materials,Vulcan Materials,VMC,36295802880,USA,
+676,toyota-tsusho,Toyota Tsusho,8015.T,36236169485,Japan,
+677,rbi,Restaurant Brands International,QSR,36048740352,Canada,food|restaurants
+678,ctbc-financial-holding,CTBC Financial Holding,2891.TW,35904337389,Taiwan,banks|financial-services
+679,jingdong-mall,JD.com,JD,35815260160,China,internet|tech|e-commerce|retail
+680,leonardo,Leonardo,LDO.MI,35696422148,Italy,aerospace|defense
+681,elbit-systems,Elbit Systems,ESLT,35694206976,Israel,aerospace|defense
+682,stmicroelectronics,STMicroelectronics,STM,35640414208,Switzerland,semiconductors|tech|tech-hardware|manufacturing
+683,bmw,BMW,BMW.DE,35626305454,Germany,automakers|manufacturing
+684,kongsberg-gruppen,Kongsberg Gruppen,KOG.OL,35548772299,Norway,aerospace|defense
+685,sika,Sika,SIKA.SW,35474358636,Switzerland,chemicals
+686,banca-monte-dei-paschi-di-siena,Banca Monte dei Paschi di Siena,BMPS.MI,35462430070,Italy,banks|financial-services
+687,hershey-company,The Hershey Company,HSY,35407720448,USA,food
+688,acwa-power,ACWA POWER Company,2082.SR,35300377235,S. Arabia,electricity|utilities|renewable-energy|energy
+689,eqt,EQT,EQT.ST,35220128011,Sweden,investment
+690,ge-healthcare-technologies,GE HealthCare Technologies,GEHC,35194404864,USA,manufacturing
+691,old-dominion-freight-line,Old Dominion Freight Line,ODFL,35154526208,USA,transportation
+692,paramount-skydance,Skydance,SKYD,35133009920,USA,media|entertainment
+693,ping-an-bank,Ping An Bank,000001.SZ,35129224840,China,banks|financial-services
+694,heidelbergcement,HeidelbergCement,HEI.DE,35086356053,Germany,
+695,genmab,Genmab,GMAB,35080581120,Denmark,pharmaceuticals|biotech
+696,bank-of-ningbo,Bank of Ningbo,002142.SZ,35041438079,China,banks|financial-services
+697,orix,ORIX,IX,34981068800,Japan,banks|financial-services
+698,banco-santander-brasil,Banco Santander Brasil,BSBR,34975682560,Brazil,banks|financial-services
+699,weg-on,WEG ON,WEGE3.SA,34943944079,Brazil,
+700,the-hartford,The Hartford,HIG,34841288704,USA,insurance|financial-services
+701,alcon,Alcon,ALC,34800177152,Switzerland,medical-devices
+702,sharkninja,SharkNinja,SN,34676207616,USA,
+703,jsw-steel,JSW Steel,JSWSTEEL.NS,34655493120,India,
+704,extra-space-storage,Extra Space Storage,EXR,34515046400,USA,real-estate
+705,3i,3i Group,III.L,34462392952,UK,investment
+706,intact-financial,Intact Financial,IFC.TO,34460000151,Canada,insurance
+707,okta,Okta,OKTA,34399817728,USA,software|internet|tech|it-security
+708,imperial-brands,Imperial Brands,IMB.L,34336086179,UK,tobacco
+709,netapp,NetApp,NTAP,34242377728,USA,software|tech
+710,volkswagen,Volkswagen,VOW3.DE,34238759984,Germany,automakers|manufacturing
+711,emaar-properties,Emaar Properties,EMAAR.AE,34221191683,UAE,real-estate
+712,kone,KONE,KNEBV.HE,34212765287,Finland,engineering|professional-services
+713,abn-amro,ABN AMRO,ABN.AS,34130166450,Netherlands,banks|financial-services
+714,daiichi-sankyo,Daiichi Sankyō,4568.T,34070162801,Japan,pharmaceuticals|biotech
+715,nanya-technology,Nanya Technology,2408.TW,33933029472,Taiwan,semiconductors|tech|tech-hardware|electronics
+716,mindray,Mindray,300760.SZ,33563215487,China,medical-devices|manufacturing
+717,bridgestone,Bridgestone,5108.T,33545495240,Japan,
+718,universal-music-group,Universal Music Group,UMG.AS,33490751290,Netherlands,entertainment
+719,united-airlines,United Airlines Holdings,UAL,33464119296,USA,transportation|travel|airlines
+720,ahold-delhaize,Ahold Delhaize,AD.AS,33451951617,Netherlands,retail|food
+721,komatsu,Komatsu,6301.T,33435762502,Japan,machinery|manufacturing
+722,teradyne,Teradyne,TER,33383374848,USA,electronics
+723,unimicron,Unimicron,3037.TW,33361592012,Taiwan,tech|tech-hardware|electronics
+724,techtronic-industries,Techtronic Industries,0669.HK,33348907565,Hong Kong,electronics|manufacturing
+725,arch-capital,Arch Capital,ACGL,33262180352,Bermuda,insurance
+726,mettler-toledo,Mettler Toledo,MTD,33253969920,USA,scientific-instruments|manufacturing
+727,quanta-computer,Quanta Computer,2382.TW,33247722586,Taiwan,tech|tech-hardware|electronics|manufacturing
+728,prysmian-group,Prysmian Group,PRY.MI,33142708472,Italy,
+729,vodafone,Vodafone,VOD,33092358144,UK,telecom
+730,bharat-electronics,Bharat Electronics,BEL.NS,33078886065,India,electronics|aerospace|defense
+731,pko-bank-polski,PKO Bank Polski,PKO.WA,33004913412,Poland,banks|financial-services
+732,pkn-orlen,ORLEN,PKN.WA,32997158702,Poland,oil-gas|energy
+733,zoetis,Zoetis,ZTS,32990840832,USA,pharmaceuticals|biotech
+734,bank-leumi,Bank Leumi,LUMI.TA,32967761401,Israel,banks|financial-services
+735,sunbelt-rentals,Sunbelt Rentals,SUNB,32906170368,USA,
+736,ciena,Ciena,CIEN,32869797888,USA,telecom|telecom-equipment
+737,gree-electric-appliances,Gree Electric Appliances,000651.SZ,32843376310,China,electronics|manufacturing
+738,ntpc-limited,NTPC Limited,NTPC.NS,32813383814,India,electricity|utilities|energy
+739,united-microelectronics,United Microelectronics,UMC,32797421568,Taiwan,semiconductors|tech
+740,wanhua-chemical,Wanhua Chemical,600309.SS,32763856738,China,chemicals
+741,yili-group,Yili Group,600887.SS,32722118469,China,
+742,resmed,ResMed,RMD,32702740480,USA,medical-devices
+743,gold-fields,Gold Fields,GFI,32620396544,South Africa,mining|gold-mining
+744,ericsson,Ericsson,ERIC,32572880896,Sweden,tech|telecom-equipment
+745,foshan-haitian-flavouring-and-food,Foshan Haitian Flavouring and Food,603288.SS,32375615279,China,food
+746,dassault-systemes,Dassault Systèmes,DSY.PA,32324074512,France,software|tech
+747,naturgy,Naturgy,NTGY.MC,32306752084,Spain,electricity|utilities|energy
+748,ck-hutchison-holdings,CK Hutchison Holdings,0001.HK,32247249997,Hong Kong,telecom|conglomerate
+749,ingersoll-rand,Ingersoll Rand,IR,32123254784,Ireland,
+750,fanuc,Fanuc,6954.T,32115128709,Japan,robotics|machinery|manufacturing
+751,ptt-pcl,PTT PCL,PTT-R.BK,32008668088,Thailand,oil-gas|energy
+752,asm-international,ASM International,ASM.AS,31978267203,Netherlands,semiconductors|tech|engineering
+753,willis-wowers-watson,Willis Towers Watson,WTW,31911886848,UK,insurance
+754,atlassian,Atlassian,TEAM,31829178368,Australia,software|tech
+755,astera-labs,Astera Labs,ALAB,31796355072,USA,semiconductors|tech|tech-hardware
+756,bajaj-finserv,Bajaj Finserv,BAJAJFINSV.NS,31700242904,India,financial-services
+757,swiss-life,Swiss Life,SLHN.SW,31687833519,Switzerland,insurance
+758,roivant-sciences,Roivant Sciences,ROIV,31663337472,UK,pharmaceuticals|biotech
+759,charter-communications,Charter Communications,CHTR,31562311680,USA,telecom
+760,astellas-pharma,Astellas Pharma,4503.T,31548515771,Japan,pharmaceuticals|biotech
+761,haier-smart-home,Haier Smart Home,600690.SS,31534864159,China,
+762,axon,Axon Enterprise,AXON,31524638720,USA,
+763,microchip-technology,Microchip Technology,MCHP,31472453632,USA,semiconductors|tech|tech-hardware
+764,nutrien,Nutrien,NTR,31413526528,Canada,mining
+765,american-water-works,American Water,AWK,31398803456,USA,utilities
+766,kuhne-nagel,Kühne + Nagel,KNIN.SW,31334458761,Switzerland,transportation
+767,eqt-corporation,EQT Corporation,EQT,31296237568,USA,oil-gas|energy
+768,cez-group,ČEZ Group,CEZ.PR,31254293564,Czech Republic,electricity|oil-gas|energy
+769,aselsan,Aselsan,ASELS.IS,31237644973,Turkey,defense
+770,gazprom,Gazprom,GAZP.ME,31237312965,Russia,oil-gas|energy
+771,woolworths-group,Woolworths Group,WOW.AX,31213584616,Australia,retail
+772,7-eleven,7-Eleven,3382.T,31176330846,Japan,retail
+773,repsol,Repsol,REP.MC,31157163348,Spain,oil-gas|energy
+774,shinhan-financial-group,Shinhan Financial Group,SHG,30980368384,S. Korea,financial-services
+775,pacific-gas-and-electric,PG&E Corporation,PCG,30977173504,USA,electricity|oil-gas|energy
+776,china-international-capital-corporation,China International Capital Corporation,601995.SS,30947896139,China,financial-services
+777,fresenius,Fresenius,FRE.DE,30940955836,Germany,healthcare
+778,george-weston,George Weston,WN.TO,30844916783,Canada,food
+779,dsm-firmenich,DSM-Firmenich,DSFIR.AS,30762818305,Switzerland,food
+780,renesas-electronics,Renesas Electronics,6723.T,30762330305,Japan,semiconductors|tech|tech-hardware|electronics
+781,svenska-handelsbanken,Svenska Handelsbanken,SHB-A.ST,30761712544,Sweden,banks|financial-services
+782,transurban,Transurban,TCL.AX,30743366277,Australia,
+783,iron-mountain,Iron Mountain,IRM,30676881408,USA,professional-services
+784,denso,Denso,6902.T,30664623206,Japan,manufacturing
+785,centene,Centene,CNC,30664511488,USA,healthcare|insurance
+786,fortis,Fortis,FTS,30648834048,Canada,electricity|utilities|energy
+787,illumina,Illumina,ILMN,30639167488,USA,biotech|manufacturing
+788,labcorp,LabCorp,LH,30572613632,USA,pharmaceuticals|biotech
+789,coupang,Coupang,CPNG,30567636992,USA,internet|tech|e-commerce|retail
+790,steel-dynamics,Steel Dynamics,STLD,30424586240,USA,
+791,ameren,Ameren,AEE,30388353024,USA,electricity|energy
+792,bajaj-auto,Bajaj Auto,BAJAJ-AUTO.NS,30325495534,India,
+793,disco-corp,Disco Corp.,6146.T,30178997610,Japan,semiconductors|tech
+794,otp-bank,OTP Bank,OTP.BD,30168722059,Hungary,banks|financial-services
+795,adidas,Adidas,ADS.DE,30108964103,Germany,
+796,teledyne,Teledyne Technologies,TDY,30084567040,USA,conglomerate
+797,lenovo,Lenovo,0992.HK,30079874005,Hong Kong,tech|tech-hardware|electronics
+798,oil-and-natural-gas,Oil & Natural Gas,ONGC.NS,30060047037,India,oil-gas|energy
+799,tenaris,Tenaris,TS,29996396544,Luxembourg,manufacturing
+800,pembina-pipeline,Pembina Pipeline,PBA,29922754560,Canada,oil-gas|energy|transportation
+801,prudential,Prudential,PUK,29910630400,UK,insurance
+802,mitsubishi-estate,Mitsubishi Estate,8802.T,29872867731,Japan,real-estate
+803,china-national-nuclear-power,China National Nuclear Power,601985.SS,29841726524,China,defense|energy|uranium
+804,cmoc-group-limited,CMOC,3993.HK,29826001242,China,mining
+805,novozymes,Novonesis,NZYM.VI,29747238469,Denmark,biotech
+806,raymond-james,Raymond James Financial,RJF,29747189760,USA,financial-services
+807,capitec-bank,Capitec Bank,CPI.JO,29708241800,South Africa,banks|financial-services
+808,archer-daniels-midland,Archer Daniels Midland (ADM),ADM,29668802560,USA,food
+809,expedia,Expedia Group,EXPE,29443184640,USA,internet|tech|travel|online-travel
+810,copart,Copart,CPRT,29343021056,USA,internet|e-commerce
+811,dollar-general,Dollar General,DG,29276481536,USA,retail
+812,bank-hapoalim,Bank Hapoalim,POLI.TA,29231919664,Israel,banks|financial-services
+813,quest-diagnostics,Quest Diagnostics,DGX,29230966784,USA,diagnostics
+814,sumitomo-mitsui-trust,Sumitomo Mitsui Trust Holdings,8309.T,29213692735,Japan,financial-services
+815,china-state-construction-engineering,China State Construction Engineering,601668.SS,29202125698,China,construction|engineering
+816,kraft-heinz,Kraft Heinz,KHC,29145989120,USA,food
+817,tdk,TDK,6762.T,29100592688,Japan,electronics
+818,sampo,Sampo,SAMPO.HE,29098191385,Finland,insurance
+819,fujifilm,Fujifilm,4901.T,29048045804,Japan,conglomerate
+820,verisign,VeriSign,VRSN,29028714496,USA,internet
+821,ryanair,Ryanair,RYAAY,28990789632,Ireland,transportation|travel|airlines
+822,anta-sports,Anta Sports,2020.HK,28967837550,China,
+823,bandai-namco,Bandai Namco,7832.T,28959094356,Japan,tech|video-games|entertainment
+824,sumitomo-denki-kogyo,Sumitomo Denki Kōgyō,5802.T,28950445758,Japan,manufacturing
+825,cheniere-energy-partners,"Cheniere Energy
+Partners",CQP,28940357632,USA,oil-gas|energy
+826,kia,Kia,000270.KS,28929012733,S. Korea,automakers|manufacturing
+827,advanced-info-service,Advanced Info Service (AIS),ADVANC.BK,28884321214,Thailand,telecom
+828,dassault-aviation,Dassault Aviation,AM.PA,28883830212,France,defense|manufacturing
+829,aviva,Aviva,AV.L,28877188006,UK,insurance
+830,orsted,Ørsted,ORSTED.CO,28778295211,Denmark,electricity|energy
+831,fortescue,Fortescue,FMG.AX,28776503457,Australia,mining
+832,china-everbright-bank,China Everbright Bank,601818.SS,28752307167,China,banks|financial-services
+833,corpay,Corpay,CPAY,28748300288,USA,financial-services
+834,atmos-energy,Atmos Energy,ATO,28701777920,USA,utilities
+835,maybank,Maybank,MLYBY,28666521600,Malaysia,banks
+836,accton-technology,Accton Technology,2345.TW,28609675451,Taiwan,networking-hardware|electronics|manufacturing|telecom-equipment
+837,veolia,Veolia,VIE.PA,28499088348,France,
+838,hochtief,Hochtief,HOT.F,28434550475,Germany,construction
+839,publicis-groupe,Publicis Groupe,PUB.PA,28417838335,France,professional-services
+840,dexcom,DexCom,DXCM,28389023744,USA,biotech|medical-devices
+841,credicorp,Credicorp,BAP,28386054144,Bermuda,banks|financial-services
+842,dte-energy,DTE Energy,DTE,28378873856,USA,electricity|utilities|energy
+843,formula-one-group,Formula One Group,FWONK,28373149696,USA,entertainment
+844,hansoh-pharma,Hansoh Pharma,3692.HK,28282044539,China,pharmaceuticals|biotech
+845,northern-trust,Northern Trust,NTRS,28254377984,USA,financial-services
+846,amadeus-it-group,Amadeus IT Group,AMS.MC,28177820777,Spain,software|tech|travel
+847,venture-global,Venture Global,VG,28122140672,USA,oil-gas|energy
+848,mt-bank,M&T Bank,MTB,28110997504,USA,banks|financial-services
+849,veralto,Veralto,VLTO,28105979904,USA,
+850,wr-berkley,W. R. Berkley,WRB,27960279040,USA,insurance
+851,east-japan-railway,East Japan Railway,9020.T,27904516874,Japan,transportation|railways
+852,hanwha-aerospace,Hanwha Aerospace,012450.KS,27904475847,S. Korea,aerospace|manufacturing
+853,cognizant-technology-solutions,Cognizant Technology Solutions,CTSH,27903639552,USA,it-services|professional-services
+854,qbe-insurance,QBE Insurance,QBE.AX,27890101058,Australia,insurance
+855,adyen,Adyen,ADYEN.AS,27865380258,Netherlands,tech|financial-services
+856,cincinnati-financial,Cincinnati Financial,CINF,27809929216,USA,insurance
+857,emcor,Emcor,EME,27788875776,USA,construction
+858,resona-holdings,Resona Holdings,8308.T,27747771576,Japan,banks|financial-services
+859,life-insurance-corporation-of-india,Life Insurance Corporation of India (LIC),LICI.NS,27666789919,India,insurance
+860,allegheny-technologies,ATI Inc.,ATI,27597815808,USA,
+861,bt-group,BT Group,BT-A.L,27559722095,UK,telecom
+862,huntington-bancshares,Huntington Bancshares,HBAN,27530188800,USA,banks|financial-services
+863,epiroc,Epiroc,EPI-A.ST,27495658099,Sweden,machinery|manufacturing
+864,philips,Philips,PHG,27470954496,Netherlands,electronics
+865,cameco,Cameco,CCJ,27442933760,Canada,energy|mining|uranium
+866,hexagon,Hexagon AB,HEXA-B.ST,27399997253,Sweden,scientific-instruments
+867,microstrategy,"Strategy 
+ (MicroStrategy)",MSTR,27383470080,USA,software|tech
+868,bper-banca,BPER Banca,BPE.MI,27375328470,Italy,banks|financial-services
+869,centerpoint-energy,CenterPoint Energy,CNP,27370299392,USA,electricity|energy
+870,firstrand,FirstRand,FSR.JO,27366255200,South Africa,banks|financial-services
+871,echostar,EchoStar,ECHO,27337396224,USA,telecom
+872,tradeweb,Tradeweb,TW,27325667328,USA,financial-services
+873,caseys-general-stores,Casey's General Stores,CASY,27267276800,USA,
+874,banorte,Banorte,GFNORTEO.MX,27253539372,Mexico,financial-services
+875,otis-worldwide,Otis Worldwide,OTIS,27232223232,USA,manufacturing
+876,naspers,Naspers,NPSNY,27228377088,South Africa,internet|media|entertainment
+877,konami,Konami Holdings,9766.T,27200846689,Japan,tech|video-games|entertainment
+878,international-container-terminal-services,International Container Terminal Services,ICTEF,26975186944,Philippines,
+879,verisk-analytics,Verisk Analytics,VRSK,26974785536,USA,professional-services
+880,china-coal-energy-company-limited,China Coal Energy Company Limited,601898.SS,26939381142,China,energy|mining
+881,trip-dot-com,Trip.com,TCOM,26863224832,China,internet|tech|travel|online-travel
+882,firstenergy,FirstEnergy,FE,26815135744,USA,electricity|energy
+883,national-bank-of-kuwait,National Bank of Kuwait,NBK.KW,26762354855,Kuwait,banks|financial-services
+884,dollar-tree,Dollar Tree,DLTR,26755678208,USA,retail
+885,twilio,Twilio,TWLO,26731849728,USA,software|tech
+886,eversource-energy,Eversource Energy,ES,26728839168,USA,electricity|utilities|energy
+887,nestle-india,Nestlé India,NESTLEIND.NS,26696760114,India,food
+888,ulta-beauty,ULTA Beauty,ULTA,26688946176,USA,retail
+889,fox-corporation,Fox Corporation,FOX,26670501888,USA,media
+890,adnoc-drilling-company,ADNOC Drilling Company,ADNOCDRILL.AE,26660857736,UAE,oil-gas|energy
+891,global-unichip-corp,Global Unichip Corp.,3443.TW,26644039587,Taiwan,semiconductors|tech|tech-hardware
+892,asian-paints,Asian Paints,ASIANPAINT.NS,26612580475,India,
+893,powergrid-india,Powergrid Corporation of India,POWERGRID.NS,26489411807,India,electricity
+894,vici-properties,VICI Properties,VICI,26431557632,USA,investment|reit|real-estate
+895,aristocrat,Aristocrat,ALL.AX,26428695743,Australia,video-games|entertainment
+896,banco-bradesco,Banco Bradesco,BBD,26406117376,Brazil,banks|financial-services
+897,ppg-industries,PPG Industries,PPG,26399760384,USA,chemicals
+898,teck-resources,Teck Resources,TECK,26390351872,Canada,mining
+899,nebius-group,Nebius Group,NBIS,26365609984,Netherlands,software|internet|tech
+900,standard-bank-group,Standard Bank Group,SBK.JO,26365554900,South Africa,banks|financial-services
+901,h-m,H&M,HM-B.ST,26358313740,Sweden,retail
+902,michelin,Michelin,ML.PA,26354799935,France,
+903,dover,Dover Corporation,DOV,26259030016,USA,manufacturing
+904,darden-restaurants,Darden Restaurants,DRI,26203971584,USA,food|restaurants
+905,coinbase,Coinbase,COIN,26187751424,USA,internet|tech|financial-services
+906,gulf-energy-development-public-company,Gulf Development Public Company,GULF.BK,26160104606,Thailand,energy
+907,wiwynn,Wiwynn,6669.TW,26157010595,Taiwan,tech|tech-hardware
+908,verbund,Verbund AG,OEWA.F,26144323882,Austria,electricity|utilities|energy
+909,church-and-dwight,Church & Dwight,CHD,26141728768,USA,consumer-goods
+910,helvetia-baloise-holding-ag,Helvetia Baloise Holding AG,HBAN.SW,26124884647,Switzerland,insurance
+911,intercontinental-hotels-group,InterContinental Hotels Group,IHG,26097913856,UK,travel
+912,yuanta-financial-holding,Yuanta Financial Holding,2885.TW,26096700416,Taiwan,banks|financial-services
+913,canon,Canon,7751.T,26095498432,Japan,tech|tech-hardware|electronics
+914,fiserv,Fiserv,FISV,26078318592,USA,tech|financial-services
+915,aercap,AerCap,AER,26070423552,Ireland,
+916,ecopetrol,Ecopetrol,EC,25944633344,Colombia,oil-gas|energy
+917,expeditors,Expeditors International,EXPD,25924468736,USA,transportation
+918,hp,HP,HPQ,25808179200,USA,tech|tech-hardware|electronics
+919,suzuki-motor,Suzuki Motor,7269.T,25744450018,Japan,automakers|manufacturing
+920,mitsui-fudosan,Mitsui Fudosan,8801.T,25737765683,Japan,real-estate
+921,central-japan-railway,Central Japan Railway,9022.T,25735287240,Japan,transportation|railways
+922,hyundai-mobis,Hyundai Mobis,012330.KS,25733239510,S. Korea,manufacturing
+923,bending-spoons,Bending Spoons,BSP,25731039232,Italy,internet|tech
+924,ajinomoto,Ajinomoto,2802.T,25681914750,Japan,food
+925,coal-india,Coal India,COALINDIA.NS,25666672826,India,energy|mining
+926,ppl,PPL,PPL,25657409536,USA,electricity|energy
+927,yankuang-energy,Yankuang Energy (Yanzhou Coal Mining),600188.SS,25653055479,China,energy|mining
+928,clp-group,CLP Group,0002.HK,25609755147,Hong Kong,electricity|energy
+929,sany-heavy-industry,Sany Heavy Industry,600031.SS,25607841065,China,manufacturing
+930,zoom,Zoom,ZM,25587941376,USA,software|internet|tech
+931,hapag-lloyd,Hapag-Lloyd,HLAG.DE,25561338177,Germany,transportation
+932,nomura-research-institute,Nomura Research Institute,4307.T,25551768920,Japan,professional-services
+933,itausa,Itaúsa,ITSA3.SA,25539094930,Brazil,conglomerate
+934,sf-express,S.F. Express,002352.SZ,25538352514,China,delivery
+935,west-pharma,West Pharmaceutical Services,WST,25351047168,USA,pharmaceuticals
+936,celestica,Celestica,CLS,25327665152,Canada,electronics|manufacturing
+937,hana-financial-group,Hana Financial Group,086790.KS,25294819618,S. Korea,financial-services
+938,exor,Exor,EXO.AS,25192605296,Netherlands,investment
+939,halliburton,Halliburton,HAL,25123962880,USA,oil-gas|energy
+940,omnicom,Omnicom Group,OMC,25065129984,USA,professional-services
+941,international-consolidated-airlines,International Consolidated Airlines,BABWF,25006200832,Spain,transportation|travel|airlines
+942,cerebras-systems,Cerebras Systems,CBRS,24983175168,USA,semiconductors|tech|tech-hardware|artificial-intelligence
+943,dmart,DMart,DMART.NS,24908600580,India,retail
+944,nomura-holdings,Nomura Holdings,NMR,24871249920,Japan,banks|financial-services
+945,flex,Flex,FLEX,24831459328,Singapore,electronics|manufacturing
+946,sk-group,SK Group,034730.KS,24809285214,S. Korea,it-services|telecom
+947,bank-rakyat-indonesia,Bank Rakyat Indonesia,BBRI.JK,24784366274,Indonesia,banks|financial-services
+948,mtn-group,MTN Group,MTN.JO,24756568200,South Africa,telecom
+949,z-ai,Z.AI,2513.HK,24675207700,China,software|tech|artificial-intelligence
+950,hindustan-zinc,Hindustan Zinc,HINDZINC.NS,24670532957,India,
+951,bank-of-nanjing,Bank of Nanjing,601009.SS,24639387622,China,banks|financial-services
+952,omv,OMV,OMV.F,24596414391,Austria,oil-gas|energy
+953,china-resources-land,China Resources Land,1109.HK,24561945638,Hong Kong,real-estate
+954,mtr-corporation,MTR Corporation,0066.HK,24559088411,Hong Kong,
+955,coreweave,CoreWeave,CRWV,24497336320,USA,tech|artificial-intelligence
+956,fujikura,Fujikura,5803.T,24492093435,Japan,electronics|manufacturing
+957,eicher-motors,Eicher Motors,EICHERMOT.NS,24451115337,India,manufacturing
+958,taishin-financial-holdings,Taishin Financial Holdings,2887.TW,24396718893,Taiwan,banks|financial-services
+959,brown-and-brown,Brown & Brown,BRO,24379351040,USA,insurance
+960,smc,SMC corp,6273.T,24377645492,Japan,manufacturing
+961,edison-international,Edison International,EIX,24357031936,USA,electricity|utilities|energy
+962,new-china-life-insurance,New China Life Insurance,601336.SS,24340002507,China,insurance
+963,us-foods,US Foods,USFD,24334237696,USA,food
+964,hydro-one,Hydro One,H.TO,24314349615,Canada,electricity|utilities|energy
+965,inpex,Inpex,1605.T,24250351169,Japan,oil-gas|energy
+966,on-semiconductor,ON Semiconductor,ON,24180406272,USA,semiconductors|tech|electronics
+967,steris,Steris,STE,24145659904,Ireland,
+968,formosa-petrochemical,Formosa Petrochemical,6505.TW,24128395118,Taiwan,oil-gas|energy
+969,doosan-enerbility,Doosan Enerbility,034020.KS,24089554991,S. Korea,energy
+970,moore-threads,Moore Threads,688795.SS,24086597195,China,tech|tech-hardware
+971,boe-tech,BOE Technology,000725.SZ,24084578234,China,electronics|manufacturing
+972,grupo-acs,Grupo ACS,ACS.MC,24041234345,Spain,construction|engineering
+973,constellation-brands,Constellation Brands,STZ,24034916352,USA,beverages
+974,gigadevice-semiconductor,GigaDevice Semiconductor,603986.SS,23933364710,China,semiconductors|tech|tech-hardware
+975,samsara,Samsara,IOT,23852490752,USA,software|tech|tech-hardware
+976,aib-group-allied-irish-banks,AIB Group (Allied Irish Banks),A5G.IR,23849573203,Ireland,banks|financial-services
+977,shengyi-technology-sytech,Shengyi Technology (SYTECH),600183.SS,23803778350,China,electronics|manufacturing
+978,jabil,Jabil,JBL,23769597952,USA,electronics|manufacturing
+979,bombardier,Bombardier,BBD-B.TO,23754727208,Canada,aerospace|manufacturing
+980,abu-dhabi-islamic-bank-adib,Abu Dhabi Islamic Bank (ADIB),ADIB.AE,23733391004,UAE,banks|financial-services
+981,incyte,Incyte,INCY,23718967296,USA,pharmaceuticals|biotech
+982,tapestry,Tapestry,TPR,23703820288,USA,
+983,citizens-financial-group,Citizens Financial Group,CFG,23638407168,USA,banks|financial-services
+984,interglobe-aviation,InterGlobe Aviation (IndiGo),INDIGO.NS,23636479149,India,transportation|travel|airlines
+985,kao,Kaō,4452.T,23635583772,Japan,consumer-goods
+986,wuxi-biologics,WuXi Biologics,WXXWY,23586574336,China,pharmaceuticals|biotech
+987,technipfmc,TechnipFMC,FTI,23530250240,UK,oil-gas|energy
+988,unity-software,Unity Software,U,23458566144,USA,software|tech|video-games
+989,coca-cola-femsa,Coca-Cola FEMSA,KOF,23436883968,Mexico,beverages
+990,sgs,SGS,SGSN.SW,23436040829,Switzerland,diagnostics|professional-services
+991,weichai-power,Weichai Power,2338.HK,23384860209,China,manufacturing
+992,htsc,Huatai Securities,601688.SS,23368992858,China,financial-services
+993,alnylam-pharmaceuticals,Alnylam Pharmaceuticals,ALNY,23294423040,USA,pharmaceuticals|biotech
+994,ck-infrastructure,CK Infrastructure,1038.HK,23288747783,Hong Kong,
+995,grasim-industries,Grasim Industries,GRASIM.NS,23213825446,India,
+996,united-therapeutics,United Therapeutics,UTHR,23153362944,USA,pharmaceuticals|biotech
+997,brookfield-renewable-partners,Brookfield Renewable Partners,BEP,23038300160,Bermuda,electricity|renewable-energy|energy
+998,las-vegas-sands,Las Vegas Sands,LVS,22966648832,USA,entertainment|travel
+999,next-plc,Next plc,NXT.L,22932991678,UK,retail
+1000,global-payments,Global Payments,GPN,22924077056,USA,tech|financial-services
+1001,yageo,Yageo,2327.TW,22901829660,Taiwan,electronics|manufacturing
+1002,edp-group,EDP Group,EDP.F,22896802093,Portugal,electricity|utilities|energy
+1003,coca-cola-hbc,Coca-Cola HBC,CCH.L,22881550355,Switzerland,beverages
+1004,northern-star,Northern Star,NST.AX,22857114521,Australia,mining|gold-mining
+1005,shriram-transport-finance,Shriram Transport Finance,SHRIRAMFIN.NS,22856871129,India,financial-services
+1006,enbw-energie,EnBW Energie,EBK.DE,22836976257,Germany,electricity|energy
+1007,markel,Markel Group,MKL,22815838208,USA,insurance|investment
+1008,china-minsheng-bank,China Minsheng Bank,600016.SS,22813243905,China,banks|financial-services
+1009,fresnillo,Fresnillo,FNLPF,22755272704,Mexico,mining|gold-mining
+1010,pultegroup,PulteGroup,PHM,22752202752,USA,construction
+1011,kyocera,Kyocera,6971.T,22750168132,Japan,manufacturing
+1012,gf-securities,GF Securities,000776.SZ,22705841580,China,financial-services
+1013,mediobanca,Mediobanca,MB.MI,22702737393,Italy,banks|financial-services
+1014,terumo,Terumo,4543.T,22687681524,Japan,medical-devices
+1015,amrize,Amrize,AMRZ,22685198336,Switzerland,
+1016,suzhou-tfc-optical-communication,Suzhou TFC Optical Communication,300394.SZ,22629226565,China,electronics|manufacturing
+1017,vestas-wind-systems,Vestas Wind Systems,VWS.CO,22601341275,Denmark,electricity|renewable-energy|energy
+1018,arxis-inc,"Arxis, Inc.",ARXS,22537834496,USA,manufacturing
+1019,xpo-logistics,XPO Logistics,XPO,22525247488,USA,transportation
+1020,wolters-kluwer,Wolters Kluwer,WKL.AS,22489559205,Netherlands,software|tech
+1021,hubbell,Hubbell,HUBB,22466248704,USA,electronics
+1022,constellation-oil-services-holding,Constellation Oil Services Holding,QG21.F,22466204822,Luxembourg,oil-gas|energy
+1023,ralph-lauren,Ralph Lauren,RL,22445056000,USA,
+1024,kinross-gold,Kinross Gold,KGC,22420537344,Canada,mining|gold-mining
+1025,pop-mart-international-group,Pop Mart International Group,9992.HK,22376993308,China,
+1026,viatris,Viatris,VTRS,22355867648,USA,pharmaceuticals|biotech
+1027,f5-networks,F5,FFIV,22332043264,USA,software|tech|it-security
+1028,z-holdings,LY Corporation,4689.T,22329416754,Japan,internet
+1029,nn-group,NN Group,NN.AS,22320560504,Netherlands,insurance|financial-services
+1030,ck-asset--holdings,CK Asset Holdings,1113.HK,22295395009,Hong Kong,real-estate
+1031,airports-of-thailand,Airports of Thailand,AOT.BK,22281993431,Thailand,travel
+1032,kering,Kering,KER.PA,22259971809,France,luxury-goods
+1033,indian-oil,Indian Oil,IOC.NS,22231078949,India,oil-gas|energy
+1034,biontech,BioNTech,BNTX,22214365184,Germany,pharmaceuticals|biotech
+1035,cms-energy,CMS Energy,CMS,22203125760,USA,electricity|utilities|energy
+1036,banco-bpm,Banco BPM,BAMI.MI,22194226629,Italy,banks|financial-services
+1037,tvs-motor,TVS Motor,TVSMOTOR.NS,22156743468,India,
+1038,snam,Snam,SRG.MI,22156242883,Italy,energy
+1039,rubrik,Rubrik,RBRK,22151501824,USA,software|tech|it-security
+1040,capgemini,Capgemini,CAP.PA,22145063129,France,it-services|professional-services
+1041,royal-gold,Royal Gold,RGLD,22133305344,USA,mining|gold-mining
+1042,nippon-steel,Nippon Steel,5401.T,22125378287,Japan,
+1043,broadridge-financial-solutions,Broadridge Financial Solutions,BR,22069288960,USA,financial-services|professional-services
+1044,seven-group-holdings,"Seven Group Holdings
+ (SGH)",SGH.AX,22061775004,Australia,investment
+1045,xylem,Xylem,XYL,22057400320,USA,
+1046,shenzhen-inovance,Shenzhen Inovance,300124.SZ,22052927390,China,
+1047,fortum,Fortum,FORTUM.HE,22039264534,Finland,electricity|energy
+1048,industrivarden,Industrivarden,INDU-A.ST,22021757157,Sweden,investment
+1049,tenet-healthcare,Tenet Healthcare,THC,21926891520,USA,healthcare
+1050,first-citizens-bancshares,First Citizens BancShares,FCNCA,21889607680,USA,banks|financial-services
+1051,viper-energy-partners,Viper Energy,VNOM,21884844032,USA,oil-gas|energy
+1052,riyad-bank,Riyad Bank,1010.SR,21866363141,S. Arabia,banks|financial-services
+1053,alfa-laval,Alfa Laval,ALFA.ST,21841837841,Sweden,
+1054,tata-steel,Tata Steel,TATASTEEL.NS,21827104955,India,
+1055,hindalco-industries,Hindalco Industries,HINDALCO.NS,21810978587,India,
+1056,qnity-electronics,Qnity Electronics,Q,21748871168,USA,semiconductors|tech|tech-hardware|electronics
+1057,loews-corporation,Loews Corporation,L,21737189376,USA,conglomerate
+1058,st-engineering,ST Engineering,S63.SI,21734228464,Singapore,engineering
+1059,crrc,CRRC,1766.HK,21671726811,China,
+1060,tyson-foods,Tyson Foods,TSN,21610655744,USA,food
+1061,ems-chemie,Ems-Chemie,EMSN.SW,21604333552,Switzerland,chemicals
+1062,geberit,Geberit,GEBN.SW,21572766011,Switzerland,
+1063,lindt,Chocoladefabriken Lindt & Sprüngli,LISP.SW,21534596992,Switzerland,food
+1064,cdw-corporation,CDW Corporation,CDW,21499652096,USA,retail
+1065,williams-sonoma,Williams-Sonoma,WSM,21473636352,USA,retail
+1066,nippon-paint,Nippon Paint,4612.T,21448581691,Japan,
+1067,wipro,Wipro,WIT,21421275136,India,it-services|professional-services
+1068,amundi,Amundi,AMUN.PA,21416616794,France,asset-management|investment
+1069,regions-financial,Regions Financial,RF,21395197952,USA,banks|financial-services
+1070,ptc,PTC,PTC,21382117376,USA,software|tech|professional-services
+1071,packaging-corporation-of-america,Packaging Corporation of America,PKG,21356881920,USA,
+1072,esun-bank,E.SUN Bank,2884.TW,21322566916,Taiwan,banks|financial-services
+1073,aluminum-corporation-of-china,Aluminum Corporation of China,601600.SS,21278532120,China,
+1074,principal,Principal Financial Group,PFG,21269504000,USA,insurance|financial-services|investment
+1075,fuyao-glass-industry-group,Fuyao Glass Industry Group,600660.SS,21261045910,China,
+1076,china-securities,China Securities (CSC Financial),601066.SS,21251203784,China,financial-services
+1077,borouge,Borouge,BOROUGE.AE,21196204487,UAE,chemicals
+1078,zhejiang-sanhua-intelligent-controls,"Zhejiang Sanhua Intelligent Controls Co.,Ltd",002050.SZ,21176477711,China,manufacturing
+1079,nisource,NiSource,NI,21141395456,USA,electricity|utilities|energy
+1080,guardant-health,Guardant Health,GH,21131667456,USA,healthcare
+1081,pbbank-public-bank,PBBank (Public Bank Bhd),1295.KL,21080757968,Malaysia,banks|financial-services
+1082,adani-green-energy,Adani Green Energy,ADANIGREEN.NS,21065907871,India,electricity|renewable-energy|energy
+1083,dlf,DLF,DLF.NS,21064606445,India,real-estate
+1084,jb-hunt,J. B. Hunt,JBHT,21056245760,USA,transportation
+1085,arca-continental,Arca Continental,AC.MX,21049226976,Mexico,beverages
+1086,nornickel,Nornickel,GMKN.ME,21009352027,Russia,mining
+1087,grupo-carso,Grupo Carso,GCARSOA1.MX,20997056767,Mexico,conglomerate
+1088,mongodb,MongoDB,MDB,20991100928,USA,software|tech
+1089,hd-hyundai-heavy-industries,HD Hyundai Heavy Industries,329180.KS,20982595621,S. Korea,manufacturing|shipbuilding
+1090,unipol-gruppo,Unipol Assicurazioni,UNI.MI,20975735139,Italy,insurance|financial-services
+1091,baidu,Baidu,BIDU,20975206400,China,internet|tech
+1092,lg-electronics,LG Electronics,066570.KS,20974912789,S. Korea,tech|tech-hardware|electronics
+1093,t-rowe-price,T. Rowe Price,TROW,20963538944,USA,investment
+1094,sungrow-power-supply,Sungrow Power Supply,300274.SZ,20950339406,China,renewable-energy|energy|manufacturing
+1095,raiffeisen-bank-international,Raiffeisen Bank International,RAW.F,20885045575,Austria,banks|financial-services
+1096,nrg-energy,NRG Energy,NRG,20860362752,USA,
+1097,mfhc,MFHC,2886.TW,20850672732,Taiwan,banks|financial-services
+1098,best-buy,Best Buy,BBY,20808806400,USA,electronics|retail
+1099,entegris,Entegris,ENTG,20791496704,USA,semiconductors|tech
+1100,al-dar-properties,Al Dar Properties,ALDAR.AE,20786901577,UAE,investment|real-estate
+1101,telefonica,Telefónica,TEF.MC,20764137949,Spain,telecom
+1102,vodacom,Vodacom,VOD.JO,20757461700,South Africa,telecom
+1103,ibiden,Ibiden,4062.T,20740694261,Japan,electronics
+1104,woodward,Woodward,WWD,20721635328,USA,aerospace|manufacturing
+1105,ke-holdings,KE Holdings,BEKE,20699082752,China,real-estate
+1106,innovent-biologics,Innovent Biologics,1801.HK,20671346012,China,pharmaceuticals|biotech
+1107,affirm,Affirm,AFRM,20628998144,USA,financial-services
+1108,shanghai-international-port-group,Shanghai International Port Group (SIPG),600018.SS,20600477823,China,
+1109,lasertec,Lasertec,6920.T,20598285977,Japan,semiconductors|tech|tech-hardware
+1110,sonova,Sonova,SOON.SW,20564886634,Switzerland,medical-devices
+1111,mtu-aero-engines,MTU Aero Engines,MTX.DE,20543189655,Germany,aerospace
+1112,chaozhou-three-circle,Chaozhou Three-Circle,300408.SZ,20509214917,China,electronics|manufacturing
+1113,equifax,Equifax,EFX,20506675200,USA,financial-services
+1114,straumann,Straumann,STMN.SW,20499709197,Switzerland,medical-devices
+1115,globalfoundries,GlobalFoundries,GFS,20475092992,USA,semiconductors|tech|tech-hardware
+1116,dupont-de-nemours,Dupont De Nemours,DD,20452390912,USA,chemicals
+1117,sumitomo-realty-and-development,Sumitomo Realty & Development,8830.T,20443607130,Japan,real-estate
+1118,legal-and-eneral,Legal & General,LGEN.L,20441130541,UK,asset-management|investment
+1119,alpha-dhabi,Alpha Dhabi,ALPHADHABI.AE,20420387359,UAE,conglomerate
+1120,torrent-pharmaceuticals,Torrent Pharmaceuticals,TORNTPHARM.NS,20377804256,India,pharmaceuticals|biotech
+1121,luzhou-laojiao,Luzhou Laojiao,000568.SZ,20352777363,China,beverages
+1122,smurfit-westrock,Smurfit Westrock,SW,20312305664,Ireland,
+1123,iff,International Flavors & Fragrances,IFF,20297971712,USA,
+1124,santos,Santos,STO.AX,20278653133,Australia,oil-gas|energy
+1125,reliance-steel-aluminum,Reliance,RS,20221392896,USA,
+1126,china-merchants-securities,China Merchants Securities,600999.SS,20182994553,China,
+1127,southwest-airlines,Southwest Airlines,LUV,20171618304,USA,transportation|travel|airlines
+1128,brambles,Brambles,BXB.AX,20161492627,Australia,transportation
+1129,terna,Terna,TRN.MI,20064326466,Italy,electricity|energy
+1130,multiply-group,Multiply Group,MULTIPLY.AE,20044794905,UAE,investment
+1131,aker-bp,Aker BP,AKRBP.OL,20019833583,Norway,oil-gas|energy
+1132,evergy,Evergy,EVRG,19929870336,USA,electricity|utilities|energy
+1133,zimmer-biomet,Zimmer Biomet,ZBH,19901939712,USA,medical-devices
+1134,bank-mandiri,Bank Mandiri,BMRI.JK,19891796726,Indonesia,banks|financial-services
+1135,china-unicom,China Unicom,0762.HK,19883138361,Hong Kong,telecom
+1136,summit-therapeutics,Summit Therapeutics,SMMT,19874134016,UK,pharmaceuticals|biotech
+1137,lattice-semiconductor,Lattice Semiconductor,LSCC,19846172672,USA,semiconductors|tech|tech-hardware|manufacturing
+1138,samsung-electro-mechanics,Samsung Electro-Mechanics,009155.KS,19838100533,S. Korea,electronics
+1139,synchrony,Synchrony Financial,SYF,19824033792,USA,financial-services
+1140,baosteel,Baosteel,600019.SS,19796856688,China,
+1141,lpl-financial,LPL Financial,LPLA,19787143168,USA,financial-services
+1142,bce,BCE Inc.,BCE,19774210048,Canada,telecom|media
+1143,amcor,Amcor,AMCR,19757758464,Switzerland,
+1144,itt,ITT,ITT,19754231808,USA,manufacturing
+1145,axia-energia-sa,AXIA Energia SA,AXIA3.SA,19716780879,Brazil,electricity|utilities|energy
+1146,zte,ZTE,000063.SZ,19696530538,China,telecom
+1147,bank-of-beijing,Bank of Beijing,601169.SS,19659205526,China,banks|financial-services
+1148,dubai-islamic-bank,Dubai Islamic Bank,DIB.AE,19657710483,UAE,banks|financial-services
+1149,dow,Dow,DOW,19657013248,USA,chemicals
+1150,solar-industries-india,Solar Industries India,SOLARINDS.NS,19634810163,India,
+1151,symbotic,Symbotic,SYM,19634458624,USA,tech|robotics
+1152,coles-group,Coles Group,COL.AX,19581519501,Australia,retail
+1153,eurobank-ergasias-services-and-holdings,Eurobank Ergasias Services and Holdings,EUROB.AT,19574473686,Greece,banks|financial-services
+1154,eneos-holdings,ENEOS Holdings,5020.T,19493292942,Japan,oil-gas|energy
+1155,bank-of-hangzhou,Bank of Hangzhou,600926.SS,19482773393,China,banks|financial-services
+1156,keycorp,KeyCorp (KeyBank),KEY,19466987520,USA,banks|financial-services
+1157,rogers-communication,Rogers Communications,RCI,19453511680,Canada,telecom|media
+1158,china-tower,China Tower,0788.HK,19449691191,China,telecom
+1159,pernod-ricard,Pernod Ricard,RI.PA,19423394433,France,beverages
+1160,naver,Naver,035420.KS,19419603783,S. Korea,internet|tech
+1161,dr-sulaiman-al-habib-medical-services-group,Dr. Sulaiman Al Habib Medical Services Group Company,4013.SR,19408710718,S. Arabia,healthcare|medical-care
+1162,sbi-life-insurance,SBI Life Insurance,SBILIFE.NS,19379848048,India,insurance
+1163,swire-properties,Swire Properties,1972.HK,19331369369,Hong Kong,real-estate
+1164,expand-energy,Expand Energy,EXE,19286091776,USA,oil-gas|energy
+1165,carlsberg,Carlsberg,CARL-B.CO,19245962525,Denmark,beverages
+1166,hua-hong-semiconductor-limited,Hua Hong Semiconductor Limited,1347.HK,19240730855,China,semiconductors|tech|tech-hardware|manufacturing
+1167,victory-giant-technology,Victory Giant Technology,300476.SZ,19181279776,China,electronics|manufacturing
+1168,sdic-power-holdings,SDIC Power Holdings,600886.SS,19152202328,China,electricity|energy
+1169,fortive,Fortive,FTV,19143004160,USA,conglomerate
+1170,tech-mahindra,Tech Mahindra,TECHM.NS,19098543371,India,it-services|professional-services
+1171,aeon,Aeon,8267.T,19080218573,Japan,retail
+1172,telefonica-brasil,Telefonica Brasil,VIV,19063709696,Brazil,telecom
+1173,telia-company,Telia Company,TELIA.ST,18988356648,Sweden,telecom
+1174,emirates-integrated-telecommunications,Emirates Integrated Telecommunications Company,DU.AE,18981727745,UAE,telecom
+1175,gen-digital,Gen Digital,GEN,18970003456,USA,software|tech|it-security
+1176,toast,Toast,TOST,18958030848,USA,software|tech
+1177,euronext,Euronext,ENX.PA,18952991240,Netherlands,financial-services|exchanges
+1178,secom,Secom,9735.T,18944533553,Japan,
+1179,asics-corporation,ASICS Corporation,7936.T,18942126479,Japan,
+1180,mssl,Samvardhana Motherson,MOTHERSON.NS,18930635349,India,
+1181,bouygues,Bouygues,EN.PA,18910737696,France,construction|conglomerate
+1182,sba-communications,SBA Communications,SBAC,18856562688,USA,investment|reit|real-estate|telecom
+1183,air-china,Air China,601111.SS,18808959403,China,transportation|travel|airlines
+1184,wsp-global,WSP Global,WSP.TO,18774603432,Canada,engineering|professional-services
+1185,alliant-energy,Alliant Energy,LNT,18759628800,USA,electricity|utilities|energy
+1186,cnh-industrial,CNH Industrial,CNH,18756288512,UK,
+1187,punjab-national-bank,Punjab National Bank,PNB.NS,18751989147,India,banks|financial-services
+1188,essity,Essity,ESSITY-B.ST,18724539351,Sweden,
+1189,computershare,Computershare,CPU.AX,18723099331,Australia,financial-services
+1190,china-northern-rare-earth,China Northern Rare Earth (CNREHT),600111.SS,18690496952,China,mining
+1191,trent,Trent Limited,TRENT.NS,18678697636,India,retail
+1192,galaxy-entertainment,Galaxy Entertainment,0027.HK,18658341845,Hong Kong,travel
+1193,beiersdorf,Beiersdorf,BEI.DE,18642830454,Germany,consumer-goods
+1194,essex-property-trust,Essex Property Trust,ESS,18626734080,USA,investment|real-estate
+1195,bank-of-ireland-group,Bank of Ireland Group,BIRG.IR,18621757855,Ireland,banks|financial-services
+1196,lens-technology,Lens Technology,300433.SZ,18558228049,China,electronics|manufacturing
+1197,kerry-group,Kerry Group,KRZ.IR,18532181623,Ireland,food
+1198,bancolombia,Grupo Cibest (Bancolombia),CIB,18505928704,Colombia,banks|financial-services
+1199,ftai,FTAI Aviation,FTAI,18492985344,USA,transportation
+1200,industries-qatar,Industries Qatar,IQCD.QA,18482416276,Qatar,chemicals|conglomerate
+1201,cimb,CIMB Group,1023.KL,18475320299,Malaysia,banks|financial-services
+1202,api-group,APi Group,APG,18445586432,USA,engineering
+1203,banco-de-chile,Banco de Chile,BCH,18428041216,Chile,banks|financial-services
+1204,kepco,KEPCO,9503.T,18397089620,Japan,electricity|utilities|energy
+1205,neste,Neste,NESTE.HE,18356830186,Finland,oil-gas|energy|engineering
+1206,henderson-land,Henderson Land Development,0012.HK,18332218475,Hong Kong,real-estate
+1207,hongkong-land,Hongkong Land,H78.SI,18327525376,Hong Kong,investment|real-estate
+1208,texas-pacific-land-trust,Texas Pacific Land Corporation,TPL,18324504576,USA,
+1209,traton,Traton,8TRA.DE,18311379267,Germany,
+1210,bank-of-shanghai,Bank of Shanghai,601229.SS,18285819240,China,banks|financial-services
+1211,santander-polska,Erste Bank Polska,EBP.WA,18261091360,Poland,banks|financial-services
+1212,avic-shenyang-aircraft-company-limited,AVIC Shenyang Aircraft Company Limited,600760.SS,18256593375,China,aerospace|defense
+1213,gfl-environmental,GFL Environmental,GFL,18255523840,Canada,
+1214,samsung-fire-marine-insurance,"Samsung Fire & Marine Insurance Co., Ltd.",000810.KS,18219509046,S. Korea,insurance
+1215,power-assets,Power Assets,0006.HK,18215013607,Hong Kong,electricity|utilities
+1216,tenaga-nasional,Tenaga Nasional,TNABY,18201495552,Malaysia,electricity|utilities|energy
+1217,obic,OBIC,4684.T,18191262069,Japan,
+1218,kpn,KPN,KPN.AS,18172324441,Netherlands,telecom
+1219,telenor,Telenor,TEL.OL,18154049343,Norway,telecom
+1220,lennar,Lennar,LEN,18129188864,USA,construction
+1221,hwatsing-technology,Hwatsing Technology,688120.SS,18111252745,China,semiconductors|tech|tech-hardware|machinery|manufacturing
+1222,bosch-india,BOSCH India,BOSCHLTD.NS,18087877040,India,
+1223,tractor-supply,Tractor Supply,TSCO,18087852032,USA,retail
+1224,evolution-mining,Evolution Mining,EVN.AX,18081767969,Australia,mining|gold-mining
+1225,reddit,Reddit,RDDT,18071642112,USA,internet|tech
+1226,china-galaxy-securities,China Galaxy Securities,601881.SS,18025629681,China,financial-services
+1227,mashreqbank,Mashreqbank,MASQ.AE,18024733852,UAE,banks|financial-services
+1228,partners-group,Partners Group,PGHN.SW,18009049665,Switzerland,investment
+1229,synnex,TD Synnex,SNX,17957120000,USA,
+1230,ssc-technologies,SS&C Technologies,SSNC,17922326528,USA,software|tech
+1231,hyatt,Hyatt Hotels,H,17892605952,USA,travel
+1232,huaneng-power,Huaneng Power International,600011.SS,17855218859,China,electricity|energy
+1233,snap-on,Snap-on,SNA,17835241472,USA,manufacturing
+1234,speeh-hidroelectrica,SPEEH Hidroelectrica,H2O.RO,17827177183,Romania,electricity|energy
+1235,nordson,Nordson,NDSN,17817671680,USA,manufacturing
+1236,kingspan-group,Kingspan Group,KRX.IR,17813952070,Ireland,
+1237,skyworks-solutions,Skyworks Solutions,SWKS,17790238720,USA,semiconductors|tech|tech-hardware|electronics
+1238,advantech,Advantech,2395.TW,17787349959,Taiwan,tech
+1239,nvent-electric,nVent Electric,NVT,17767706624,UK,electricity|energy
+1240,woori-financial-group,Woori Financial Group,WF,17754138624,S. Korea,banks|financial-services
+1241,shionogi,Shionogi,4507.T,17748582634,Japan,pharmaceuticals|biotech
+1242,daiwa-house,Daiwa House,1925.T,17733337290,Japan,construction
+1243,sabb,The Saudi British Bank,1060.SR,17732146803,S. Arabia,banks|financial-services
+1244,krung-thai-bank,Krung Thai Bank,KTB.BK,17727139151,Thailand,banks|financial-services
+1245,cellnex-telecom,Cellnex Telecom,CLNX.MC,17707368504,Spain,telecom
+1246,bse,BSE,BSE.NS,17703523459,India,financial-services|exchanges
+1247,fedex-freight,FedEx Freight,FDXF,17696589824,USA,transportation
+1248,sartorius,Sartorius,SRT.DE,17669393604,Germany,scientific-instruments
+1249,banco-sabadell,Banco Sabadell,SAB.MC,17660339904,Spain,banks|financial-services
+1250,warner-music-group,Warner Music Group,WMG,17642594304,USA,entertainment
+1251,klabin,Klabin,KLBN11.SA,17640519630,Brazil,
+1252,performance-food,Performance Food Group,PFGC,17630842880,USA,food
+1253,union-bank-of-india,Union Bank of India,UNIONBANK.NS,17623935592,India,banks|financial-services
+1254,hmm,HMM,011200.KS,17615649536,S. Korea,transportation
+1255,permian-resources,Permian Resources,PR,17609050112,USA,oil-gas|energy
+1256,ascendis-pharma,Ascendis Pharma,ASND,17593946112,Denmark,pharmaceuticals|biotech
+1257,pidilite,Pidilite,PIDILITIND.NS,17586250817,India,
+1258,check-point-software,Check Point Software,CHKP,17582749696,Israel,software|tech|it-security
+1259,asr-nederland,ASR Nederland,ASRNL.AS,17578465231,Netherlands,insurance|financial-services
+1260,hua-nan-financial-holdings,Hua Nan Financial Holdings,2880.TW,17573977662,Taiwan,banks|financial-services
+1261,kasikornbank,Kasikornbank,KBANK.BK,17571235601,Thailand,banks|financial-services
+1262,ihi-corporation,IHI Corporation,7013.T,17566198104,Japan,engineering
+1263,host-hotels-and-resorts,Host Hotels & Resorts,HST,17530537984,USA,investment|real-estate|travel
+1264,adani-energy-solutions,Adani Energy Solutions,ADANIENSOL.NS,17525271929,India,electricity|energy
+1265,shandong-gold-mining,Shandong Gold Mining,600547.SS,17456260718,China,mining|gold-mining
+1266,cgi,CGI,GIB,17450340352,Canada,professional-services
+1267,western-midstream,Western Midstream,WES,17442062336,USA,oil-gas|energy
+1268,singapore-exchange,Singapore Exchange,S68.SI,17438463914,Singapore,financial-services|exchanges
+1269,jacobs-engineering,Jacobs Engineering,J,17437280256,USA,engineering|professional-services
+1270,adnoc-logistics-services,ADNOC Logistics & Services,ADNOCLS.AE,17424584293,UAE,transportation
+1271,vinhomes,Vinhomes,VHM.VN,17392898557,Vietnam,real-estate
+1272,saudi-electricity,Saudi Electricity,5110.SR,17389939605,S. Arabia,electricity|energy
+1273,china-jushi,"China Jushi Co., Ltd.",600176.SS,17388263695,China,manufacturing
+1274,polyus,Polyus,PLZL.ME,17363980259,Russia,mining|gold-mining
+1275,leidos,Leidos,LDOS,17353746432,USA,software|tech|it-security
+1276,yum-china,Yum China,YUMC,17350012928,China,food|restaurants
+1277,ageas,ageas,AGS.BR,17315158361,Belgium,insurance
+1278,geely,Geely,0175.HK,17309496504,China,automakers|manufacturing
+1279,halma,Halma,HLMA.L,17282786305,UK,conglomerate
+1280,rollins,Rollins,ROL,17264605184,USA,
+1281,asus,ASUS,2357.TW,17262518523,Taiwan,tech|tech-hardware|electronics
+1282,bridgebio-pharma,BridgeBio Pharma,BBIO,17252532224,USA,pharmaceuticals|biotech
+1283,ls-electric-co-ltd,"LS ELECTRIC Co., Ltd.",010120.KS,17237157316,S. Korea,
+1284,sobi,Swedish Orphan Biovitrum,SOBI.ST,17211468265,Sweden,pharmaceuticals|biotech
+1285,nippon-sanso,Nippon Sanso,4091.T,17210621017,Japan,chemicals
+1286,hyundai-motor-india,Hyundai Motor India,HYUNDAI.NS,17183530152,India,automakers|manufacturing
+1287,samsung-sds,Samsung SDS,018260.KS,17159746653,S. Korea,it-services|professional-services
+1288,tpg,TPG Inc.,TPG,17158766592,USA,investment
+1289,curtiss-wright,Curtiss-Wright,CW,17141725184,USA,
+1290,nyk-line,Nippon Yūsen,9101.T,17136817592,Japan,transportation
+1291,bayan-resources,Bayan Resources,BYAN.JK,17122976611,Indonesia,mining
+1292,amer-sports,Amer Sports,AS,17099748352,Finland,
+1293,cvc-capital-partners-plc,CVC Capital Partners plc,CVC.AS,17098697668,Jersey,financial-services|asset-management|investment
+1294,alinma-bank,Alinma Bank,1150.SR,17067520194,S. Arabia,banks|financial-services
+1295,sinopac-financial-holdings,Sinopac Financial Holdings,2890.TW,17058369704,Taiwan,banks|financial-services
+1296,hong-kong-and-china-gas,Hong Kong and China Gas,0003.HK,17044818153,Hong Kong,oil-gas|energy
+1297,kubota,Kubota,6326.T,17044057646,Japan,machinery|manufacturing
+1298,bunge,Bunge Global SA,BG,17037260800,USA,food
+1299,evergreen-marine,Evergreen Marine,2603.TW,17001927382,Taiwan,transportation
+1300,china-steel,China Steel,2002A.TW,16993199164,Taiwan,
+1301,plains-all-american-pipeline,Plains All American Pipeline,PAA,16986958848,USA,oil-gas|energy|transportation
+1302,huazhu-hotels,H World Group Limited,HTHT,16971996160,China,travel
+1303,abb-india,ABB India,ABB.NS,16967398633,India,engineering
+1304,knorr-bremse,Knorr-Bremse,KBX.DE,16951933543,Germany,manufacturing
+1305,medpace,Medpace,MEDP,16946644992,USA,pharmaceuticals|biotech
+1306,genuine-parts-company,Genuine Parts Company,GPC,16922890240,USA,
+1307,largan-precision,Largan Precision,3008.TW,16921239462,Taiwan,electronics
+1308,tourmaline-oil,Tourmaline Oil,TOU.TO,16883781782,Canada,oil-gas|energy
+1309,general-mills,General Mills,GIS,16880661504,USA,food
+1310,allegro-eu,Allegro.eu,ALE.WA,16873926099,Poland,internet|tech|e-commerce
+1311,elia-group,Elia Group,ELI.BR,16851175346,Belgium,electricity|energy
+1312,banca-mediolanum,Banca Mediolanum,BMED.MI,16845815432,Italy,banks|financial-services
+1313,cf-industries,CF Industries,CF,16843244544,USA,
+1314,franklin-resources,Franklin Resources,BEN,16833062912,USA,investment
+1315,lundin-gold,Lundin Gold,LUG.TO,16830508008,Canada,mining|gold-mining
+1316,ptt-exploration-and-production,PTT Exploration and Production,PTTEP.BK,16823951611,Thailand,oil-gas|energy
+1317,banco-comercial-portugues,Banco Comercial Português (Millennium bcp),BCP.LS,16822021970,Portugal,banks|financial-services
+1318,uniper,Uniper,UN0.DE,16794810015,Germany,electricity|energy
+1319,sabesp,Sabesp,SBS,16754952192,Brazil,
+1320,mizrahi-tefahot,Mizrahi-Tefahot,MZTF.TA,16751605447,Israel,banks|financial-services
+1321,tencent-music,Tencent Music Entertainment,TME,16745835520,China,entertainment
+1322,china-tourism-group-duty-free,China Tourism Group Duty Free,601888.SS,16731385179,China,retail
+1323,resonac-holdings-corporation,Resonac Holdings Corporation,4004.T,16715099491,Japan,chemicals
+1324,associated-british-foods,Associated British Foods,ABF.L,16694515340,UK,food
+1325,credo-technology,Credo Technology,CRDO,16686325760,USA,semiconductors|tech|tech-hardware
+1326,kimco-realty,Kimco Realty,KIM,16681987072,USA,investment|reit|real-estate
+1327,vonovia,Vonovia,VNA.DE,16676953825,Germany,reit|real-estate
+1328,eurofins-scientific,Eurofins Scientific,ERF.PA,16660808853,Luxembourg,diagnostics
+1329,neurocrine-biosciences,Neurocrine Biosciences,NBIX,16654514176,USA,pharmaceuticals|biotech
+1330,ritchie-bros-auctioneers,RB Global,RBA,16653312000,Canada,
+1331,idex,IDEX,IEX,16653218816,USA,
+1332,jll,Jones Lang LaSalle,JLL,16646914048,USA,real-estate
+1333,ball-corporation,Ball Corporation,BALL,16640438272,USA,
+1334,pharmaessentia,PharmaEssentia,6446.TW,16633531547,Taiwan,pharmaceuticals|biotech
+1335,nexon,Nexon,3659.T,16602447121,Japan,tech|video-games|entertainment
+1336,exelixis,Exelixis,EXEL,16580539392,USA,pharmaceuticals|biotech
+1337,tyler-technologies,Tyler Technologies,TYL,16571372544,USA,software|tech
+1338,macom,MACOM Technology Solutions,MTSI,16569987072,USA,semiconductors|tech|tech-hardware
+1339,pt-dci-indonesia-tbk,PT DCI Indonesia Tbk,DCII.JK,16543838590,Indonesia,tech
+1340,hasbro,Hasbro,HAS,16523366400,USA,entertainment
+1341,asahi-group,Asahi Group,2502.T,16516673206,Japan,beverages
+1342,vat-group,VAT Group,VACN.SW,16514469636,Switzerland,manufacturing
+1343,national-bank-of-greece,National Bank of Greece,ETE.AT,16511379145,Greece,banks|financial-services
+1344,revvity,Revvity,RVTY,16508022784,USA,biotech|diagnostics
+1345,lyondellbasell,LyondellBasell,LYB,16490215424,USA,chemicals
+1346,bank-of-baroda,Bank of Baroda,BANKBARODA.NS,16453345205,India,banks|financial-services
+1347,singapore-airlines,Singapore Airlines,C6L.SI,16390708180,Singapore,transportation|travel|airlines
+1348,hengli-petrochemical,Hengli Petrochemical,600346.SS,16389118616,China,oil-gas|chemicals
+1349,sofi,SoFi,SOFI,16365637632,USA,internet|tech|banks|financial-services
+1350,cholamandalam-investment-and-finance,Cholamandalam Investment and Finance,CHOLAFIN.NS,16356889723,India,financial-services|investment
+1351,rga,Reinsurance Group of America,RGA,16356037632,USA,insurance
+1352,wartsila,Wärtsilä,WRT1V.HE,16340209060,Finland,machinery|manufacturing
+1353,kaspi-kz,Kaspi.kz Joint Stock Company,KKS.F,16334529630,Kazakhstan,software|tech|financial-services
+1354,ch-robinson,C. H. Robinson,CHRW,16300000256,USA,transportation
+1355,huaxia-bank,Hua Xia Bank,600015.SS,16275466836,China,banks|financial-services
+1356,emaar-development,Emaar Development,EMAARDEV.AE,16270963811,UAE,real-estate
+1357,wistron-corporation,Wistron Corporation,3231.TW,16243617612,Taiwan,electronics|manufacturing
+1358,magna-international,Magna International,MGA,16194186240,Canada,
+1359,ul-solutions,UL Solutions,ULS,16168388608,USA,professional-services
+1360,falabella,Falabella,FALABELLA.SN,16161165114,Chile,retail
+1361,caci,CACI International Inc,CACI,16147958784,USA,professional-services
+1362,sichuan-biokin-pharmaceutical,Sichuan Biokin Pharmaceutical,688506.SS,16134886586,China,pharmaceuticals|biotech
+1363,bharat-heavy-electricals-limited,Bharat Heavy Electricals Limited,BHEL.NS,16133156178,India,manufacturing
+1364,ihh-healthcare,IHH Healthcare,Q0F.SI,16115370713,Malaysia,healthcare
+1365,segro,SEGRO,SGRO.L,16107639268,UK,investment|reit|real-estate
+1366,mbank,mBank,MBK.WA,16105582725,Poland,banks|financial-services
+1367,ryohin-keikaku,Ryohin Keikaku,7453.T,16103923241,Japan,manufacturing
+1368,continental,Continental,CON.DE,16070444422,Germany,
+1369,ovintiv,Ovintiv,OVV,16057993216,USA,oil-gas|energy
+1370,rivian,Rivian,RIVN,16036853760,USA,electric-vehicles|automakers|manufacturing
+1371,tcl-technology-group-corporation,TCL Technology Group Corporation,000100.SZ,16035833632,China,electronics|manufacturing
+1372,emera,Emera,EMA.TO,16031857101,Canada,
+1373,jazz-pharmaceuticals,Jazz Pharmaceuticals,JAZZ,16025439232,Ireland,pharmaceuticals|biotech
+1374,masco,Masco,MAS,16015257600,USA,manufacturing
+1375,laurus-labs,Laurus Labs,LAURUSLABS.NS,15977804089,India,pharmaceuticals|biotech
+1376,saic-motor,SAIC Motor,600104.SS,15972595763,China,automakers|manufacturing
+1377,first-quantum-minerals,First Quantum Minerals,FM.TO,15881921548,Canada,mining
+1378,news-corp,News Corp,NWS,15874035712,USA,media
+1379,rongsheng-petrochemical,Rongsheng Petrochemical,002493.SZ,15869552725,China,oil-gas
+1380,kymera-therapeutics,Kymera Therapeutics,KYMR,15848217600,USA,pharmaceuticals|biotech
+1381,telus,Telus,TU,15828450304,Canada,telecom
+1382,first-financial-holding,First Financial Holding,2892.TW,15774118435,Taiwan,banks|financial-services
+1383,lamar-advertising,Lamar Advertising,LAMR,15746984960,USA,
+1384,international-paper,International Paper,IP,15745083392,USA,manufacturing
+1385,admiral-group,Admiral Group,ADM.L,15745043971,UK,insurance|financial-services
+1386,jio-financial-services,Jio Financial Services,JIOFIN.NS,15728121238,India,financial-services
+1387,posco,POSCO,PKX,15717021696,S. Korea,
+1388,talen-energy,Talen Energy,TLN,15705852928,USA,electricity|energy
+1389,orion-corp,Orion Corporation,ORNAV.HE,15702929905,Finland,pharmaceuticals|biotech
+1390,akamai,Akamai,AKAM,15697181696,USA,software|internet|tech|it-security
+1391,charles-river-laboratories,Charles River Laboratories,CRL,15694768128,USA,biotech
+1392,invitation-homes,Invitation Homes,INVH,15687774208,USA,real-estate
+1393,grupo-bimbo,Grupo Bimbo,BIMBOA.MX,15687103811,Mexico,food
+1394,east-west-bancorp,East West Bancorp,EWBC,15686663168,USA,banks|financial-services
+1395,edp-renovaveis,EDP Renováveis,EDPR.LS,15686107205,Spain,electricity|utilities|renewable-energy|energy
+1396,ipsen,Ipsen,IPN.PA,15664197673,France,pharmaceuticals|biotech
+1397,informa,Informa plc,INF.L,15649953897,UK,
+1398,china-national-uranium,China National Uranium,001280.SZ,15638249267,China,energy|uranium
+1399,bank-pekao,Bank Pekao (Bank Polska Kasa Opieki),PEO.WA,15617443525,Poland,banks|financial-services
+1400,zto-express,ZTO Express,ZTO,15604374528,China,delivery
+1401,hyosung-heavy-industries-corporation,Hyosung Heavy Industries Corporation,298040.KS,15591589673,S. Korea,
+1402,carlisle-companies,Carlisle Companies,CSL,15569401856,USA,
+1403,bureau-veritas,Bureau Veritas,BVI.PA,15561784403,France,professional-services
+1404,jiangxi-copper-company-limited,Jiangxi Copper Company Limited,600362.SS,15502359482,China,
+1405,rbc-bearings,RBC Bearings,RBC,15488363520,USA,
+1406,allegion,Allegion,ALLE,15456539648,Ireland,
+1407,china-overseas-land-and-investment,China Overseas Land & Investment,0688.HK,15440008374,Hong Kong,investment|real-estate
+1408,fisher-paykel-healthcare,Fisher & Paykel Healthcare,FPH.NZ,15434059305,New Zealand,healthcare|medical-devices
+1409,coloplast,Coloplast,COLO-B.CO,15416281397,Denmark,medical-devices
+1410,varun-beverages,Varun Beverages,VBL.NS,15394654834,India,beverages
+1411,kirin-holdings,Kirin Holdings,2503.T,15374508392,Japan,food|beverages
+1412,lg-chem,LG Chem,051910.KS,15356745045,S. Korea,chemicals
+1413,siam-commercial-bank,SCB (Siam Commercial Bank),SCB.BK,15309537679,Thailand,banks|financial-services
+1414,omega-healthcare,Omega Healthcare Investors,OHI,15306941440,USA,healthcare|investment|reit|real-estate|medical-care
+1415,korea-zinc,Korea Zinc,010130.KS,15295885307,S. Korea,
+1416,aramark,Aramark,ARMK,15276072960,USA,food
+1417,banco-do-brasil,Banco do Brasil,BBAS3.SA,15265402897,Brazil,banks|financial-services
+1418,docusign,DocuSign,DOCU,15239558144,USA,software|tech
+1419,meritz-financial-group,Meritz Financial Group,138040.KS,15214043762,S. Korea,insurance|financial-services
+1420,glaukos,Glaukos,GKOS,15193468928,USA,pharmaceuticals|biotech
+1421,carpenter-technology,Carpenter Technology,CRS,15184234496,USA,
+1422,hitachi-energy-india,Hitachi Energy India,POWERINDIA.NS,15177030919,India,electricity|energy
+1423,evolution-gaming,Evolution Gaming,EVO.ST,15136091523,Sweden,entertainment
+1424,first-solar,First Solar,FSLR,15134420992,USA,renewable-energy|energy|manufacturing
+1425,stanley-black-and-decker,Stanley Black & Decker,SWK,15117201408,USA,manufacturing
+1426,united-utilities,United Utilities,UU.L,15111610027,UK,utilities
+1427,assurant,Assurant,AIZ,15077753856,USA,insurance
+1428,qatar-islamic-bank,Qatar Islamic Bank,QIBK.QA,15047462388,Qatar,banks|financial-services
+1429,lundin-mining,Lundin Mining,LUN.TO,15021610627,Canada,mining
+1430,nitto-denko,Nitto Denko,6988.T,14982875475,Japan,manufacturing
+1431,pro-medicus,Pro Medicus,PME.AX,14949482015,Australia,software|tech|healthcare
+1432,wp-carey,W. P. Carey,WPC,14941593600,USA,investment|reit|real-estate
+1433,everest-re,Everest Group,EG,14919437312,Bermuda,insurance
+1434,pt-amman-mineral-internasional-tbk,PT Amman Mineral Internasional Tbk,AMMN.JK,14918563783,Indonesia,mining|gold-mining
+1435,chery-automobile,Chery Automobile,9973.HK,14915114258,China,automakers|manufacturing
+1436,suncorp,Suncorp,SUN.AX,14909682803,Australia,banks|insurance|financial-services
+1437,clean-harbors,Clean Harbors,CLH,14901979136,USA,
+1438,china-development-financial,KGI Financial Holding,2883.TW,14845402165,Taiwan,banks|financial-services
+1439,tatneft,Tatneft,TATN.ME,14830681634,Russia,oil-gas|energy
+1440,icon-plc,ICON plc,ICLR,14829764608,Ireland,pharmaceuticals|biotech
+1441,modon-holding-psc,Modon Holding PSC,MODON.AE,14821328870,UAE,
+1442,sun-communities,Sun Communities,SUI,14778804224,USA,investment|reit|real-estate
+1443,galp-energia,Galp Energia,GZ5.F,14772866565,Portugal,oil-gas|energy
+1444,great-wall-motors,Great Wall Motors,601633.SS,14751772247,China,automakers|manufacturing
+1445,china-communications-construction,China Communications Construction,601800.SS,14736054773,China,construction|engineering
+1446,daiwa-securities,Daiwa Securities Group,8601.T,14709122690,Japan,banks|financial-services|investment
+1447,wesco-international,WESCO International,WCC,14699748352,USA,
+1448,tryg,Tryg,TRYG.CO,14696107768,Denmark,insurance
+1449,james-hardie-industries,James Hardie Industries,JHX,14678047744,Ireland,
+1450,zangge-mining-company,Zangge Mining Company,000408.SZ,14663281425,China,mining
+1451,gjensidige-forsikring,Gjensidige Forsikring,GJF.OL,14632085981,Norway,insurance
+1452,supermicro,Supermicro,SMCI,14618366976,USA,tech|networking-hardware|tech-hardware|electronics
+1453,shanghai-electric-group,Shanghai Electric Group,601727.SS,14612419809,China,
+1454,public-power-corporation,Public Power Corporation,PPC.AT,14611179149,Greece,electricity|utilities|energy
+1455,obayashi,Obayashi,1802.T,14594909939,Japan,construction
+1456,chow-tai-fook,Chow Tai Fook,1929.HK,14586070910,Hong Kong,retail|luxury-goods
+1457,unibail-rodamco-westfield,Unibail-Rodamco-Westfield,URW.PA,14582945626,France,real-estate
+1458,mitsui-osk-lines,Mitsui O.S.K. Lines,9104.T,14577163444,Japan,transportation
+1459,madison-air-solutions,Madison Air Solutions,MAIR,14576307200,USA,
+1460,apache-corporation,APA Corporation,APA,14548307968,USA,oil-gas|energy
+1461,hf-sinclair,HF Sinclair,DINO,14538700800,USA,oil-gas|energy
+1462,hengtong-optic-electric,HENGTONG Optic-Electric,600487.SS,14531650346,China,telecom-equipment
+1463,jg-health,JD Health,6618.HK,14520523072,China,internet|tech|e-commerce|healthcare
+1464,physicians-realty-trust,Healthpeak Properties,DOC,14520446976,USA,investment|reit|real-estate|medical-care
+1465,liteon-technology,Lite-On Technology,2301.TW,14488754023,Taiwan,semiconductors|tech|tech-hardware|electronics|manufacturing
+1466,netskope,Netskope,NTSK,14484441088,USA,tech|it-security
+1467,romgaz,Romgaz,SNG.RO,14476545931,Romania,oil-gas|energy
+1468,hd-hyundai-electric,HD Hyundai Electric,267260.KS,14475843093,S. Korea,manufacturing
+1469,julius-baer,Julius Bär,BAER.SW,14447190652,Switzerland,banks|financial-services
+1470,insurance-australia-group,Insurance Australia Group,IAG.AX,14437295693,Australia,insurance
+1471,weyerhaeuser,Weyerhaeuser,WY,14428490752,USA,
+1472,safco,Saudi Arabian Fertilizer Company,2020.SR,14403414965,S. Arabia,
+1473,kazatomprom,Kazatomprom,0ZQ.F,14393144092,Kazakhstan,energy|mining|uranium
+1474,apollo-hospitals,Apollo Hospitals,APOLLOHOSP.NS,14392897614,India,healthcare|medical-care
+1475,zebra-technologies,Zebra Technologies,ZBRA,14385689600,USA,software|tech|tech-hardware|electronics
+1476,anhui-conch-cement,Anhui Conch Cement,600585.SS,14385486677,China,
+1477,solventum,Solventum,SOLV,14368488448,USA,healthcare
+1478,chroma-ate-inc,Chroma ATE Inc.,2360.TW,14356851041,Taiwan,
+1479,lpp,LPP SA,LPP.WA,14345228978,Poland,
+1480,gd-power-development,GD Power Development,600795.SS,14340705248,China,electricity|energy
+1481,ltimindtree,LTM,LTM.NS,14335736714,India,it-services|professional-services
+1482,banco-santander-chile,Banco Santander-Chile,BSAC,14326617088,Chile,banks|financial-services
+1483,pan-american-silvera,Pan American Silver,PAAS,14318094336,Canada,mining|gold-mining
+1484,td-holdings,T&D Holdings,8795.T,14315966698,Japan,insurance
+1485,manhattan-associates,Manhattan Associates,MANH,14309934080,USA,software|tech
+1486,origin-energy,Origin Energy,ORG.AX,14297036040,Australia,electricity|utilities|energy
+1487,symrise,Symrise,SY1.DE,14292687721,Germany,
+1488,shanghai-united-imaging-healthcare,Shanghai United Imaging Healthcare,688271.SS,14291065312,China,
+1489,gail,GAIL,GAIL.NS,14290226407,India,utilities|oil-gas|energy
+1490,osaka-gas,Osaka Gas,9532.T,14288733022,Japan,utilities
+1491,japan-exchange-group,Japan Exchange Group,8697.T,14278065012,Japan,financial-services|exchanges
+1492,ing-bank-slaski,ING Bank Slaski,ING.WA,14263388105,Poland,banks|financial-services
+1493,tokyo-gas,Tōkyō Gas,9531.T,14262237364,Japan,oil-gas|energy
+1494,sitc-international,SITC International,1308.HK,14255281014,Hong Kong,transportation
+1495,american-healthcare-reit,American Healthcare REIT,AHR,14218832896,USA,investment|reit|real-estate
+1496,bajaj-holdings-investment,Bajaj Holdings & Investment,BAJAJHLDNG.NS,14213023545,India,investment
+1497,whitecap-resources,Whitecap Resources,WCP.TO,14161168694,Canada,oil-gas|energy
+1498,strabag,Strabag,XD4.F,14159242673,Austria,construction
+1499,dws-group,DWS Group,DWS.F,14143814126,Germany,financial-services|asset-management
+1500,rea-group,REA Group,REA.AX,14131728298,Australia,internet
+1501,pan-pacific,Pan Pacific International Holdings,7532.T,14119970196,Japan,retail
+1502,baycurrent,Baycurrent,6532.T,14119438174,Japan,professional-services
+1503,industrias-penoles,Industrias Peñoles,PE&OLES.MX,14110210085,Mexico,mining|gold-mining
+1504,siemens-india,Siemens India,SIEMENS.NS,14105381456,India,
+1505,nvr,NVR,NVR,14068316160,USA,financial-services|construction
+1506,ionq,IonQ,IONQ,14066979840,USA,software|tech|tech-hardware
+1507,somnigroup-international,Somnigroup International,SGI,14059061248,USA,manufacturing
+1508,transunion,TransUnion,TRU,14046962688,USA,financial-services
+1509,quantinuum,Quantinuum Inc.,QNT,14034977792,USA,tech
+1510,cosco-shipping,COSCO Shipping,601919.SS,14029771825,China,transportation
+1511,regency-centers,Regency Centers,REG,14022244352,USA,investment|real-estate
+1512,zhongjin-gold,Zhongjin Gold,600489.SS,14022201336,China,mining|gold-mining
+1513,finecobank,FinecoBank,FBK.MI,14010673115,Italy,financial-services
+1514,jm-smucker,J.M. Smucker Company,SJM,14001001472,USA,food
+1515,penske-automotive,Penske Automotive Group,PAG,13994484736,USA,retail
+1516,abu-dhabi-national-oil-company-adnoc,Abu Dhabi National Oil Company (ADNOC),ADNOCDIST.AE,13987965341,UAE,oil-gas|energy
+1517,elanco,Elanco,ELAN,13985161216,USA,pharmaceuticals|biotech
+1518,latam-airlines,LATAM Airlines,LTM,13962190848,Chile,transportation|travel|airlines
+1519,erie-indemnity,Erie Indemnity,ERIE,13941001216,USA,insurance
+1520,blue-owl-capital,Blue Owl Capital,OWL,13916318720,USA,financial-services|asset-management
+1521,guosen-securities,Guosen Securities,002736.SZ,13893451508,China,financial-services
+1522,grupo-financiero-inbursa,Grupo Financiero Inbursa,GFINBURO.MX,13891051497,Mexico,financial-services
+1523,indian-hotels-company,Indian Hotels Company,INDHOTEL.NS,13885289074,India,travel
+1524,cosco-shipping-energy,COSCO Shipping Energy,600026.SS,13877401630,China,oil-gas|energy|transportation
+1525,qnb-finansbank,QNB Finansbank,QNBTR.IS,13865130826,Turkey,banks|financial-services
+1526,bharat-petroleum,Bharat Petroleum,BPCL.NS,13850328807,India,oil-gas|energy
+1527,annaly-capital-management,Annaly Capital Management,NLY,13846692864,USA,investment|reit|real-estate
+1528,corebridge-financial,Corebridge Financial,CRBG,13844877312,USA,insurance|financial-services|asset-management|investment
+1529,pzu,Powszechny Zakład Ubezpieczeń,PZU.WA,13825377565,Poland,insurance
+1530,vodafone-idea,Vodafone Idea,IDEA.NS,13809332469,India,telecom
+1531,the-phoenix-holdings-ltd,The Phoenix Holdings,PHOE.TA,13795021929,Israel,insurance|financial-services
+1532,coca-cola-consolidated,Coca-Cola Consolidated,COKE,13789126656,USA,beverages
+1533,textron,Textron,TXT,13781536768,USA,manufacturing|conglomerate
+1534,embraer,Embraer,EMBJ,13773971456,Brazil,aerospace|manufacturing
+1535,kajima,Kajima,1812.T,13772892481,Japan,construction
+1536,tower-semiconductor,Tower Semiconductor,TSEM,13754368000,Israel,semiconductors|tech|tech-hardware
+1537,lincoln-electric,Lincoln Electric,LECO,13729603584,USA,
+1538,elm-company,Elm Company,7203.SR,13722200347,S. Arabia,investment
+1539,metso,Metso,METSO.HE,13679698439,Finland,mining|machinery|manufacturing
+1540,chifeng-jilong-gold-mining,Chifeng Jilong Gold Mining,600988.SS,13674407777,China,mining|gold-mining
+1541,cg-power,CG Power and Industrial Solutions,CGPOWER.NS,13669475839,India,machinery|manufacturing|conglomerate
+1542,avery-dennison,Avery Dennison,AVY,13638121472,USA,manufacturing
+1543,clorox,Clorox,CLX,13634533376,USA,consumer-goods
+1544,mid-america-apartment-communities,Mid-America Apartment Communities,MAA,13633356800,USA,investment|reit|real-estate
+1545,essential-utilities,Essential Utilities,WTRG,13625772032,USA,utilities
+1546,sino-biopharmaceutical,Sino Biopharmaceutical,1177.HK,13622860206,China,pharmaceuticals
+1547,lundbergforetagen,Lundbergföretagen,LUND-B.ST,13617771426,Sweden,investment
+1548,hdfc-life,HDFC Life,HDFCLIFE.NS,13615698647,India,insurance
+1549,dynatrace,Dynatrace,DT,13601152000,USA,software|tech|artificial-intelligence
+1550,metro,Metro,MRU.TO,13570440725,Canada,retail
+1551,puig-brands,Puig Brands,PUIG.MC,13562312126,Spain,
+1552,eve-energy,EVE Energy,300014.SZ,13539879503,China,energy|batteries
+1553,china-southern-airlines,China Southern Airlines,600029.SS,13539303007,China,transportation|travel|airlines
+1554,sqm,Sociedad Química y Minera,SQM,13539233792,Chile,mining|chemicals
+1555,uni-president-enterprises,Uni-President Enterprises,1216.TW,13532292294,Taiwan,food
+1556,eastroc-beverage-group,Eastroc Beverage Group,605499.SS,13528166833,China,beverages
+1557,hd-korea-shipbuilding-offshore-engineering,HD Korea Shipbuilding & Offshore Engineering,009540.KS,13526624861,S. Korea,manufacturing|shipbuilding
+1558,logitech,Logitech,LOGI,13518143488,Switzerland,tech|tech-hardware
+1559,south32,South32,S32.AX,13517474394,Australia,mining
+1560,igm-financial,IGM Financial,IGM.TO,13507033400,Canada,financial-services|asset-management
+1561,sailpoint,SailPoint,SAIL,13496350720,USA,software|tech|it-security
+1562,rede-d-or-sao-luiz,Rede D'Or Sao Luiz,RDOR3.SA,13491503934,Brazil,healthcare|medical-care
+1563,topicus,Topicus,TOI.V,13489292564,Canada,software|tech
+1564,cemex,Cemex,CX,13484391424,Mexico,
+1565,wilmar,Wilmar International,F34.SI,13484328591,Singapore,food
+1566,millicom,Millicom,TIGO,13478853632,Luxembourg,telecom|media
+1567,indian-bank,Indian Bank,INDIANB.NS,13475891528,India,banks|financial-services
+1568,sekisui-house,Sekisui House,1928.T,13448224562,Japan,construction
+1569,zydus-lifesciences,Zydus Lifesciences,ZYDUSLIFE.NS,13446175159,India,pharmaceuticals|biotech
+1570,american-homes-4-rent,AMH (American Homes 4 Rent),AMH,13437620224,USA,investment|real-estate
+1571,bank-of-chengdu,Bank of Chengdu,601838.SS,13434900912,China,banks|financial-services
+1572,brown-forman,Brown Forman,BF-A,13430957056,USA,beverages
+1573,sage,Sage Group,SGE.L,13429017592,UK,software|tech
+1574,modine-manufacturing,Modine Manufacturing,MOD,13428219904,USA,
+1575,mastec,MasTec,MTZ,13424577536,USA,engineering
+1576,yangzijiang-shipbuilding,Yangzijiang Shipbuilding (Holdings) Ltd.,BS6.SI,13415988214,China,shipbuilding
+1577,carlyle-group,Carlyle Group,CG,13406290944,USA,investment
+1578,brightspring-health-services,BrightSpring Health Services,BTSG,13395643392,USA,healthcare
+1579,capitaland-mall-trust,CapitaLand Mall Trust,C38U.SI,13381259671,Singapore,investment|reit|real-estate
+1580,burlington-stores,Burlington Stores,BURL,13363452928,USA,retail
+1581,arc-resources,ARC Resources,ARX.TO,13342687867,Canada,oil-gas|energy
+1582,jfrog,JFrog,FROG,13332116480,USA,software|tech
+1583,asahi-kasei,Asahi Kasei,3407.T,13320224662,Japan,chemicals
+1584,sichuan-chuantou-energy,Sichuan Chuantou Energy,600674.SS,13312893627,China,electricity|renewable-energy|energy
+1585,instacart-maplebear,Instacart (Maplebear Inc.),CART,13312808960,USA,internet|tech|e-commerce
+1586,cp-all,CP All,CPALL.BK,13308957712,Thailand,retail
+1587,mapfre,Mapfre,MAP.MC,13301936182,Spain,insurance|financial-services
+1588,canara-bank,Canara Bank,CANBK.NS,13294133220,India,banks|financial-services
+1589,china-three-gorges-renewables,China Three Gorges Renewables,600905.SS,13269306893,China,renewable-energy|energy
+1590,investment-ab-latour,Investment AB Latour,LATO-B.ST,13265361972,Sweden,investment
+1591,fico,Fair Isaac (FICO),FICO,13254464512,USA,software|tech
+1592,rpm-international,RPM International,RPM,13245648896,USA,
+1593,udr-apartments,UDR Apartments,UDR,13240014848,USA,investment|reit|real-estate
+1594,ares-capital,Ares Capital,ARCC,13219778560,USA,
+1595,lotus-bakeries,Lotus Bakeries,LOTB.BR,13183432115,Belgium,food
+1596,china-satellite-communications,China Satellite Communications,601698.SS,13156335868,China,aerospace|telecom
+1597,marico,Marico,MARICO.NS,13148011355,India,consumer-goods
+1598,lingyi-itech,Lingyi iTECH,002600.SZ,13135399271,China,manufacturing
+1599,pinnacle-financial-partners,Pinnacle Financial Partners,PNFP,13130950656,USA,banks|financial-services
+1600,renaissancere,RenaissanceRe,RNR,13104914432,Bermuda,insurance
+1601,baxter,Baxter,BAX,13094082560,USA,healthcare|pharmaceuticals|biotech
+1602,ypf,YPF S.A.,YPF,13057985536,Argentina,oil-gas|energy
+1603,toray-industries,Toray Industries,3402.T,13051459581,Japan,chemicals
+1604,crown-holdings,Crown Holdings,CCK,13048296448,USA,manufacturing
+1605,healthsouth,Encompass Health,EHC,13042590720,USA,healthcare
+1606,booz-allen-hamilton,Booz Allen Hamilton,BAH,13039767552,USA,it-services|professional-services
+1607,virtu-financial,Virtu Financial,VIRT,13037276160,USA,financial-services
+1608,costar-group,CoStar Group,CSGP,13033718784,USA,tech|real-estate
+1609,swatch,Swatch,UHR.SW,13032429676,Switzerland,
+1610,cipla,Cipla,CIPLA.NS,13008999237,India,pharmaceuticals|biotech
+1611,airtel-africa,Airtel Africa,AAF.L,13008951905,UK,telecom
+1612,equitable-holdings,Equitable Holdings,EQH,13000518656,USA,insurance|financial-services
+1613,bjs-wholesale-club,BJ's Wholesale Club,BJ,12997463040,USA,retail
+1614,mks-instruments,MKS Instruments,MKSI,12988539904,USA,scientific-instruments
+1615,satellite-chemical,Satellite Chemical,002648.SZ,12972818974,China,chemicals
+1616,piraeus-financial-holdings,Piraeus Financial Holdings,TPEIR.AT,12969789578,Greece,banks|financial-services
+1617,coeur-mining,Coeur Mining,CDE,12968261632,USA,mining|gold-mining
+1618,grupo-aeroportuario-del-pacifico,Grupo Aeroportuario del Pacífico,PAC,12966636544,Mexico,travel
+1619,bankinter,Bankinter,BKT.MC,12953569426,Spain,banks|financial-services
+1620,norsk-hydro,Norsk Hydro,NHY.OL,12933238771,Norway,
+1621,b3,B3,B3SA3.SA,12918682854,Brazil,financial-services|exchanges
+1622,olympus,Olympus,7733.T,12916060036,Japan,
+1623,biomarin,BioMarin Pharmaceutical,BMRN,12912659456,USA,pharmaceuticals|biotech
+1624,korea-electric-power,Korea Electric Power,KEP,12909898752,S. Korea,electricity|energy
+1625,ktng-korea-tobacco,KT&G (Korea Tobacco),033780.KS,12893187636,S. Korea,tobacco
+1626,azrieli,Azrieli Group,AZRG.TA,12882394945,Israel,real-estate
+1627,ia-financial,iA Financial,IAG.TO,12875341161,Canada,insurance|financial-services
+1628,mc-cormick,McCormick & Company,MKC,12868008960,USA,food
+1629,link-reit,Link REIT,0823.HK,12864077180,Hong Kong,investment|reit|real-estate
+1630,true-corp-thailand,True Corporation,TRUE.BK,12862979247,Thailand,telecom
+1631,china-resources-power-holdings,China Resources Power Holdings,0836.HK,12861746010,Hong Kong,electricity|energy
+1632,iflytek,iFLYTEK,002230.SZ,12843557660,China,software|tech
+1633,sino-land,Sino Land,0083.HK,12825643714,Hong Kong,real-estate
+1634,kingdom-holding,Kingdom Holding,4280.SR,12822197467,S. Arabia,investment
+1635,paris-airports,Aéroports de Paris,ADP.PA,12817943043,France,travel
+1636,indra-sistemas,Indra Sistemas,IDR.MC,12813282970,Spain,it-services|defense|professional-services
+1637,banco-de-credito-e-inversiones,Banco de Crédito e Inversiones,BCI.SN,12805415570,Chile,banks|financial-services
+1638,severn-trent,Severn Trent,SVT.L,12799984457,UK,utilities
+1639,telecom-italia,Telecom Italia,TIT.MI,12792189365,Italy,telecom
+1640,chime-financial,Chime Financial,CHYM,12787608576,USA,tech|financial-services
+1641,wharf-reic,Wharf REIC,1997.HK,12776019792,Hong Kong,investment|real-estate
+1642,aier-eye-hospital,AIER Eye Hospital,300015.SZ,12770807616,China,healthcare|medical-care
+1643,didi,DiDi,DIDIY,12756271104,China,internet|tech|transportation|ridesharing
+1644,taiwan-cooperative-financial,Taiwan Cooperative Financial,5880.TW,12743579530,Taiwan,banks|insurance|financial-services
+1645,pmetal-press-metal-aluminium,PMetal (Press Metal Aluminium),8869.KL,12726814669,Malaysia,
+1646,britannia-industries,Britannia Industries,BRITANNIA.NS,12724892250,India,
+1647,lg-electronics-india-ltd,LG Electronics India Ltd.,LGEINDIA.NS,12714391721,India,electronics
+1648,smith-and-nephew,Smith & Nephew,SNN,12712683520,UK,
+1649,watsco,Watsco,WSO,12712257536,USA,
+1650,altagas,AltaGas,ALA.TO,12711259078,Canada,oil-gas|energy
+1651,gamestop,GameStop,GME,12705435648,USA,video-games|retail
+1652,penumbra,Penumbra,PEN,12692416512,USA,medical-devices
+1653,sk-innovation,SK Innovation,096770.KS,12686378620,S. Korea,oil-gas|energy
+1654,banque-cantonale-vaudoise,Banque Cantonale Vaudoise,BCVN.SW,12683345997,Switzerland,banks|financial-services
+1655,bawag,BAWAG Group,0B2.F,12677905345,Austria,banks|financial-services
+1656,orient-overseas-container-line,Orient Overseas Container Line,0316.HK,12671340914,Hong Kong,transportation
+1657,china-tungsten-and-hightech-materials,China Tungsten And Hightech Materials,000657.SZ,12671124197,China,
+1658,orient-securities-company-limited,Orient Securities Company Limited (DFZQ),600958.SS,12660630754,China,financial-services|asset-management|investment
+1659,lodha-group,Lodha Group,LODHA.NS,12659816698,India,real-estate
+1660,lifco,Lifco,LIFCO-B.ST,12653088045,Sweden,
+1661,cummins-india,Cummins India,CUMMINSIND.NS,12648519754,India,
+1662,posco-chemical,POSCO Future M,003670.KS,12644754445,S. Korea,chemicals
+1663,guangdong-haid-group,Guangdong HAID Group,002311.SZ,12632911137,China,food
+1664,technoprobe,Technoprobe,TPRO.MI,12630787193,Italy,semiconductors|tech|tech-hardware|manufacturing
+1665,nutanix,Nutanix,NTNX,12629125120,USA,software|tech
+1666,skanska,Skanska,SKA-B.ST,12626295986,Sweden,construction
+1667,banque-saudi-fransi,Banque Saudi Fransi,1050.SR,12616665429,S. Arabia,banks|financial-services
+1668,delivery-hero,Delivery Hero,DHER.F,12612715173,Germany,internet|tech|food
+1669,zensho-holdings,Zensho Holdings,7550.T,12609103739,Japan,food|restaurants
+1670,cna-financial,CNA Financial,CNA,12607925248,USA,insurance|financial-services
+1671,jeronimo-martins,Jerónimo Martins,JEM.F,12606681953,Portugal,retail
+1672,dr-reddys,Dr. Reddy's Laboratories,RDY,12605427712,India,pharmaceuticals|biotech
+1673,toll-brothers,Toll Brothers,TOL,12588441600,USA,construction
+1674,gea-group,GEA Group,G1A.F,12578530244,Germany,engineering
+1675,crane,Crane Company,CR,12549506048,USA,
+1676,nitori-holdings,Nitori Holdings,9843.T,12544716937,Japan,retail
+1677,pershing-square-inc,Pershing Square Inc.,PS,12544000000,USA,investment
+1678,turkiye-petrol-rafinerileri,Türkiye Petrol Rafinerileri,TUPRS.IS,12529854836,Turkey,oil-gas|energy
+1679,scentre-group,Scentre Group,SCG.AX,12526795431,Australia,retail
+1680,nidec,Nidec,6594.T,12522805101,Japan,electronics|manufacturing
+1681,lg-corp,LG Corp,003550.KS,12520101091,S. Korea,electronics
+1682,equity-lifestyle-properties,Equity LifeStyle Properties,ELS,12517632000,USA,investment|reit|real-estate
+1683,hyundai-glovis,Hyundai Glovis,086280.KS,12507074300,S. Korea,transportation
+1684,diploma,Diploma plc,DPLM.L,12502128375,UK,
+1685,var-energi,Vår Energi,VAR.OL,12484271808,Norway,oil-gas|energy
+1686,futu,Futu Holdings,FUTU,12461888512,Hong Kong,tech|financial-services
+1687,american-financial-group,American Financial Group,AFG,12459155456,USA,insurance
+1688,salik-company,Salik Company,SALIK.AE,12456436742,UAE,
+1689,boliden,Boliden,BOL.ST,12446821794,Sweden,mining
+1690,cspc-pharmaceutical-group-limited,CSPC Pharmaceutical Group Limited,1093.HK,12442241939,China,pharmaceuticals|biotech
+1691,zhejiang-century-huatong,Zhejiang Century Huatong,002602.SZ,12437688933,China,internet|video-games|entertainment
+1692,invesco,Invesco,IVZ,12418889728,USA,investment
+1693,hdfc-asset-management-company-limited,HDFC Asset Management Company Limited,HDFCAMC.NS,12409252555,India,financial-services|asset-management|investment
+1694,sunoco,Sunoco,SUN,12378795008,USA,oil-gas|energy
+1695,swiss-prime-site,Swiss Prime Site,SPSN.SW,12378248845,Switzerland,real-estate
+1696,national-silicon-industry-group,National Silicon Industry Group,688126.SS,12371507257,China,semiconductors|tech|tech-hardware
+1697,pharmaron-beijing,Pharmaron Beijing,300759.SZ,12365564448,China,biotech
+1698,accor,Accor,AC.PA,12348717307,France,travel
+1699,jindal-steel-power,Jindal Steel & Power,JINDALSTEL.NS,12330104626,India,
+1700,astra-international,Astra International,ASII.JK,12308165032,Indonesia,conglomerate
+1701,wayfair,Wayfair,W,12297805824,USA,internet|tech|e-commerce|retail
+1702,sitime,SiTime,SITM,12288865280,USA,semiconductors|tech|tech-hardware
+1703,lennox,Lennox,LII,12272103424,USA,
+1704,texas-roadhouse,Texas Roadhouse,TXRH,12254226432,USA,food|restaurants
+1705,generac-power-systems,Generac,GNRC,12250831872,USA,manufacturing
+1706,tmx-group,TMX Group,X.TO,12247283102,Canada,financial-services|exchanges
+1707,akzonobel,AkzoNobel,AKZA.AS,12232282910,Netherlands,chemicals
+1708,pershing-square,Pershing Square Holdings,PSHD.L,12225084416,USA,investment
+1709,shein-global-holdings,SHEIN Global Holdings,0625.HK,12215297389,China,
+1710,verisure-plc,Verisure plc,VSURE.ST,12214926209,Switzerland,
+1711,sei-investments,SEI Investments,SEIC,12203877376,USA,financial-services|asset-management|investment
+1712,hanmi-semiconductor,HANMI Semiconductor,042700.KS,12196152229,S. Korea,semiconductors|tech|machinery|manufacturing
+1713,saputo,Saputo,SAP.TO,12190348091,Canada,food
+1714,japan-post-insurance,Japan Post Insurance,7181.T,12190111439,Japan,insurance
+1715,bentley-systems,Bentley Systems,BSY,12176161792,USA,software|tech
+1716,pinnacle-west-capital,Pinnacle West Capital,PNW,12174660608,USA,electricity|utilities|energy
+1717,rentokil-initial,Rentokil Initial,RTO,12170318848,UK,
+1718,trimble,Trimble,TRMB,12165925888,USA,software|tech
+1719,datang-international-power-generation,Datang International Power Generation Company,601991.SS,12164710988,China,electricity|energy
+1720,longi-green-energy-tech,LONGi Green Energy Technology,601012.SS,12163581302,China,electricity|renewable-energy|energy
+1721,sieyuan-electric,Sieyuan Electric,002028.SZ,12157508475,China,
+1722,washington-h-soul-pattinson,Washington H. Soul Pattinson and Company (Soul Patts),SOL.AX,12154718636,Australia,investment|mining
+1723,dt-midstream,DT Midstream,DTM,12130638848,USA,oil-gas|energy
+1724,huntington-ingalls-industries,Huntington Ingalls Industries,HII,12124062720,USA,defense|manufacturing|shipbuilding
+1725,aegon,AEGON,AEG,12118960128,Netherlands,insurance
+1726,daewoo-dsme,Hanwha Ocean (DSME),042660.KS,12118256543,S. Korea,manufacturing|shipbuilding
+1727,polycab-india,Polycab India,POLYCAB.NS,12116611325,India,manufacturing
+1728,focus-media-information-technology,Focus Media Information Technology,002027.SZ,12109590665,China,
+1729,aditya-birla-capital,Aditya Birla Capital,ABCAPITAL.NS,12102091935,India,insurance|financial-services
+1730,tata-consumer-products,Tata Consumer Products,TATACONSUM.NS,12091421655,India,consumer-goods
+1731,qxo-inc,"QXO, Inc.",QXO,12084319232,USA,software|tech|it-services|professional-services
+1732,fidelity-national-information-services,Fidelity National Information Services,FIS,12069736448,USA,tech|financial-services
+1733,ooredoo-qatar,Ooredoo Qatar,ORDS.QA,12064799160,Qatar,telecom
+1734,getlink,Getlink,GET.PA,12055300723,France,transportation|railways
+1735,godaddy,GoDaddy,GDDY,12046216192,USA,internet|tech
+1736,harel-group,Harel Group,HARL.TA,12045937957,Israel,insurance
+1737,tsingtao,Tsingtao,600600.SS,12045246416,China,beverages
+1738,dominos-pizza,Domino's Pizza,DPZ,12030088192,USA,food|restaurants
+1739,nan-y-pcb,Nan Ya PCB,8046.TW,12006222639,Taiwan,tech|tech-hardware|electronics
+1740,ccl-industries,CCL Industries,CCL-B.TO,11986849682,Canada,
+1741,etihad-etisalat,Etihad Etisalat (Mobily),7020.SR,11958650023,S. Arabia,telecom
+1742,mowi,Mowi,MNHVF,11948251136,Norway,food
+1743,klepierre,Klépierre,LI.PA,11945324093,France,real-estate
+1744,bb-seguridade-participacoes,BB Seguridade Participações,BBSE3.SA,11942921697,Brazil,insurance
+1745,ryan-specialty-group,Ryan Specialty,RYAN,11923937280,USA,financial-services
+1746,wisetech-global,WiseTech Global,WTC.AX,11902733807,Australia,software|tech
+1747,bunzl,Bunzl,BNZL.L,11899831574,UK,
+1748,aritzia,Aritzia,ATZ.TO,11888873502,Canada,retail
+1749,the-magnum-ice-cream-company,The Magnum Ice Cream Company,MICC,11877613568,Netherlands,food
+1750,crcc,China Railway Construction,601186.SS,11853912490,China,construction|railways
+1751,recordati,Recordati,REC.MI,11853594166,Italy,pharmaceuticals|biotech
+1752,industrial-bank-of-korea,Industrial Bank of Korea (IBK),024110.KS,11841796444,S. Korea,banks|financial-services
+1753,janus-living,Janus Living,JAN,11835016192,USA,investment|reit|real-estate
+1754,capcom,Capcom,9697.T,11829405532,Japan,video-games
+1755,alamos-gold,Alamos Gold,AGI,11828540416,Canada,mining|gold-mining
+1756,kesko,Kesko,KESKOA.HE,11823356203,Finland,retail
+1757,mankind-pharma,Mankind Pharma,MANKIND.NS,11820079297,India,pharmaceuticals|biotech
+1758,pinterest,Pinterest,PINS,11819997184,USA,internet
+1759,paytm,Paytm,PAYTM.NS,11815716647,India,internet|tech|financial-services
+1760,upm-kymmene,UPM-Kymmene,UPM.HE,11813834838,Finland,manufacturing
+1761,samsung-sdi,Samsung SDI,006405.KS,11798849335,S. Korea,electricity|batteries
+1762,prada,Prada,1913.HK,11792928771,Italy,luxury-goods
+1763,kline,“K” Line,9107.T,11784308576,Japan,transportation
+1764,financi-re-de-tubize,Financière de Tubize,TUB.BR,11774548705,Belgium,pharmaceuticals|biotech|investment
+1765,fabrinet,Fabrinet,FN,11772493824,Cayman Islands,electronics
+1766,circle-internet-group,Circle Internet Group,CRCL,11753979904,USA,tech|financial-services
+1767,subaru,Subaru,7270.T,11747533380,Japan,automakers
+1768,hensoldt,Hensoldt,HAG.F,11734560520,Germany,defense
+1769,bollore,Bolloré,BOL.PA,11734229947,France,conglomerate
+1770,bwxt,BWX Technologies,BWXT,11721612288,USA,uranium
+1771,intertek,Intertek,ITRK.L,11716737272,UK,professional-services
+1772,taisei-corporation,Taisei Corporation,1801.T,11713461278,Japan,construction|engineering
+1773,biomerieux,bioMérieux,BIM.PA,11709485675,France,biotech|diagnostics
+1774,new-york-times,New York Times,NYT,11709068288,USA,media
+1775,chubu-electric-power,Chubu Electric Power,9502.T,11689538139,Japan,electricity|utilities|energy
+1776,sk-telecom,SK Telecom,SKM,11685613568,S. Korea,telecom
+1777,hero-motocorp,Hero MotoCorp,HEROMOTOCO.NS,11684765591,India,manufacturing
+1778,flutter-entertainment,Flutter Entertainment,FLUT,11681539072,Ireland,entertainment
+1779,hkt,Hong Kong Telecom,6823.HK,11680527433,Hong Kong,telecom
+1780,watts-wate-technologies,Watts Water Technologies,WTS,11679337472,USA,
+1781,keppel,Keppel,BN4.SI,11624156823,Singapore,investment
+1782,eiffage,Eiffage,FGR.PA,11617871835,France,construction
+1783,procore,Procore,PCOR,11613351936,USA,software|tech|construction
+1784,zhejiang-nhu-company,"Zhejiang NHU Co., Ltd.",002001.SZ,11605804803,China,chemicals
+1785,taiwan-mobile,Taiwan Mobile,3045.TW,11602365569,Taiwan,telecom
+1786,aurobindo-pharma,Aurobindo Pharma,AUROPHARMA.NS,11583069747,India,pharmaceuticals|biotech
+1787,lufthansa,Lufthansa,LHA.DE,11550971311,Germany,transportation|travel|airlines
+1788,unicharm,Unicharm,8113.T,11525878181,Japan,consumer-goods|manufacturing
+1789,subsea-7,Subsea 7,SUBC.OL,11525286257,Luxembourg,construction|engineering
+1790,unum,Unum,UNM,11505865728,USA,insurance
+1791,freedom-holding,Freedom Holding,FRHC,11504004096,Kazakhstan,financial-services
+1792,formosa-plastics,Formosa Plastics,1301.TW,11500522481,Taiwan,chemicals
+1793,sichuan-road-and-bridge-group-srbg,Sichuan Road and Bridge Group (SRBG),600039.SS,11496558919,China,construction|engineering
+1794,be-semiconductor,BE Semiconductor,BESI.AS,11496533028,Netherlands,semiconductors|tech
+1795,range-resources,Range Resources,RRC,11487072256,USA,oil-gas|energy
+1796,svenska-kullagerfabriken,SKF (Svenska Kullagerfabriken),SKF-B.ST,11473728866,Sweden,
+1797,bio-techne,Bio-Techne,TECH,11466051584,USA,pharmaceuticals|biotech
+1798,far-eastone,Far EasTone,4904.TW,11463430035,Taiwan,telecom
+1799,keyera,Keyera,KEY.TO,11462532364,Canada,oil-gas|energy
+1800,halozyme-therapeutics,Halozyme Therapeutics,HALO,11458574336,USA,pharmaceuticals|biotech
+1801,kuaishou-technology,Kuaishou Technology,1024.HK,11454909004,China,internet|tech
+1802,nykaa,Nykaa,NYKAA.NS,11446093230,India,internet|tech|e-commerce|retail
+1803,cathay-pacific,Cathay Pacific,0293.HK,11443416300,Hong Kong,transportation|travel|airlines
+1804,cooper-companies,Cooper Companies,COO,11437841408,USA,
+1805,endeavour-mining,Endeavour Mining,EDV.TO,11435523087,UK,mining|gold-mining
+1806,gartner,Gartner,IT,11427817472,USA,professional-services
+1807,power-construction-corporation-of-china,Power Construction Corporation of China,601669.SS,11400366364,China,construction
+1808,kghm,KGHM Polska Miedź,KGH.WA,11386001051,Poland,mining
+1809,paycom,Paycom,PAYC,11378038784,USA,software|tech
+1810,israel-discount-bank,Israel Discount Bank,DSCT.TA,11376950390,Israel,banks|financial-services
+1811,equinox-gold,Equinox Gold,EQX,11376049152,Canada,mining|gold-mining
+1812,vienna-insurance-group,Vienna Insurance Group,WSV2.F,11373785696,Austria,insurance
+1813,power-finance-corp,Power Finance Corp,PFC.NS,11363387598,India,financial-services
+1814,marks-and-spencer,Marks & Spencer,MKS.L,11354527824,UK,retail
+1815,china-eastern-airlines,China Eastern Airlines,600115.SS,11343666199,China,transportation|travel|airlines
+1816,ooredoo,Ooredoo,ORDS.AE,11338761386,UAE,telecom
+1817,fidelity-national-financial,Fidelity National Financial,FNF,11323101184,USA,insurance
+1818,sm-investments-corporation,SM Investments Corporation,SVTMF,11305889792,Philippines,conglomerate
+1819,wise-plc,Wise PLC,WISE.L,11291971112,UK,financial-services
+1820,garantibank,GarantiBank,GARAN.IS,11286653665,Turkey,banks|financial-services
+1821,regal-rexnord,Regal Rexnord,RRX,11286564864,USA,electronics
+1822,mitsubishi-hc-capital,Mitsubishi HC Capital,8593.T,11277491319,Japan,financial-services
+1823,globe-life,Globe Life,GL,11273336832,USA,insurance
+1824,unisplendour-corporation,Unisplendour,000938.SZ,11266967775,China,it-services|professional-services
+1825,mcx,Multi Commodity Exchange,MCX.NS,11262050353,India,financial-services|exchanges
+1826,boston-properties,"BXP, Inc.",BXP,11247621120,USA,real-estate
+1827,mengniu-dairy,Mengniu Dairy,2319.HK,11246367002,China,food
+1828,phoenix-insurance,Standard Life,SDLF.L,11246061627,UK,insurance
+1829,rexel,Rexel,RXL.PA,11235488201,France,
+1830,tata-power,Tata Power,TATAPOWER.NS,11233710384,India,electricity|utilities|energy
+1831,indian-railway-finance,Indian Railway Finance,IRFC.NS,11219872829,India,investment|railways
+1832,ensg,The Ensign Group,ENSG,11214242816,USA,healthcare
+1833,graco,Graco,GGG,11214231552,USA,
+1834,factset,FactSet,FDS,11210595328,USA,software|tech|financial-services
+1835,gmr-airports,GMR Airports,GMRAIRPORT.NS,11210150327,India,
+1836,jack-henry-amd-associates,Jack Henry & Associates,JKHY,11201998848,USA,tech|financial-services
+1837,jt-global-express,J&T Global Express,1519.HK,11192282584,China,transportation|delivery
+1838,max-healthcare-institute,Max Healthcare Institute,MAXHEALTH.NS,11181362639,India,healthcare|medical-care
+1839,globalstar,Globalstar,GSAT,11179669504,USA,aerospace|telecom
+1840,persistent-systems,Persistent Systems,PERSISTENT.NS,11177787253,India,professional-services
+1841,arab-national-bank,Arab National Bank,1080.SR,11176694204,S. Arabia,banks|financial-services
+1842,demant,Demant,DEMANT.CO,11145532491,Denmark,medical-devices
+1843,shimano,Shimano,7309.T,11137102447,Japan,
+1844,jx-advanced-metals,JX Advanced Metals,5016.T,11132920075,Japan,
+1845,muthoot-finance,Muthoot Finance,MUTHOOTFIN.NS,11123715119,India,financial-services
+1846,acciona,Acciona,ANA.MC,11121126789,Spain,construction
+1847,almarai,Almarai,2280.SR,11114063422,S. Arabia,food
+1848,jonhon-optronic-technology,Jonhon Optronic Technology,002179.SZ,11110201496,China,electronics
+1849,molina-healthcare,Molina Healthcare,MOH,11101895680,USA,healthcare|insurance
+1850,hikari-tsushin,Hikari Tsushin,9435.T,11097397077,Japan,conglomerate
+1851,sentinelone,SentinelOne,S,11089189888,USA,software|tech|it-security|artificial-intelligence
+1852,tempus-ai,Tempus AI,TEM,11082840064,USA,tech|artificial-intelligence|biotech
+1853,formosa-chemicals-and-fibre,Formosa Chemicals & Fibre,1326.TW,11080297772,Taiwan,chemicals
+1854,mueller-industries,Mueller Industries,MLI,11074188288,USA,manufacturing
+1855,repligen,Repligen,RGEN,11056408576,USA,biotech
+1856,discovery-limited,Discovery Limited,DSY.JO,11047402400,South Africa,banks|insurance|financial-services
+1857,united-spirits,United Spirits,UNITDSPR.BO,11024377402,India,beverages
+1858,gaming-and-leisure-properties,Gaming and Leisure Properties,GLPI,10998327296,USA,investment|reit|real-estate
+1859,grab,Grab Holdings,GRAB,10980639744,Singapore,internet|tech|food|ridesharing
+1860,antero-resources,Antero Resources,AR,10976733184,USA,oil-gas
+1861,molgroup,MOL Group,MOL.BD,10968101538,Hungary,oil-gas|energy
+1862,belimo-holding,BELIMO Holding,BEAN.SW,10962525994,Switzerland,manufacturing
+1863,dicks-sporting-goods,Dick's Sporting Goods,DKS,10957850624,USA,
+1864,moncler,Moncler,MONC.MI,10921288684,Italy,luxury-goods
+1865,telkom-indonesia,Telkom Indonesia,TLK,10905313280,Indonesia,telecom
+1866,wh-group,WH Group,0288.HK,10900746091,Hong Kong,food
+1867,guidewire-software,Guidewire Software,GWRE,10882544640,USA,software|tech
+1868,pentair,Pentair,PNR,10874878976,UK,
+1869,tele2,Tele2,TEL2-B.ST,10873758534,Sweden,telecom
+1870,alchip-technologies,Alchip Technologies,3661.TW,10870510172,Taiwan,semiconductors|tech|tech-hardware
+1871,shiseido,Shiseido,4911.T,10830330249,Japan,consumer-goods
+1872,solstice-advanced-materials,Solstice Advanced Materials,SOLS,10829483008,USA,chemicals
+1873,budweiser-apac,Budweiser APAC,1876.HK,10809517724,Hong Kong,beverages
+1874,sirius-xm,Sirius XM,SIRI,10791129088,USA,telecom
+1875,suzano,Suzano,SUZ,10789826560,Brazil,
+1876,realtek,Realtek,2379.TW,10785991320,Taiwan,semiconductors|tech
+1877,alpha-services-and-holdings,Alpha Services and Holdings,ALPHA.AT,10781556129,Greece,banks|financial-services
+1878,saipem,Saipem,SPM.MI,10767710791,Italy,oil-gas|energy
+1879,ryder,Ryder,R,10760861696,USA,transportation
+1880,concordia-financial-group,Concordia Financial Group,7186.T,10748191276,Japan,banks|financial-services
+1881,melrose-industries,Melrose Industries,MRO.L,10746115770,UK,aerospace|investment|manufacturing
+1882,inspur,Inspur,000977.SZ,10745272530,China,tech|tech-hardware
+1883,sbi-holdings,SBI Holdings,8473.T,10732671000,Japan,financial-services|asset-management
+1884,aes,AES,AES,10732012544,USA,electricity|energy
+1885,shoprite-holdings,Shoprite,SHP.JO,10728965600,South Africa,retail
+1886,brookfield-property-partners,Brookfield Property Partners,BPYPP,10725319680,Bermuda,real-estate
+1887,aecom,AECOM,ACM,10715064320,USA,engineering
+1888,tongfu-microelectronics,"Tongfu Microelectronics Co.,Ltd",002156.SZ,10705342249,China,semiconductors|tech|tech-hardware
+1889,yamaha-motor,Yamaha Motor,7272.T,10702172202,Japan,manufacturing
+1890,anker-innovations,Anker Innovations,300866.SZ,10697452848,China,electronics|manufacturing
+1891,lundbeck,Lundbeck,HLUN-B.CO,10695628793,Denmark,pharmaceuticals|biotech
+1892,ally,Ally Financial,ALLY,10691130368,USA,banks
+1893,coforge,Coforge,COFORGE.NS,10688371096,India,software|professional-services
+1894,madrigal-pharmaceuticals,Madrigal Pharmaceuticals,MDGL,10684784640,USA,pharmaceuticals|biotech
+1895,seres-group,Seres Group,601127.SS,10667823436,China,automakers|manufacturing
+1896,zheneng-elec-power,Zhejiang Zheneng Electric,600023.SS,10660813497,China,electricity|energy
+1897,indus-towers,Indus Towers,INDUSTOWER.NS,10647906644,India,telecom
+1898,huagong-tech,Huagong Tech,000988.SZ,10644142966,China,electronics
+1899,sofina,Sofina,SOF.VI,10642103290,Belgium,investment
+1900,dongfang-electric-corporation,Dongfang Electric Corporation,600875.SS,10625654635,China,machinery|manufacturing
+1901,toromont,Toromont,TIH.TO,10604756255,Canada,
+1902,oge-energy,OGE Energy,OGE,10598840320,USA,electricity|utilities|energy
+1903,akeso,Akeso,9926.HK,10597375951,China,pharmaceuticals|biotech
+1904,frontline,Frontline,FRO,10595736576,Bermuda,oil-gas|transportation
+1905,china-merchants-shekou-industrial-zone,China Merchants Shekou Industrial Zone,001979.SZ,10583750777,China,
+1906,shenzhen-transsion-holdings,Shenzhen Transsion Holdings,688036.SS,10577030312,China,tech|electronics|manufacturing|telecom-equipment
+1907,kakao,Kakao,035720.KS,10569509197,S. Korea,internet|tech
+1908,opc-energy,OPC Energy,OPCE.TA,10561317061,Israel,electricity|energy
+1909,ganfeng-lithium,Ganfeng Lithium,002460.SZ,10529464533,China,mining
+1910,genesis-minerals-limited,Genesis Minerals Limited,GMD.AX,10525836809,Australia,mining|gold-mining
+1911,canadian-utilities,Canadian Utilities,CU.TO,10524821386,Canada,electricity|utilities|energy
+1912,daifuku,Daifuku,6383.T,10520451888,Japan,
+1913,evercore,Evercore,EVR,10507757568,USA,professional-services
+1914,sumitomo-metal-mining,Sumitomo Metal Mining,5713.T,10505354147,Japan,mining
+1915,hormel-foods,Hormel Foods,HRL,10481988608,USA,food
+1916,fresenius-medical-care,Fresenius Medical Care,FMS,10466013184,Germany,healthcare
+1917,krystal-biotech,Krystal Biotech,KRYS,10463727616,USA,pharmaceuticals|biotech
+1918,eastgroup-properties,EastGroup Properties,EGP,10419912704,USA,investment|reit|real-estate
+1919,transocean,Transocean,RIG,10417875968,Switzerland,oil-gas|energy
+1920,amerco,U-Haul,UHAL,10408090624,USA,insurance
+1921,bdo-unibank,BDO Unibank,BDOUY,10389758976,Philippines,banks
+1922,life-time-group,Life Time Group,LTH,10377767936,USA,
+1923,li-auto,Li Auto,LI,10373768192,China,electric-vehicles|automakers
+1924,fuji-electric,Fuji Electric,6504.T,10370266841,Japan,
+1925,align-technology,Align Technology,ALGN,10369350656,USA,tech|medical-devices
+1926,nextracker,Nextpower,NXT,10366649344,USA,electricity|renewable-energy|energy
+1927,applied-industrial-technologies,Applied Industrial Technologies,AIT,10360943616,USA,
+1928,lupin,Lupin Limited,LUPIN.NS,10354955617,India,pharmaceuticals|biotech
+1929,flowserve,Flowserve,FLS,10349913088,USA,
+1930,luckin-coffee,Luckin Coffee,LKNCY,10320706560,China,beverages
+1931,enlight-renewable-energy,Enlight Renewable Energy,ENLT,10310945792,Israel,electricity|renewable-energy|energy
+1932,hlbank-hong-leong-bank,(HLBank) Hong Leong Bank,5819.KL,10293046214,Malaysia,banks
+1933,carrefour,Carrefour,CA.PA,10286666268,France,retail
+1934,five-below,Five Below,FIVE,10280470528,USA,retail
+1935,orkla,Orkla,ORK.OL,10264804390,Norway,consumer-goods
+1936,tg-therapeutics,TG Therapeutics,TGTX,10261426176,USA,pharmaceuticals|biotech
+1937,tata-motors,Tata Motors Passenger Vehicles,TMPV.NS,10255303154,India,automakers
+1938,allison-transmission,Allison Transmission,ALSN,10252779520,USA,
+1939,liberty-media,Liberty Live Holdings,LLYVA,10248478720,USA,media|entertainment
+1940,gbl,GBL,GBLB.VI,10246291126,Belgium,
+1941,ebara-corporation,Ebara Corporation,6361.T,10217251373,Japan,machinery|manufacturing
+1942,praxis-precision-medicines,Praxis Precision Medicines,PRAX,10215453696,USA,pharmaceuticals|biotech
+1943,samsung-heavy-industries,Samsung Heavy Industries,010140.KS,10209200206,S. Korea,manufacturing|shipbuilding
+1944,kikkoman,Kikkoman,2801.T,10187977198,Japan,food
+1945,boubyan-bank,Boubyan Bank,BOUBYAN.KW,10172837075,Kuwait,banks
+1946,owens-corning,Owens Corning,OC,10171243520,USA,
+1947,italgas,Italgas,IG.MI,10164115731,Italy,utilities|oil-gas|energy
+1948,menora-mivtachim-holdings,Menora Mivtachim Holdings,MMHD.TA,10139003385,Israel,insurance
+1949,universal-health-services,Universal Health Services,UHS,10116793344,USA,healthcare
+1950,agnc-investment,AGNC Investment,AGNC,10113889280,USA,investment|reit|real-estate
+1951,bangkok-bank,Bangkok Bank,BBL.BK,10111586799,Thailand,banks
+1952,lululemon-athletica,lululemon athletica,LULU,10111052800,Canada,retail
+1953,shinkin-central-bank,Shinkin Central Bank,8421.T,10102908049,Japan,banks
+1954,trelleborg,Trelleborg AB,TREL-B.ST,10101204807,Sweden,
+1955,sci,Service Corporation International,SCI,10099274752,USA,
+1956,atkinsrealis,AtkinsRéalis,ATRL.TO,10092837443,Canada,construction|engineering|professional-services
+1957,sodexo,Sodexo,SW.PA,10084760704,France,food
+1958,ternium,Ternium,TX,10084325376,Luxembourg,manufacturing
+1959,chewy,Chewy,CHWY,10083916800,USA,internet|tech|e-commerce
+1960,suntory,Suntory,2587.T,10083557379,Japan,beverages
+1961,donaldson,Donaldson Company,DCI,10079904768,USA,
+1962,kinetik,Kinetik,KNTK,10069502976,USA,oil-gas|energy
+1963,haisco-pharmaceutical-group,Haisco Pharmaceutical Group,002653.SZ,10067546958,China,pharmaceuticals|biotech
+1964,yto-express,YTO Express,600233.SS,10067366036,China,transportation
+1965,qiagen,Qiagen,QGEN,10055348224,Netherlands,biotech
+1966,davita,DaVita,DVA,10055193600,USA,healthcare
+1967,hanjin-kal,Hanjin Kal,180640.KS,10043743973,S. Korea,conglomerate
+1968,g-mining-ventures,G Mining Ventures,GMIN.TO,10023224101,Canada,mining|gold-mining
+1969,vedanta,Vedanta,VEDL.NS,9999161975,India,mining
+1970,nordex,Nordex,NDX1.F,9994918024,Germany,renewable-energy|energy|manufacturing
+1971,bharat-forge,Bharat Forge,BHARATFORG.NS,9991545096,India,
+1972,iamgold,Iamgold,IAG,9990921216,Canada,mining|gold-mining
+1973,apa-group,APA Group,APA.AX,9970594768,Australia,energy
+1974,mmg-limited,MMG Limited,1208.HK,9963284941,Australia,mining
+1975,deckers-brands,Deckers Brands,DECK,9962945536,USA,retail
+1976,china-resources-microelectronics,China Resources Microelectronics,688396.SS,9961530675,China,semiconductors|tech|tech-hardware|manufacturing
+1977,affiliated-managers-group,Affiliated Managers Group,AMG,9959493632,USA,investment
+1978,caretrust-reit,CareTrust REIT,CTRE,9937866752,USA,investment|reit|real-estate
+1979,pandora,Pandora,PNDORA.CO,9931203446,Denmark,luxury-goods
+1980,m-g,M&G plc,MNG.L,9924641752,UK,investment
+1981,otsuka,Otsuka,4768.T,9915504996,Japan,it-services|professional-services
+1982,on-holding,On Holding,ONON,9915311104,Switzerland,
+1983,qingdao-port-international,Qingdao Port International,601298.SS,9913488981,China,
+1984,red-electrica,Red Eléctrica,RED.MC,9904049353,Spain,electricity|energy
+1985,xian-eswin-material-technology,"Xi'an Eswin Material Technology Co.,Ltd.",688783.SS,9902999217,China,semiconductors|tech|tech-hardware
+1986,chiba-bank,Chiba Bank,CHBAY,9902039040,Japan,banks
+1987,first-horizon-national,First Horizon Corporation,FHN,9899911168,USA,banks
+1988,antero-midstream,Antero Midstream,AM,9864945664,USA,oil-gas|energy
+1989,stantec,Stantec,STN,9855185920,Canada,engineering|professional-services
+1990,godrej,Godrej,GODREJCP.NS,9852772752,India,conglomerate
+1991,wharf-holdings,Wharf Holdings,0004.HK,9847379003,Hong Kong,real-estate
+1992,ast-spacemobile,AST SpaceMobile,ASTS,9845886976,USA,tech|aerospace|telecom
+1993,cubesmart,CubeSmart,CUBE,9834878976,USA,investment|reit|real-estate
+1994,tingyi-master-kang,Tingyi (master kang),0322.HK,9831109962,China,food
+1995,kawasaki-heavy-industries,Kawasaki Heavy Industries,7012.T,9823708530,Japan,manufacturing
+1996,samsung-ea,Samsung E&A,028050.KS,9805546118,S. Korea,engineering
+1997,enn-natural-gas-co-ltd,"ENN Natural Gas Co.,Ltd.",600803.SS,9792513255,China,utilities|oil-gas|energy
+1998,yara-international,Yara International,YAR.OL,9782241896,Norway,chemicals
+1999,pearson,Pearson,PSO,9780011008,UK,
+2000,ambuja-cements,Ambuja Cements,AMBUJACEM.NS,9756159542,India,

@@ -1,0 +1,305 @@
+{
+ "assumptions": {
+  "P0": 200000000,
+  "years": 10,
+  "price": 0.05,
+  "div": 0.02,
+  "w_us": 0.62,
+  "wht_nonus": 0.08,
+  "er": {
+   "VT": 0.0006,
+   "IRL": 0.0014,
+   "KR": 0.003,
+   "IRLD": 0.0014
+  },
+  "tc": {
+   "VT": 0.0025,
+   "IRL": 0.0025,
+   "KR": 0.0002,
+   "IRLD": 0.0025
+  },
+  "other_income": 0.0,
+  "death_q": 0.001
+ },
+ "usdkrw": [
+  "2026-12-04",
+  1317.46
+ ],
+ "results": {
+  "base": [
+   {
+    "vehicle": "VT",
+    "final_pre_tax": 376410585.6432721,
+    "gain": 131865473.44404829,
+    "sale_tax": 28460404.157690622,
+    "korean_tax_total": 28460404.157690622,
+    "foreign_wht_total": 9503995.0120262,
+    "fees_total": 1702546.877154375,
+    "trading_total": 1554747.7069223002,
+    "after_tax_value": 347950181.48558146,
+    "after_tax_cagr": 0.0569360404813255,
+    "us_estate_tax_if_death_y1": 38793825.56928,
+    "us_estate_tax_if_death_y5": 58552665.869572915,
+    "us_estate_tax_if_death_y10": 92465437.99369675,
+    "us_estate_expected_cost_illustrative": 627416.62018407
+   },
+   {
+    "vehicle": "IRL",
+    "final_pre_tax": 377294466.24692315,
+    "gain": 177294466.24692315,
+    "sale_tax": 38454782.574323095,
+    "korean_tax_total": 38454782.574323095,
+    "foreign_wht_total": 6677522.3866545735,
+    "fees_total": 3977292.5074482257,
+    "trading_total": 1445600.1660323888,
+    "after_tax_value": 338839683.67260003,
+    "after_tax_cagr": 0.05413547071024527
+   },
+   {
+    "vehicle": "KR",
+    "final_pre_tax": 373094287.113966,
+    "gain": 125925161.54550233,
+    "sale_tax": 28297066.361890856,
+    "korean_tax_total": 28297066.361890856,
+    "foreign_wht_total": 6640052.584015987,
+    "fees_total": 8474945.559015542,
+    "trading_total": 122838.27668131108,
+    "after_tax_value": 344797220.75207514,
+    "after_tax_cagr": 0.055974366851427204,
+    "after_tax_if_flat_15_4": 353701812.23595864
+   },
+   {
+    "vehicle": "IRLD",
+    "final_pre_tax": 367718956.1404236,
+    "gain": 128102607.91255143,
+    "sale_tax": 27632573.740761314,
+    "korean_tax_total": 34844060.29760802,
+    "foreign_wht_total": 6592008.684045526,
+    "fees_total": 3926358.4949541828,
+    "trading_total": 1520642.2644053283,
+    "after_tax_value": 340086382.39966226,
+    "after_tax_cagr": 0.05452267993505244
+   }
+  ],
+  "other_income_50M": [
+   {
+    "vehicle": "VT",
+    "final_pre_tax": 376410585.6432721,
+    "gain": 131865473.44404829,
+    "sale_tax": 28460404.157690622,
+    "korean_tax_total": 28460404.157690622,
+    "foreign_wht_total": 9503995.0120262,
+    "fees_total": 1702546.877154375,
+    "trading_total": 1554747.7069223002,
+    "after_tax_value": 347950181.48558146,
+    "after_tax_cagr": 0.0569360404813255,
+    "us_estate_tax_if_death_y1": 38793825.56928,
+    "us_estate_tax_if_death_y5": 58552665.869572915,
+    "us_estate_tax_if_death_y10": 92465437.99369675,
+    "us_estate_expected_cost_illustrative": 627416.62018407
+   },
+   {
+    "vehicle": "IRL",
+    "final_pre_tax": 377294466.24692315,
+    "gain": 177294466.24692315,
+    "sale_tax": 38454782.574323095,
+    "korean_tax_total": 38454782.574323095,
+    "foreign_wht_total": 6677522.3866545735,
+    "fees_total": 3977292.5074482257,
+    "trading_total": 1445600.1660323888,
+    "after_tax_value": 338839683.67260003,
+    "after_tax_cagr": 0.05413547071024527
+   },
+   {
+    "vehicle": "KR",
+    "final_pre_tax": 373094287.113966,
+    "gain": 125925161.54550233,
+    "sale_tax": 41081436.57387421,
+    "korean_tax_total": 41081436.57387421,
+    "foreign_wht_total": 6640052.584015987,
+    "fees_total": 8474945.559015542,
+    "trading_total": 122838.27668131108,
+    "after_tax_value": 332012850.54009175,
+    "after_tax_cagr": 0.051992127378016395,
+    "after_tax_if_flat_15_4": 353701812.23595864
+   },
+   {
+    "vehicle": "IRLD",
+    "final_pre_tax": 367718956.1404236,
+    "gain": 128102607.91255143,
+    "sale_tax": 27632573.740761314,
+    "korean_tax_total": 34844060.29760802,
+    "foreign_wht_total": 6592008.684045526,
+    "fees_total": 3926358.4949541828,
+    "trading_total": 1520642.2644053283,
+    "after_tax_value": 340086382.39966226,
+    "after_tax_cagr": 0.05452267993505244
+   }
+  ],
+  "kr_fee_0.10": [
+   {
+    "vehicle": "VT",
+    "final_pre_tax": 376410585.6432721,
+    "gain": 131865473.44404829,
+    "sale_tax": 28460404.157690622,
+    "korean_tax_total": 28460404.157690622,
+    "foreign_wht_total": 9503995.0120262,
+    "fees_total": 1702546.877154375,
+    "trading_total": 1554747.7069223002,
+    "after_tax_value": 347950181.48558146,
+    "after_tax_cagr": 0.0569360404813255,
+    "us_estate_tax_if_death_y1": 38793825.56928,
+    "us_estate_tax_if_death_y5": 58552665.869572915,
+    "us_estate_tax_if_death_y10": 92465437.99369675,
+    "us_estate_expected_cost_illustrative": 627416.62018407
+   },
+   {
+    "vehicle": "IRL",
+    "final_pre_tax": 377294466.24692315,
+    "gain": 177294466.24692315,
+    "sale_tax": 38454782.574323095,
+    "korean_tax_total": 38454782.574323095,
+    "foreign_wht_total": 6677522.3866545735,
+    "fees_total": 3977292.5074482257,
+    "trading_total": 1445600.1660323888,
+    "after_tax_value": 338839683.67260003,
+    "after_tax_cagr": 0.05413547071024527
+   },
+   {
+    "vehicle": "KR",
+    "final_pre_tax": 380521068.9887476,
+    "gain": 132882967.13664019,
+    "sale_tax": 31001233.97806128,
+    "korean_tax_total": 31001233.97806128,
+    "foreign_wht_total": 6706070.920089047,
+    "fees_total": 2853069.0705403155,
+    "trading_total": 124395.72331072553,
+    "after_tax_value": 349519835.01068634,
+    "after_tax_cagr": 0.057411874442124367,
+    "after_tax_if_flat_15_4": 360057092.049705
+   },
+   {
+    "vehicle": "IRLD",
+    "final_pre_tax": 367718956.1404236,
+    "gain": 128102607.91255143,
+    "sale_tax": 27632573.740761314,
+    "korean_tax_total": 34844060.29760802,
+    "foreign_wht_total": 6592008.684045526,
+    "fees_total": 3926358.4949541828,
+    "trading_total": 1520642.2644053283,
+    "after_tax_value": 340086382.39966226,
+    "after_tax_cagr": 0.05452267993505244
+   }
+  ],
+  "return_5pct": [
+   {
+    "vehicle": "VT",
+    "final_pre_tax": 311488351.94361323,
+    "gain": 70924570.75408345,
+    "sale_tax": 15053405.56589836,
+    "korean_tax_total": 15053405.56589836,
+    "foreign_wht_total": 8654551.645756789,
+    "fees_total": 1520846.4846103545,
+    "trading_total": 1382082.014236013,
+    "after_tax_value": 296434946.3777149,
+    "after_tax_cagr": 0.04013555111252809,
+    "us_estate_tax_if_death_y1": 37517791.649280004,
+    "us_estate_tax_if_death_y5": 50622792.079390995,
+    "us_estate_tax_if_death_y10": 70678475.84156016,
+    "us_estate_expected_cost_illustrative": 528417.5175733811
+   },
+   {
+    "vehicle": "IRL",
+    "final_pre_tax": 312281537.95875895,
+    "gain": 112281537.95875895,
+    "sale_tax": 24151938.35092697,
+    "korean_tax_total": 24151938.35092697,
+    "foreign_wht_total": 6081068.383308384,
+    "fees_total": 3553039.144542419,
+    "trading_total": 1282660.4961372404,
+    "after_tax_value": 288129599.60783195,
+    "after_tax_cagr": 0.03718395092527804
+   },
+   {
+    "vehicle": "KR",
+    "final_pre_tax": 308806487.5429493,
+    "gain": 65840101.8467311,
+    "sale_tax": 10139375.68439659,
+    "korean_tax_total": 10139375.68439659,
+    "foreign_wht_total": 6048428.011536993,
+    "fees_total": 7572788.71784818,
+    "trading_total": 109329.9970536,
+    "after_tax_value": 298667111.85855275,
+    "after_tax_cagr": 0.040916135424341915,
+    "after_tax_if_flat_15_4": 298667111.85855275
+   },
+   {
+    "vehicle": "IRLD",
+    "final_pre_tax": 304206480.54841673,
+    "gain": 68123103.26580262,
+    "sale_tax": 14437082.718476577,
+    "korean_tax_total": 21005451.63280586,
+    "foreign_wht_total": 6004135.843831642,
+    "fees_total": 3508089.0951398807,
+    "trading_total": 1352630.700220111,
+    "after_tax_value": 289769397.82994014,
+    "after_tax_cagr": 0.037772724971204985
+   }
+  ],
+  "return_9pct": [
+   {
+    "vehicle": "VT",
+    "final_pre_tax": 453267046.00628483,
+    "gain": 204297134.51998538,
+    "sale_tax": 44395369.594396785,
+    "korean_tax_total": 44395369.594396785,
+    "foreign_wht_total": 10448055.275372382,
+    "fees_total": 1907316.733049667,
+    "trading_total": 1758432.412816713,
+    "after_tax_value": 408871676.41188806,
+    "after_tax_cagr": 0.07412717232853394,
+    "us_estate_tax_if_death_y1": 40069859.48928001,
+    "us_estate_tax_if_death_y5": 67100242.68399757,
+    "us_estate_tax_if_death_y10": 118662126.23773116,
+    "us_estate_expected_cost_illustrative": 741639.0770921523
+   },
+   {
+    "vehicle": "IRL",
+    "final_pre_tax": 454244859.9898661,
+    "gain": 254244859.98986608,
+    "sale_tax": 55383869.197770536,
+    "korean_tax_total": 55383869.197770536,
+    "foreign_wht_total": 7340354.15683115,
+    "fees_total": 4455368.933117124,
+    "trading_total": 1638458.29571395,
+    "after_tax_value": 398860990.79209554,
+    "after_tax_cagr": 0.07146788080297206
+   },
+   {
+    "vehicle": "KR",
+    "final_pre_tax": 449186105.9551425,
+    "gain": 197347158.49406,
+    "sale_tax": 57194854.78808493,
+    "korean_tax_total": 57194854.78808493,
+    "foreign_wht_total": 7297428.834927655,
+    "fees_total": 9491388.39550963,
+    "trading_total": 138770.1464659577,
+    "after_tax_value": 391991251.1670576,
+    "after_tax_cagr": 0.06960798849637606,
+    "after_tax_if_flat_15_4": 418794643.5470573
+   },
+   {
+    "vehicle": "IRLD",
+    "final_pre_tax": 442926001.7250897,
+    "gain": 199383289.75882173,
+    "sale_tax": 43314323.74694078,
+    "korean_tax_total": 51240538.45474843,
+    "foreign_wht_total": 7245340.579033696,
+    "fees_total": 4397698.617257891,
+    "trading_total": 1718947.009803113,
+    "after_tax_value": 399611677.97814894,
+    "after_tax_cagr": 0.07166936874406016
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+NVDA Q3 FY27 rev 115844000000.0 Q3 FY26 57006000000.0 growth 103.2%
+NVDA EPS quarters [1.76, 2.39, 2.46, 2.7] TTM 9.31
+NVDA last close ('2026-12-10', 126.27050018310547) PE 13.56 mktcap $tn 3.03
+NVDA Q3 diluted shares 24.186bn -> mktcap at that count $tn 3.054
+NVDA TTM net income-based check: Q4 FY26 NI= 42960 m
+ANT total 13219642276 sum check 13219642276 mktcap@83 $bn 1097.2
+ANT 424B4 shares sold by co 956351354 selling holders 23648646 total 980000000 gross 81.34
+ANT Class A only @83 $bn 629.4
+ANT last ('2026-12-10', 116.2300033569336) first ('2026-11-19', 97.16999816894531) mktcap all classes $bn 1536.5 Class A only $bn 881.4
+Amazon Class N pct 34.4 of total 14.65
+Google Class N pct 31.5 of total 13.43
+SPCX after IPO shares 13075865175 mktcap@135 $tn 1.765
+SPCX 10-Q cover shares 13581063709
+SPCX last ('2026-12-10', 137.88999938964844) first ('2026-06-12', 160.9499969482422) mktcap $tn 1.873
+SPCX 9M rev 27083 vs 13714 growth 97.5% op inc 705 vs -1216 ($m)
+SPCX 9M rev 27083 vs 13714 growth 97.5% op inc 705 vs -1216 ($m)
+NVDA since 2026-06-10 min 125.53 max 239.24 | last ~22 sessions min 125.53 max 173.73
+   closes [('2026-12-01', 156.67), ('2026-12-02', 151.72), ('2026-12-03', 150.57), ('2026-12-04', 138.81), ('2026-12-07', 130.87), ('2026-12-08', 129.86), ('2026-12-09', 132.82), ('2026-12-10', 126.27)]
+ANT since 2026-11-19 min 81.91 max 126.00 | last ~22 sessions min 81.91 max 126.00
+   closes [('2026-12-01', 110.76), ('2026-12-02', 111.78), ('2026-12-03', 121.04), ('2026-12-04', 126.0), ('2026-12-07', 115.68), ('2026-12-08', 116.8), ('2026-12-09', 118.47), ('2026-12-10', 116.23)]
+SPCX since 2026-06-12 min 108.27 max 211.39 | last ~22 sessions min 125.81 max 143.50
+   closes [('2026-12-01', 137.5), ('2026-12-02', 139.87), ('2026-12-03', 138.74), ('2026-12-04', 132.01), ('2026-12-07', 128.2), ('2026-12-08', 135.13), ('2026-12-09', 137.98), ('2026-12-10', 137.89)]

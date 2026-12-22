@@ -1,0 +1,31 @@
+=== C32: ₩500M gift from a parent to an adult child, no earlier gifts, filed on time ===
+  base           ₩450.0M
+  computed       ₩80.0M
+  surcharge      ₩0.0M
+  prior_credit   ₩0.0M
+  filing_credit  ₩2.4M
+  payable        ₩77.6M
+  -> C32 "≈ ₩77.6M after the 3% credit" CONFIRMED by computation.
+
+=== Same gift to a minor (₩20M deduction) and to a grandchild (art. 57 +30%) ===
+  minor child      : ₩83.4M
+  adult grandchild : ₩100.9M
+  late filing (no 3% credit): ₩80.0M
+
+=== Future top-up from the parents (father and mother count as one donor, art. 47(2)) ===
+  top-up    ₩50.0M: within 10 yrs tax     ₩9.7M (19.4% of top-up) | after 10 yrs     ₩0.0M ( 0.0%)
+  top-up   ₩100.0M: within 10 yrs tax    ₩24.2M (24.2% of top-up) | after 10 yrs     ₩4.8M ( 4.9%)
+  top-up   ₩200.0M: within 10 yrs tax    ₩53.4M (26.7% of top-up) | after 10 yrs    ₩19.4M ( 9.7%)
+  top-up   ₩500.0M: within 10 yrs tax   ₩140.7M (28.1% of top-up) | after 10 yrs    ₩77.6M (15.5%)
+
+=== Inheritance tax if the INVESTOR dies (resident: worldwide estate), filed on time ===
+  portfolio only ₩500M       no spouse:     ₩0.0M | with spouse inheriting 40%:     ₩0.0M
+  ₩800M (portfolio grown)    no spouse:    ₩17.5M | with spouse inheriting 40%:     ₩0.0M
+  ₩1.5bn                     no spouse:   ₩174.6M | with spouse inheriting 40%:    ₩29.1M
+  ₩3bn                       no spouse:   ₩737.2M | with spouse inheriting 40%:   ₩271.6M
+
+=== Parent dies within 10 years of the ₩500M gift: the gift is added back to the PARENT's estate (art. 13) ===
+  parent estate  ₩1,000.0M: tax without add-back     ₩0.0M; with ₩500M gift added back (credit ₩80M)     ₩0.0M
+  parent estate  ₩2,000.0M: tax without add-back   ₩168.8M; with ₩500M gift added back (credit ₩80M)   ₩263.8M
+  parent estate  ₩5,000.0M: tax without add-back   ₩931.2M; with ₩500M gift added back (credit ₩80M) ₩1,076.7M
+  (illustrative: other heirs bear part; the art. 28 credit is capped; spouse share assumed 30%)

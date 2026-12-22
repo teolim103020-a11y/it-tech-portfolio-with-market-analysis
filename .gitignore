@@ -1,0 +1,7 @@
+# Raw download cache (~420 MB of third-party pages from SEC, Yahoo, companiesmarketcap, FRED).
+# Rebuilt by the scripts in code/ on demand; not committed.
+data/
+__pycache__/
+*.pyc
+.env
+*.env

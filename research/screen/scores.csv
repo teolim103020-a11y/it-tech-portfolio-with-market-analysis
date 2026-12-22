@@ -1,0 +1,707 @@
+slug,name,ticker,country,sectors,mcap_bn,year,rev_bn,cagr5,g1,g3,fcf_margin3,fcf_pos3,op_margin,om_range5,netdebt_fcf_yrs,dil_pa,fcf_yield,s_grow,s_cash,s_debt,s_edge,s_dil,s_price,total,upside,n_factors
+kaspi-kz,Kaspi.kz Joint Stock Company,KKS.F,Kazakhstan,software|tech|financial-services,16.3,2025,8.1,39.5,66.8,43.1,28.8,True,,,-1,,6.02,5,5,5,,,5,5.0,4.0,4
+booking-holdings,Booking Holdings (Booking.com),BKNG,USA,internet|tech|travel|online-travel,113.2,2025,26.92,31.7,13.4,16.3,33.3,True,31.39,19.8,0.23,-4.68,8.03,5,5,4,4.2,5,5,4.74,4.44,6
+zoom,Zoom,ZM,USA,software|internet|tech,25.6,2025,4.67,49.6,3.1,4.4,32.8,True,28.2,22.5,-1,,7.07,5,5,5,3.6,,5,4.69,4.72,5
+medpace,Medpace,MEDP,USA,pharmaceuticals|biotech,16.9,2025,2.53,22.3,20.0,20.1,25.0,True,21.14,3.8,-1,-4.67,4.02,4,5,5,4.4,5,4,4.48,4.28,6
+adobe,Adobe,ADBE,USA,software|tech|artificial-intelligence,77.5,2025,23.77,13.1,10.5,10.5,37.9,True,36.75,4.5,0.07,-2.69,12.71,3,5,4,5.0,5,5,4.4,3.8,6
+tradeweb,Tradeweb,TW,USA,financial-services,27.3,2025,2.05,18.1,18.9,20.0,53.0,True,57.25,22.9,-1,,4.12,4,5,5,4.2,,4,4.38,4.24,5
+exelixis,Exelixis,EXEL,USA,pharmaceuticals|biotech,16.6,2025,2.32,18.6,7.0,12.9,28.2,True,40.57,26.5,-1,-3.46,5.28,4,5,5,3.8,5,4,4.36,4.16,6
+mercadolibre,MercadoLibre,MELI,Argentina,internet|tech|e-commerce,71.9,2025,28.89,48.7,39.1,40.0,34.4,True,10.39,5.8,0.72,0.37,14.99,5,5,4,3.2,3,5,4.34,4.44,6
+novo-nordisk,Novo Nordisk,NVO,Denmark,pharmaceuticals|biotech,180.2,2025,48.61,18.3,20.0,24.0,26.8,True,42.24,6.0,1.77,,5.15,4,5,3,5.0,,4,4.33,3.8,5
+speeh-hidroelectrica,SPEEH Hidroelectrica,H2O.RO,Romania,electricity|energy,17.8,2025,2.22,17.8,16.3,2.9,49.6,True,,,,,4.87,4,5,,,,4,4.33,3.4,3
+hermes-international,Hermès,RMS.PA,France,luxury-goods,139.4,2025,18.8,19.1,19.1,14.7,26.8,True,42.34,5.2,-1,0.0,3.75,4,5,5,5.0,3,3,4.25,3.9,6
+hong-kong-exchanges-and-clearing,Hong Kong Exchanges & Clearing,0388.HK,Hong Kong,financial-services|exchanges,58.6,2025,3.05,7.0,36.6,12.1,76.8,True,,,-1,0.0,5.24,4,5,5,,3,4,4.25,3.2,5
+intuit,Intuit,INTU,USA,software|tech,72.1,2025,18.83,19.7,15.6,14.0,31.7,True,25.67,6.6,0.61,0.76,8.49,4,5,4,4.4,2,5,4.23,4.18,6
+pinduoduo,PDD Holdings (Pinduoduo),PDD,China,internet|tech|e-commerce,124.2,2025,61.73,46.6,14.4,48.3,31.0,True,27.66,23.6,-1,9.96,12.17,5,5,5,3.6,0,5,4.22,4.32,6
+agnico-eagle-mines,Agnico Eagle Mines,AEM,Canada,mining|gold-mining,87.4,2025,11.91,30.6,43.7,27.5,25.7,True,56.3,36.9,-1,2.13,5.03,5,5,5,3.8,1,4,4.21,4.26,6
+asml,ASML,ASML,Netherlands,semiconductors|tech|tech-hardware,485.2,2025,38.38,17.4,30.5,19.1,26.0,True,34.92,5.5,-1,-1.51,2.68,4,5,5,5.0,4,2,4.2,3.4,6
+lam-research,Lam Research,LRCX,USA,semiconductors|tech|tech-hardware,224.6,2025,18.44,12.9,23.7,2.3,28.3,True,32.32,3.1,-1,-1.94,2.41,4,5,5,5.0,4,2,4.2,3.6,6
+airbnb,Airbnb,ABNB,USA,internet|tech|travel|online-travel,109.7,2025,12.24,29.4,10.3,13.4,38.9,True,25.63,35.0,-1,,4.2,4,5,5,3.2,,4,4.16,3.64,5
+canadian-natural-resources,Canadian Natural Resources,CNQ,Canada,oil-gas|energy,94.7,2025,28.3,16.4,13.9,-3.2,21.8,True,29.98,10.8,1.89,-2.49,6.5,4,4,3,4.0,5,5,4.15,3.9,6
+veeva-systems,Veeva Systems,VEEV,USA,software|tech,44.5,2025,2.75,20.0,16.2,14.1,37.3,True,33.47,9.8,-1,,2.41,4,5,5,4.6,,2,4.13,3.92,5
+ptc,PTC,PTC,USA,software|tech|professional-services,21.4,2025,2.74,13.4,19.2,12.3,30.4,True,36.4,14.4,1.19,0.0,4.01,4,5,3,4.6,3,4,4.12,4.32,6
+mastercard,Mastercard,MA,USA,financial-services,577.4,2025,32.79,16.5,16.4,13.8,49.8,True,58.86,4.0,0.49,,2.97,4,5,4,5.0,,2,4.11,3.4,5
+kla,KLA,KLAC,USA,semiconductors|tech|tech-hardware,177.4,2025,12.16,15.9,23.9,9.7,31.1,True,38.21,5.7,1.07,-2.82,2.11,4,5,3,5.0,5,2,4.1,3.6,6
+qualcomm,QUALCOMM,QCOM,USA,semiconductors|tech|tech-hardware,163.9,2025,44.28,13.5,13.7,0.1,28.4,True,28.59,13.1,0.72,-1.09,7.82,3,5,4,4.0,4,5,4.1,3.2,6
+deutsche-boerse,Deutsche Börse,DB1.DE,Germany,financial-services|exchanges,61.0,2025,7.69,12.2,23.7,15.2,43.4,True,38.71,1.6,2.3,0.0,5.3,4,5,2,5.0,3,4,4.1,4.2,6
+united-therapeutics,United Therapeutics,UTHR,USA,pharmaceuticals|biotech,23.2,2025,3.18,16.5,10.6,18.0,34.1,True,53.85,19.5,-1,-0.63,4.49,3,5,5,4.2,4,4,4.09,3.74,6
+netease,NetEase,NTES,China,tech|video-games|entertainment,68.4,2025,16.1,7.3,11.6,4.8,37.5,True,36.25,12.2,-1,-0.91,10.39,2,5,5,4.6,4,5,4.07,3.22,6
+check-point-software,Check Point Software,CHKP,Israel,software|tech|it-security,17.6,2025,2.73,5.7,6.3,5.4,41.8,True,34.68,9.1,0.14,-5.11,6.67,2,5,4,4.6,5,5,4.07,3.42,6
+ameriprise-financial,Ameriprise Financial,AMP,USA,financial-services,41.4,2025,18.91,9.7,5.5,9.6,35.6,True,24.37,10.5,-1,-3.32,19.7,2,5,5,4.0,5,5,4.05,3.1,6
+trip-dot-com,Trip.com,TCOM,China,internet|tech|travel|online-travel,26.9,2025,8.93,26.0,22.2,45.4,35.2,True,62.25,64.6,-1,1.64,7.23,4,5,5,3.0,2,5,4.05,4.1,6
+tencent,Tencent,TCEHY,China,internet|tech|video-games,396.5,2025,107.46,7.8,18.8,10.1,30.4,True,36.88,17.8,1.23,-1.0,7.77,3,5,3,4.2,4,5,4.04,3.04,6
+servicenow,ServiceNow,NOW,USA,software|internet|tech,83.1,2025,13.28,24.1,20.9,22.4,31.9,True,17.03,12.8,-1,1.03,5.51,4,5,5,3.4,2,4,3.98,3.68,6
+monolithic-power-systems,Monolithic Power Systems,MPWR,USA,semiconductors|tech|tech-hardware|electronics,63.5,2025,2.79,27.0,26.4,15.9,28.3,True,26.11,7.6,-1,1.22,1.05,5,5,5,4.4,2,1,3.98,4.28,6
+american-express,American Express,AXP,USA,financial-services,203.6,2025,72.23,14.9,9.5,11.0,22.9,True,19.1,7.4,0.62,-3.2,7.86,3,4,4,3.8,5,5,3.96,3.16,6
+resmed,ResMed,RMD,USA,medical-devices,32.7,2025,5.15,11.7,9.8,12.9,24.6,True,32.6,6.5,-1,0.0,5.08,3,4,5,5.0,3,4,3.95,3.9,6
+copart,Copart,CPRT,USA,internet|e-commerce,29.3,2025,4.65,16.1,9.7,9.9,23.7,True,40.79,3.4,-1,0.0,4.19,3,4,5,5.0,3,4,3.95,3.9,6
+corpay,Corpay,CPAY,USA,financial-services,28.7,2025,4.53,13.6,13.9,9.7,41.6,True,34.04,5.1,5.85,-3.46,4.52,3,5,1,5.0,5,4,3.95,3.9,6
+arista-networks,Arista Networks,ANET,USA,tech|networking-hardware|tech-hardware|electronics,240.2,2025,9.01,31.2,28.6,27.1,44.6,True,47.19,15.6,-1,0.66,1.77,5,5,5,4.2,2,1,3.94,3.84,6
+constellation-software,Constellation Software,CSU.TO,Canada,software|tech,43.8,2025,11.62,24.0,15.5,20.6,21.6,True,,,1.01,0.0,6.08,4,4,3,,3,5,3.94,3.3,5
+incyte,Incyte,INCY,USA,pharmaceuticals|biotech,23.7,2025,5.14,14.0,21.2,14.8,14.9,True,32.42,24.9,-1,-1.98,5.71,4,3,5,4.2,4,4,3.94,4.24,6
+amphenol,Amphenol,APH,USA,electronics|manufacturing,182.3,2025,23.09,21.8,51.7,22.3,16.7,True,25.84,6.5,1.0,0.33,2.4,5,4,4,4.4,3,2,3.93,3.98,6
+ferrari,Ferrari,RACE,Italy,automakers|manufacturing,70.2,2025,8.39,14.6,20.8,15.4,23.4,True,28.88,5.8,0.76,-1.14,3.12,4,4,4,4.4,4,3,3.93,3.98,6
+tsmc,TSMC,TSM,Taiwan,semiconductors|tech|tech-hardware|manufacturing,1683.4,2025,121.91,20.6,38.0,18.2,23.3,True,53.6,11.8,-1,0.0,1.91,5,4,5,4.6,3,1,3.92,3.52,6
+mplx,MPLX,MPLX,USA,oil-gas|energy,59.0,2025,13.0,11.4,8.9,3.8,37.4,True,43.23,10.7,5.86,-0.58,6.95,3,5,1,4.6,4,5,3.92,3.72,6
+naver,Naver,035420.KS,S. Korea,internet|tech,19.4,2025,8.37,11.4,14.4,8.7,16.2,True,21.01,17.8,-1,-1.28,6.67,3,4,5,3.6,4,5,3.92,3.72,6
+singapore-exchange,Singapore Exchange,S68.SI,Singapore,financial-services|exchanges,17.4,2025,1.08,7.4,18.6,10.9,44.7,True,57.34,8.0,-1,0.0,3.49,3,5,5,4.6,3,3,3.92,3.72,6
+expedia,Expedia Group,EXPE,USA,internet|tech|travel|online-travel,29.4,2025,14.73,23.2,7.6,8.1,17.5,True,10.8,11.7,0.32,,10.56,4,4,4,2.8,,5,3.9,4.06,5
+fortinet,Fortinet,FTNT,USA,software|tech|it-security|networking-hardware,126.4,2025,6.8,21.3,14.2,15.5,32.3,True,33.86,15.6,-1,-1.05,1.76,4,5,5,4.2,4,1,3.89,3.54,6
+lvmh,LVMH,MC.PA,France,luxury-goods,204.7,2025,94.93,11.6,7.7,3.8,16.3,True,20.66,6.1,0.77,-0.4,8.62,3,4,4,4.4,3,5,3.88,3.28,6
+dior,Dior,CDI.PA,France,luxury-goods,82.8,2025,94.93,11.6,7.7,3.8,16.3,True,20.67,6.1,0.76,0.0,21.3,3,4,4,4.4,3,5,3.88,3.48,6
+reddit,Reddit,RDDT,USA,internet|tech,18.1,2025,2.2,46.3,69.2,49.4,23.9,False,24.0,61.3,-1,,3.79,5,4,5,2.4,,3,3.87,4.28,5
+asm-international,ASM International,ASM.AS,Netherlands,semiconductors|tech|engineering,32.0,2025,3.73,17.9,22.1,13.0,24.5,True,29.15,13.6,-1,0.07,3.09,4,4,5,4.0,3,3,3.85,4.1,6
+visa,Visa,V,USA,financial-services,801.6,2025,40.0,12.9,11.3,10.9,55.4,True,60.49,6.1,0.37,,2.69,3,5,4,5.0,,2,3.83,2.9,5
+emirates-telecom-etisalat-group,Emirates Telecom (Etisalat Group),EAND.AE,UAE,telecom,60.4,2025,19.84,7.1,23.1,11.6,22.4,True,,,,,8.1,3,4,,,,5,3.83,2.8,3
+docusign,DocuSign,DOCU,USA,software|tech,15.2,2025,2.98,25.0,7.8,12.2,26.7,True,8.33,24.1,-1,2.13,6.04,4,5,5,2.4,1,5,3.83,3.98,6
+meta-platforms,Meta Platforms (Facebook),META,USA,internet|tech|artificial-intelligence,1649.1,2025,200.97,18.5,22.2,19.9,29.4,True,42.76,18.2,1.04,,2.8,4,5,3,4.2,,2,3.82,3.04,5
+cboe,Cboe Global Markets,CBOE,USA,financial-services|exchanges,39.2,2025,4.71,6.6,15.1,6.0,29.5,True,33.23,22.3,-1,,4.29,2,5,5,4.2,,4,3.82,3.24,5
+neurocrine-biosciences,Neurocrine Biosciences,NBIX,USA,pharmaceuticals|biotech,16.7,2025,2.86,22.3,21.4,24.3,23.0,True,24.66,15.7,-1,1.31,4.5,4,4,5,3.6,2,4,3.82,4.12,6
+london-stock-exchange,London Stock Exchange,LSEG.L,UK,financial-services|exchanges,64.5,2024,10.77,31.9,4.8,7.0,35.9,True,,,1.95,8.65,6.47,4,5,3,,0,5,3.81,3.3,5
+novozymes,Novonesis,NZYM.VI,Denmark,biotech,29.7,2025,4.88,16.1,22.4,24.6,16.7,True,17.88,11.0,-1,,3.21,4,4,5,3.4,,3,3.81,3.98,5
+suzhou-tfc-optical-communication,Suzhou TFC Optical Communication,300394.SZ,China,electronics|manufacturing,22.6,2024,0.45,42.9,66.7,44.2,,False,47.21,13.8,-1,,,5,,5,4.6,,0,3.81,4.42,4
+alphabet-google,Alphabet (Google),GOOG,USA,software|internet|tech|artificial-intelligence|autonomous-driving,3303.2,2025,402.84,17.2,15.1,12.5,20.5,True,39.43,14.2,0.39,,2.22,4,4,4,4.6,,2,3.8,3.12,5
+applied-materials,Applied Materials,AMAT,USA,semiconductors|tech|tech-hardware,239.8,2025,28.37,10.5,4.4,3.2,25.4,True,32.68,3.6,-1,-2.79,2.38,2,5,5,5.0,5,2,3.8,2.6,6
+salesforce,Salesforce,CRM,USA,software|tech,133.3,2025,37.9,17.3,8.7,12.7,26.7,True,19.63,17.5,0.2,0.44,9.33,3,5,4,3.0,3,5,3.8,3.2,6
+advantest,Advantest,6857.T,Japan,semiconductors|tech|tech-hardware,120.7,2025,5.2,15.2,61.9,15.0,15.1,True,29.51,13.7,-1,0.0,1.48,5,4,5,4.0,3,1,3.8,4.0,6
+autodesk,Autodesk,ADSK,USA,software|tech,47.8,2025,6.13,13.4,11.5,11.8,29.8,True,22.57,9.7,-1,0.0,3.28,3,5,5,4.0,3,3,3.8,3.4,6
+f5-networks,F5,FFIV,USA,software|tech|it-security,22.3,2025,3.09,5.6,9.7,4.6,25.9,True,26.18,11.9,-1,-1.17,4.06,2,5,5,4.0,4,4,3.8,3.2,6
+genmab,Genmab,GMAB,Denmark,pharmaceuticals|biotech,35.1,2025,3.72,17.4,23.9,21.0,36.2,True,32.37,15.5,3.22,-0.4,3.28,4,5,2,4.2,3,3,3.79,4.14,6
+nvidia,NVIDIA,NVDA,USA,semiconductors|tech|tech-hardware|electronics|artificial-intelligence|autonomous-driving,3057.8,2025,130.5,64.2,114.2,69.3,35.0,True,64.39,48.9,0.02,-0.4,1.99,5,5,4,3.4,3,1,3.78,3.28,6
+tokyo-electron,Tokyo Electron,8035.T,Japan,semiconductors|tech|tech-hardware|electronics,112.4,2025,16.22,9.1,34.2,-0.5,17.0,True,29.04,7.1,-1,0.0,2.52,4,4,5,4.4,3,2,3.78,3.68,6
+grupo-mexico,Grupo México,GMBXF,Mexico,mining|conglomerate,76.6,2025,18.18,10.8,12.4,9.4,24.8,True,46.71,8.1,0.03,0.0,5.73,3,4,4,4.6,3,4,3.77,3.62,6
+ucb,UCB,UCB.VI,Belgium,pharmaceuticals|biotech,62.7,2025,9.09,6.7,42.0,15.4,17.4,True,23.54,15.1,-1,0.0,3.76,4,4,5,3.6,3,3,3.77,3.82,6
+suncor-energy,Suncor Energy,SU,Canada,oil-gas|energy,77.7,2025,38.25,14.6,0.0,-3.8,14.3,True,15.17,6.1,0.92,-4.78,6.51,3,3,4,3.8,5,5,3.76,3.56,6
+barrick-gold,Barrick Gold,B,Canada,mining|gold-mining,56.7,2025,16.96,6.1,31.2,15.5,12.9,True,51.93,36.7,-1,-1.16,6.82,3,3,5,3.8,4,5,3.76,3.56,6
+microsoft,Microsoft,MSFT,USA,software|tech|artificial-intelligence|video-games,3290.7,2025,281.72,14.5,14.9,12.4,27.9,True,44.73,2.1,0.18,-0.35,2.18,3,5,4,5.0,3,2,3.75,2.7,6
+intuitive-surgical,Intuitive Surgical,ISRG,USA,medical-devices,137.2,2025,10.06,18.2,20.5,17.4,17.0,True,32.9,7.3,-1,0.0,1.82,4,4,5,5.0,3,1,3.75,3.7,6
+cnooc,CNOOC,0883.HK,China,oil-gas|energy,130.3,2025,56.92,19.0,-1.2,-2.4,23.0,True,,,-1,1.26,10.69,3,4,5,,2,5,3.75,2.6,5
+dubai-electricity-and-water-authority,Dubai Electricity and Water Authority (DEWA),DEWA.AE,UAE,electricity|utilities|energy,40.8,2025,8.95,10.9,6.0,6.3,31.2,True,35.24,6.1,2.68,0.0,7.51,2,5,2,5.0,3,5,3.75,3.3,6
+verisign,VeriSign,VRSN,USA,internet,29.0,2025,1.66,5.5,6.4,5.2,58.3,True,64.5,6.7,1.39,-3.36,3.68,2,5,3,5.0,5,3,3.75,3.3,6
+cme-group,CME Group,CME,USA,financial-services|exchanges,114.9,2025,6.52,6.0,6.4,9.1,61.2,True,81.75,12.2,-1,,3.65,2,5,5,4.6,,3,3.74,2.82,5
+mediatek,MediaTek,2454.TW,Taiwan,semiconductors|tech|tech-hardware,183.4,2025,19.07,10.7,17.8,2.1,29.3,True,21.06,5.6,-1,0.13,2.58,3,5,5,4.4,3,2,3.73,2.98,6
+doordash,DoorDash,DASH,USA,internet|tech|food,71.7,2025,13.72,36.6,27.9,27.7,17.6,True,5.29,21.0,-1,,3.03,5,4,5,1.8,,3,3.73,3.96,5
+infosys,Infosys,INFY,India,it-services|professional-services,52.8,2025,19.28,8.6,3.9,5.7,16.9,True,23.07,3.9,-1,-0.48,7.74,2,4,5,4.4,3,5,3.73,3.18,6
+workday,Workday,WDAY,USA,software|tech,39.5,2025,8.45,18.4,16.4,18.0,24.4,True,7.55,13.9,0.83,,5.55,4,4,4,2.8,,4,3.73,3.96,5
+palantir,Palantir,PLTR,USA,software|tech|artificial-intelligence,440.1,2025,4.48,32.6,56.2,32.9,39.4,True,31.59,63.0,-1,,0.48,5,5,5,3.0,,0,3.72,3.3,5
+msci,MSCI,MSCI,USA,financial-services,46.4,2025,3.13,13.1,9.7,11.7,49.6,True,47.67,12.1,3.73,-1.95,3.34,3,5,2,4.6,4,3,3.72,3.52,6
+euronext,Euronext,ENX.PA,Netherlands,financial-services|exchanges,19.0,2025,2.05,13.6,25.9,10.5,48.3,True,51.78,8.3,2.29,7.39,4.88,4,5,2,4.6,0,4,3.72,4.32,6
+wuxi-apptec,WuXi AppTec,2359.HK,China,pharmaceuticals|biotech|medical-devices,71.6,2025,6.5,20.7,20.8,4.4,20.8,True,,,-1,,2.18,4,4,5,,,2,3.71,3.0,4
+paypal,PayPal,PYPL,USA,internet|tech|financial-services,45.0,2025,33.17,9.1,4.3,6.4,17.4,True,18.97,6.7,0.35,-4.49,12.36,2,4,4,3.8,5,5,3.71,3.06,6
+atlassian,Atlassian,TEAM,Australia,software|tech,31.8,2025,5.22,26.4,19.7,23.0,27.8,True,-1.9,22.7,-1,,4.45,4,5,5,1.2,,4,3.71,3.64,5
+wuxi-biologics,WuXi Biologics,WXXWY,China,pharmaceuticals|biotech,23.6,2025,3.11,29.3,22.0,12.1,,False,33.3,14.3,-1,0.4,,5,,5,4.6,3,0,3.71,4.42,5
+akamai,Akamai,AKAM,USA,software|internet|tech|it-security,15.7,2025,4.21,5.6,5.4,5.2,25.2,True,14.32,6.7,3.14,-2.64,6.44,2,5,2,3.8,5,5,3.71,3.26,6
+relx,RELX,RELX,UK,professional-services,73.1,2025,12.92,5.9,9.1,7.7,27.8,True,31.52,5.0,2.53,-1.17,5.18,2,5,2,5.0,4,4,3.7,3.2,6
+sea,Sea Limited,SE,Singapore,internet|tech|video-games|e-commerce|financial-services|entertainment,42.8,2025,22.94,39.3,36.4,22.6,17.1,True,10.09,25.9,-1,9.86,10.54,5,4,5,2.0,0,5,3.7,4.2,6
+sap,SAP,SAP,Germany,software|tech,230.1,2025,43.23,5.2,21.6,9.3,17.9,True,27.91,17.6,-1,-0.17,4.3,3,4,5,3.6,3,4,3.67,3.02,6
+applovin,AppLovin,APP,USA,software|tech,145.0,2025,5.48,18.4,16.4,24.8,49.5,True,72.12,79.4,0.27,,2.72,4,5,4,3.0,,2,3.67,3.4,5
+keyence,Keyence,6861.T,Japan,tech|tech-hardware|scientific-instruments,115.5,2025,7.47,8.9,10.3,3.8,36.2,False,52.97,4.1,-1,,2.3,2,5,5,5.0,,2,3.67,2.8,5
+newmont,Newmont,NEM,USA,mining|gold-mining,112.5,2025,22.67,14.5,21.3,23.9,16.3,True,51.04,66.2,-1,6.38,6.49,4,4,5,3.0,0,5,3.65,3.7,6
+zoetis,Zoetis,ZTS,USA,pharmaceuticals|biotech,33.0,2025,9.47,7.2,2.3,5.4,22.6,True,37.84,3.0,3.03,-1.31,6.92,2,4,2,5.0,4,5,3.65,3.5,6
+dexcom,DexCom,DXCM,USA,biotech|medical-devices,28.4,2025,4.66,19.3,15.6,17.0,17.6,True,23.35,12.9,0.43,0.71,3.79,4,4,4,4.0,2,3,3.65,4.1,6
+atlas-copco,Atlas Copco,ATCO-B.ST,Sweden,manufacturing,77.8,2025,18.31,8.5,14.2,10.4,16.4,True,20.53,1.4,0.68,,3.95,3,4,4,4.4,,3,3.64,3.48,5
+diamondback-energy,Diamondback Energy,FANG,USA,oil-gas|energy,50.4,2025,15.03,39.8,35.8,15.9,35.5,True,12.55,47.4,2.75,13.3,10.38,5,5,2,2.2,0,5,3.64,4.24,6
+monster-beverage,Monster Beverage,MNST,USA,beverages,83.9,2025,8.29,12.5,10.7,9.5,22.3,True,29.93,7.6,-1,-1.38,2.34,3,4,5,4.4,4,2,3.63,3.18,6
+uber,Uber,UBER,USA,internet|tech|transportation|ridesharing,124.3,2025,52.02,36.1,18.3,17.7,14.5,True,12.0,39.8,0.36,2.27,7.86,5,3,4,2.6,1,5,3.62,4.12,6
+nongfu-spring,Nongfu Spring,9633.HK,China,beverages,70.4,2025,7.51,16.5,27.8,15.9,22.7,True,,,-1,0.0,2.97,4,4,5,,3,2,3.62,3.0,5
+robinhood,Robinhood,HOOD,USA,internet|tech|financial-services,62.8,2025,4.47,25.3,51.6,48.8,31.2,False,47.13,250.2,4.53,,2.58,5,5,1,3.0,,2,3.61,4.1,5
+wheaton-precious-metals,Wheaton Precious Metals,WPM,Canada,mining|gold-mining,60.9,2025,2.31,16.1,80.2,29.5,,False,73.36,23.2,-1,0.45,,5,,5,4.2,3,0,3.61,4.14,5
+hikvision,Hikvision,002415.SZ,China,electronics,48.7,2025,13.22,6.3,4.3,3.1,15.6,True,18.39,7.2,-1,-0.39,6.37,2,4,5,3.8,3,5,3.61,3.06,6
+kweichow-moutai,Kweichow Moutai,600519.SS,China,beverages,285.6,2025,24.13,9.7,3.1,10.3,43.1,True,66.7,2.1,-1,0.0,2.92,2,5,5,5.0,3,2,3.6,2.6,6
+netflix,Netflix,NFLX,USA,internet|tech|entertainment,245.9,2025,45.18,12.6,15.9,12.6,19.7,True,28.16,11.5,0.57,-0.93,3.85,3,4,4,4.0,4,3,3.6,3.0,6
+datadog,Datadog,DDOG,USA,software|internet|tech,63.6,2025,3.43,41.5,27.7,26.9,30.0,True,3.71,9.9,0.87,,1.57,5,5,4,2.2,,1,3.6,3.84,5
+skyworks-solutions,Skyworks Solutions,SWKS,USA,semiconductors|tech|tech-hardware|electronics,17.8,2025,4.09,4.0,-2.2,-9.3,33.8,True,12.89,18.4,-1,-2.64,6.22,1,5,5,3.0,5,5,3.6,2.6,6
+tata-consultancy-services,Tata Consultancy Services,TCS.NS,India,it-services|professional-services,104.3,2025,29.87,7.5,3.4,5.7,17.7,True,25.59,1.7,0.02,-0.76,5.16,2,4,4,4.4,4,4,3.58,2.88,6
+cadence-design-systems,Cadence Design Systems,CDNS,USA,software|tech|tech-hardware|electronics,81.8,2025,5.3,14.6,14.1,14.1,28.2,True,28.74,5.6,-1,0.0,1.94,3,5,5,4.4,3,1,3.58,3.08,6
+dassault-systemes,Dassault Systèmes,DSY.PA,France,software|tech,32.3,2025,7.33,6.0,13.3,6.4,23.7,True,23.39,3.1,-1,0.0,5.34,2,4,5,4.4,3,4,3.58,3.28,6
+southern-copper,Southern Copper,SCCO,USA,mining,122.8,2025,13.42,10.9,17.4,10.1,27.0,True,53.31,12.1,0.71,1.02,2.79,3,5,4,4.6,2,2,3.57,3.22,6
+regeneron-pharmaceuticals,Regeneron Pharmaceuticals,REGN,USA,pharmaceuticals|biotech,107.9,2025,14.34,11.0,1.0,5.6,27.9,True,36.47,26.0,-1,,3.78,2,5,5,3.8,,3,3.57,2.66,5
+moodys,Moody's,MCO,USA,financial-services,82.5,2025,7.72,7.5,8.9,12.2,33.6,True,40.55,12.1,1.93,-1.14,3.12,2,5,3,4.6,4,3,3.57,2.82,6
+l-oreal,L'Oréal,OR.PA,France,consumer-goods,263.3,2025,51.75,8.5,14.4,8.0,15.5,True,19.3,1.2,0.29,-0.74,3.19,3,4,4,3.8,4,3,3.56,2.96,6
+boston-scientific,Boston Scientific,BSX,USA,medical-devices,62.3,2025,20.07,15.2,19.9,16.5,15.5,True,16.86,7.9,2.59,0.69,5.87,4,4,2,3.8,2,4,3.56,3.96,6
+apple,Apple,AAPL,USA,software|tech|tech-hardware|electronics|artificial-intelligence,4986.2,2025,416.16,8.7,6.4,1.8,25.8,True,31.89,2.2,0.51,-2.77,1.98,2,5,4,5.0,5,1,3.55,2.1,6
+crowdstrike,CrowdStrike,CRWD,USA,software|tech|it-security,242.8,2025,3.95,52.4,29.4,39.7,30.8,True,1.48,14.5,-1,,0.46,5,5,5,2.2,,0,3.54,3.34,5
+safran,Safran,SAF.PA,France,aerospace|defense,141.5,2025,36.64,12.5,28.9,20.5,14.2,True,32.93,48.9,-1,-0.48,3.72,4,3,5,3.4,3,3,3.53,3.58,6
+garmin,Garmin,GRMN,Switzerland,tech|electronics,54.0,2025,7.25,11.6,15.1,14.2,20.4,True,25.89,5.0,-1,0.0,2.53,3,4,5,4.4,3,2,3.53,3.38,6
+midea,Midea,000333.SZ,China,manufacturing,106.0,2025,65.54,8.5,16.9,9.5,12.0,True,12.06,1.8,-1,-0.23,5.69,3,3,5,3.8,3,4,3.51,3.26,6
+rolls-royce-holdings,Rolls-Royce Holdings,RR.L,UK,aerospace|manufacturing,149.2,2025,28.56,12.1,20.4,20.4,16.1,True,,,-1,0.19,3.56,3,4,5,,3,3,3.5,2.4,5
+siemens-healthineers,Siemens Healthineers,SHL.DE,Germany,healthcare,52.4,2025,27.43,10.1,10.1,8.9,9.0,True,,4.5,-1,0.92,6.08,3,3,5,,2,5,3.5,2.8,5
+samsung-biologics,Samsung Biologics,207940.KS,S. Korea,biotech|manufacturing,53.4,2025,3.17,24.2,2.3,10.0,14.9,True,46.49,16.2,0.9,-6.89,1.11,4,3,4,4.2,5,1,3.49,3.74,6
+eoptolink-technology,Eoptolink Technology,300502.SZ,China,networking-hardware|electronics|manufacturing|telecom-equipment,38.3,2025,3.55,63.2,199.7,94.8,12.8,False,43.74,18.3,-1,22.42,2.38,5,3,5,4.2,0,2,3.49,4.54,6
+hoya,Hoya,7741.T,Japan,manufacturing,51.1,2025,5.78,1.5,14.7,2.1,22.9,True,29.35,2.9,-1,-2.26,2.44,2,4,5,4.4,5,2,3.48,2.88,6
+roper-technologies,Roper Technologies,ROP,USA,tech|scientific-instruments,47.1,2025,7.9,7.4,12.3,13.7,32.1,True,24.5,6.9,3.63,0.0,5.29,2,5,2,4.4,3,4,3.48,3.08,6
+experian,Experian,EXPGF,Ireland,financial-services,38.2,2025,7.52,7.8,6.0,6.2,25.0,True,20.59,5.3,2.37,0.21,5.13,2,5,2,4.4,3,4,3.48,3.28,6
+devon-energy,Devon Energy,DVN,USA,oil-gas|energy,49.1,2025,17.19,28.9,7.8,-3.6,18.0,True,20.17,20.4,2.29,10.29,6.36,4,4,2,3.6,0,5,3.47,4.02,6
+sungrow-power-supply,Sungrow Power Supply,300274.SZ,China,renewable-energy|energy|manufacturing,21.0,2024,10.8,42.0,6.1,42.3,,False,17.4,9.6,-1,,,5,,5,3.4,,0,3.47,4.18,4
+bse,BSE,BSE.NS,India,financial-services|exchanges,17.7,2025,0.46,48.8,53.3,66.5,,False,63.86,41.9,-1,,,5,,5,3.4,,0,3.47,4.18,4
+delta-electronics,Delta Electronics,2308.TW,Taiwan,tech|tech-hardware|electronics,82.1,2025,17.76,12.0,38.2,12.3,9.9,True,15.83,4.5,-1,0.0,2.06,4,3,5,3.8,3,2,3.46,3.56,6
+te-connectivity,TE Connectivity,TEL,Switzerland,tech|tech-hardware|electronics,58.0,2025,17.26,7.2,8.9,2.0,17.1,True,18.56,4.4,1.39,-2.55,5.52,2,4,3,3.8,5,4,3.46,2.96,6
+cognizant-technology-solutions,Cognizant Technology Solutions,CTSH,USA,it-services|professional-services,27.9,2025,21.11,4.9,7.0,2.8,10.7,True,16.48,2.1,-1,,9.3,2,3,5,3.8,,5,3.46,3.26,5
+tyler-technologies,Tyler Technologies,TYL,USA,software|tech,16.6,2025,2.33,15.9,9.1,8.0,24.7,True,16.74,6.8,-1,1.3,3.85,3,4,5,3.8,2,3,3.46,3.56,6
+novartis,Novartis,NVS,Switzerland,pharmaceuticals|biotech,288.8,2025,54.53,2.3,8.4,2.6,31.4,True,28.85,39.3,1.26,-3.32,6.09,1,5,3,3.2,5,5,3.44,2.04,6
+asus,ASUS,2357.TW,Taiwan,tech|tech-hardware|electronics,17.3,2025,23.65,10.0,32.0,10.5,5.1,True,7.44,7.0,-1,0.0,5.21,4,2,5,3.2,3,4,3.44,4.04,6
+vertex-pharmaceuticals,Vertex Pharmaceuticals,VRTX,USA,pharmaceuticals|biotech,134.6,2025,12.0,14.1,8.9,10.4,17.8,False,38.69,45.1,-1,-0.78,2.37,3,4,5,3.4,4,2,3.43,2.98,6
+sanofi,Sanofi,SNY,France,pharmaceuticals|biotech,126.1,2025,51.25,2.9,19.9,3.6,15.9,True,13.22,11.3,1.53,-0.65,6.72,2,4,3,3.4,4,5,3.43,2.78,6
+hanwha-aerospace,Hanwha Aerospace,012450.KS,S. Korea,aerospace|manufacturing,27.9,2025,18.57,30.5,142.4,53.0,8.7,True,10.11,21.7,2.18,0.36,5.83,5,3,2,2.4,3,4,3.43,4.38,6
+banorte,Banorte,GFNORTEO.MX,Mexico,financial-services,27.3,2025,11.21,10.9,-10.0,13.8,23.2,True,39.65,13.7,0.75,-0.49,14.35,1,4,4,4.6,3,5,3.42,2.92,6
+verbund,Verbund AG,OEWA.F,Austria,electricity|utilities|energy,26.1,2024,8.58,14.5,-25.7,16.6,23.3,True,33.7,9.6,0.71,0.0,8.4,1,4,4,4.6,3,5,3.42,2.92,6
+accenture,Accenture,ACN,Ireland,it-services|professional-services,141.3,2025,69.67,9.5,7.4,4.2,14.3,True,14.74,1.1,-1,0.0,7.7,2,3,5,3.8,3,5,3.41,2.86,6
+rheinmetall,Rheinmetall,RHM.F,Germany,defense,40.7,2025,11.67,10.1,15.0,19.3,9.7,True,15.82,5.5,-1,1.1,4.08,3,3,5,3.8,2,4,3.41,3.46,6
+legrand,Legrand,LR.PA,France,electronics|manufacturing,37.4,2025,11.14,8.2,23.7,7.6,16.2,True,17.84,1.8,3.11,0.0,4.26,3,4,2,3.8,3,4,3.41,3.66,6
+orion-corp,Orion Corporation,ORNAV.HE,Finland,pharmaceuticals|biotech,15.7,2025,2.22,10.9,38.3,15.6,10.8,True,33.23,10.4,0.56,,1.82,4,3,4,4.6,,1,3.41,4.02,5
+shopify,Shopify,SHOP,Canada,software|internet|tech|e-commerce,187.9,2025,11.56,31.6,30.1,27.3,16.1,True,13.06,132.8,-1,,1.07,5,4,5,1.8,,1,3.4,3.36,5
+analog-devices,Analog Devices,ADI,USA,semiconductors|tech|manufacturing,159.8,2025,11.02,14.5,16.9,-2.8,33.6,True,24.61,11.2,1.42,5.92,2.68,4,5,3,4.0,0,2,3.4,3.4,6
+eog-resources,EOG Resources,EOG,USA,oil-gas|energy,76.9,2025,22.63,15.5,-4.5,-4.2,21.0,False,28.17,13.6,1.27,-1.42,5.11,2,4,3,4.0,4,4,3.4,3.0,6
+bharat-electronics,Bharat Electronics,BEL.NS,India,electronics|aerospace|defense,33.1,2024,2.73,12.4,25.2,9.0,,False,26.46,6.9,-1,,,4,,5,4.4,,0,3.4,3.88,4
+lasertec,Lasertec,6920.T,Japan,semiconductors|tech|tech-hardware,20.6,2025,1.68,26.9,5.0,28.1,,False,47.5,10.4,-1,-0.01,,4,,5,4.6,3,0,3.4,3.92,5
+broadcom,Broadcom,AVGO,USA,semiconductors|tech,1553.1,2025,63.89,21.7,23.9,24.4,43.0,True,35.58,22.9,1.82,3.1,1.73,4,5,3,4.2,1,1,3.39,2.94,6
+sp-global,S&P Global,SPGI,USA,financial-services,133.9,2025,15.34,15.6,7.9,11.1,34.4,True,40.6,20.8,2.08,4.56,4.07,3,5,2,4.2,0,4,3.39,3.34,6
+ubiquiti,Ubiquiti,UI,USA,networking-hardware|tech-hardware|electronics,43.7,2025,2.57,14.9,33.4,15.0,14.4,False,31.31,16.4,0.22,-0.74,1.44,4,3,4,4.2,4,1,3.39,3.74,6
+wsp-global,WSP Global,WSP.TO,Canada,engineering|professional-services,18.8,2025,13.35,14.1,18.5,14.9,8.3,True,7.17,2.2,1.57,3.4,8.19,4,3,3,3.2,1,5,3.39,4.14,6
+dsv,DSV,DSV.VI,Denmark,transportation,50.1,2025,38.9,15.2,66.8,4.7,7.7,True,,,4.36,0.85,6.1,5,2,1,,2,5,3.38,3.8,5
+shin-etsu-chemical,Shin-Etsu Chemical,4063.T,Japan,chemicals,64.3,2025,17.08,3.5,7.1,0.1,16.9,True,32.26,9.4,-1,-0.4,4.64,1,4,5,4.6,3,4,3.37,2.62,6
+vinci,Vinci,DG.PA,France,construction,70.2,2025,87.63,10.5,17.6,9.8,12.1,True,12.48,3.4,2.26,0.0,15.14,3,3,2,3.8,3,5,3.36,3.56,6
+amec,AMEC,688012.SS,China,semiconductors|tech,39.9,2024,1.25,34.9,42.0,37.6,,False,19.02,17.4,-1,,,5,,5,3.0,,0,3.36,4.1,4
+wipro,Wipro,WIT,India,it-services|professional-services,21.4,2025,10.42,5.2,-3.2,0.0,16.2,True,19.64,6.1,0.26,-1.72,8.45,1,4,4,3.8,4,5,3.36,2.76,6
+pharmaessentia,PharmaEssentia,6446.TW,Taiwan,pharmaceuticals|biotech,16.6,2024,0.3,97.2,87.5,133.4,,False,30.99,457.7,-1,,,5,,5,3.0,,0,3.36,4.1,4
+sk-hynix,SK Hynix,000660.KS,S. Korea,semiconductors|tech|tech-hardware,672.7,2025,67.56,18.1,49.8,24.1,11.7,False,51.95,87.5,0.38,0.58,2.67,5,3,4,3.0,2,2,3.35,3.5,6
+alibaba,Alibaba,BABA,China,internet|tech|artificial-intelligence|e-commerce|retail,212.6,2025,137.3,13.8,5.3,0.7,14.3,True,15.6,16.1,1.32,-2.98,5.03,3,3,3,3.0,5,4,3.35,2.9,6
+mcdonald,McDonald,MCD,USA,food|restaurants,199.6,2025,26.89,7.0,3.7,5.1,27.0,True,40.53,7.5,7.52,-0.82,3.6,2,5,0,5.0,4,3,3.35,2.7,6
+zijin-mining,Zijin Mining,601899.SS,China,mining,100.2,2025,49.9,13.7,19.9,8.4,7.6,True,23.13,12.5,2.23,0.96,6.34,4,2,2,4.0,2,5,3.35,3.9,6
+cheniere-energy,Cheniere Energy,LNG,USA,oil-gas|energy,65.4,2025,19.98,16.4,27.2,-15.8,21.1,True,41.46,85.8,8.9,-3.43,3.76,4,4,0,3.0,5,3,3.35,3.7,6
+jiangsu-hengrui-medicine,Jiangsu Hengrui Medicine,600276.SS,China,pharmaceuticals|biotech,48.5,2025,4.52,1.2,17.9,13.6,26.3,True,27.53,10.3,-1,3.63,3.01,2,5,5,4.0,1,3,3.35,2.9,6
+fiserv,Fiserv,FISV,USA,tech|financial-services,26.1,2025,21.19,7.4,3.6,6.1,21.6,True,20.12,11.8,6.56,-4.58,16.48,2,4,0,4.0,5,5,3.35,3.3,6
+equinor,Equinor,EQNR,Norway,electricity|oil-gas|energy,92.6,2025,105.83,18.3,3.2,-10.8,8.9,True,23.71,29.0,4.38,-5.05,6.46,3,3,1,3.2,5,5,3.34,3.24,6
+xiaomi,Xiaomi,XIACF,China,tech|tech-hardware|electronics|electric-vehicles|automakers|manufacturing,81.3,2025,65.36,11.6,30.4,17.2,8.8,True,10.86,9.5,0.7,,3.76,4,3,4,2.8,,3,3.34,3.46,5
+zhongji-innolight,Zhongji Innolight,300308.SZ,China,electronics|manufacturing|telecom-equipment,72.6,2025,5.47,38.3,67.2,57.5,8.1,True,35.56,23.1,-1,9.35,1.6,5,3,5,4.2,0,1,3.34,4.24,6
+iqvia,IQVIA,IQV,USA,tech|it-services|professional-services,42.2,2025,16.31,7.5,5.9,4.2,12.1,True,9.75,2.7,-1,-2.2,4.86,2,3,5,3.2,5,4,3.34,2.84,6
+automatic-data-processing,Automatic Data Processing,ADP,USA,software|tech|it-services|professional-services,124.7,2025,20.56,7.1,7.1,7.6,22.0,True,25.83,3.4,1.13,-0.97,3.83,2,4,3,4.4,4,3,3.33,2.78,6
+america-movil,America Movil,AMX,Mexico,telecom,72.9,2025,52.49,0.5,24.6,6.5,15.2,True,15.05,8.7,3.1,-0.73,12.05,2,4,2,3.4,4,5,3.33,2.98,6
+fanuc,Fanuc,6954.T,Japan,robotics|machinery|manufacturing,32.1,2025,5.32,2.4,1.2,-4.1,16.0,True,24.68,6.2,-1,-0.4,4.45,1,4,5,4.4,3,4,3.33,2.78,6
+adyen,Adyen,ADYEN.AS,Netherlands,tech|financial-services,27.9,2025,3.11,-7.0,34.3,-31.3,67.8,True,52.66,47.1,-1,0.77,3.82,2,5,5,3.4,2,3,3.33,2.98,6
+twilio,Twilio,TWLO,USA,software|tech,26.7,2025,5.07,23.5,13.7,9.8,15.1,True,1.09,34.9,0.4,-1.28,3.73,4,4,4,1.4,4,3,3.33,3.58,6
+saudi-aramco,Saudi Aramco,2222.SR,S. Arabia,oil-gas|energy,1731.9,2025,416.06,15.2,-4.7,-8.0,21.0,True,42.06,9.2,0.38,3.89,4.94,2,4,4,4.6,1,4,3.32,2.32,6
+roblox,Roblox,RBLX,USA,video-games|entertainment,50.0,2025,4.89,26.3,35.8,30.0,16.8,True,-21.84,20.0,0.44,,2.71,5,4,4,1.2,,2,3.32,3.74,5
+petrobras,Petrobras,PBR,Brazil,oil-gas|energy,104.1,2025,89.19,10.7,-2.4,-10.5,24.8,True,30.04,30.8,3.83,0.0,15.88,2,4,2,3.8,3,5,3.31,2.86,6
+bae-systems,BAE Systems,BA.L,UK,aerospace|defense,81.4,2025,38.16,7.7,15.6,14.1,10.9,True,,,2.23,-2.81,4.16,3,3,2,,5,4,3.31,2.5,5
+lukoil,Lukoil,LKOH.ME,Russia,oil-gas|energy,49.8,2023,30.49,-23.6,-31.6,-23.6,53.7,True,,28.7,-1,-1.65,41.07,0,5,5,,4,5,3.31,1.3,5
+ssc-technologies,SS&C Technologies,SSNC,USA,software|tech,17.9,2025,6.27,6.1,6.6,5.9,23.4,True,15.54,5.3,4.31,-0.81,9.28,2,4,1,3.8,4,5,3.31,3.26,6
+first-solar,First Solar,FSLR,USA,renewable-energy|energy|manufacturing,15.1,2025,5.22,14.0,24.1,25.8,-2.7,False,30.29,33.1,-1,0.0,7.84,4,0,5,3.8,3,5,3.31,4.26,6
+conocophillips,ConocoPhillips,COP,USA,oil-gas|energy,160.1,2025,58.94,25.7,7.7,-9.1,14.1,True,23.56,13.8,2.34,2.83,4.52,4,3,2,4.0,1,4,3.3,3.6,6
+bharti-airtel,Bharti Airtel,BHARTIARTL.NS,India,telecom,134.7,2025,20.24,11.7,12.5,9.6,30.1,True,22.2,36.6,3.43,2.25,5.25,3,5,2,3.2,1,4,3.29,3.14,6
+toast,Toast,TOST,USA,software|tech,19.0,2025,6.15,37.8,24.1,31.1,6.2,True,4.94,19.0,-1,,3.21,5,2,5,1.8,,3,3.29,4.16,5
+abbott-laboratories,Abbott Laboratories,ABT,USA,medical-devices,178.2,2025,44.33,5.1,5.7,0.5,14.8,True,20.21,2.3,0.6,-0.46,4.15,2,3,4,4.4,3,4,3.28,2.68,6
+stryker-corporation,Stryker Corporation,SYK,USA,medical-devices,112.7,2025,25.12,11.8,11.2,10.8,15.9,True,20.39,4.7,2.77,0.53,3.8,3,4,2,4.4,2,3,3.28,3.28,6
+hilton-hotels,Hilton Worldwide,HLT,USA,travel,81.4,2025,12.04,22.8,7.7,11.1,17.2,True,17.21,10.1,6.0,-3.16,2.49,4,4,0,3.4,5,2,3.28,3.48,6
+keysight,Keysight,KEYS,USA,software|tech|electronics|scientific-instruments,49.2,2025,5.38,5.0,8.0,-0.3,21.3,True,20.13,7.5,0.7,-1.14,2.61,2,4,4,4.4,4,2,3.28,2.88,6
+netapp,NetApp,NTAP,USA,software|tech,34.2,2025,6.57,4.0,4.9,1.3,19.5,True,21.04,4.3,0.56,-2.89,3.91,1,4,4,4.4,5,3,3.28,2.68,6
+philip-morris,Philip Morris International,PM,USA,tobacco,285.8,2025,40.65,7.2,7.3,8.6,25.7,True,34.15,9.2,4.12,0.0,3.73,2,5,1,4.6,3,3,3.27,2.62,6
+astrazeneca,AstraZeneca,AZN,UK,pharmaceuticals|biotech,285.6,2025,58.74,17.2,8.6,9.8,19.3,True,21.11,21.8,1.99,3.42,4.12,3,4,3,3.6,1,4,3.27,3.02,6
+chaozhou-three-circle,Chaozhou Three-Circle,300408.SZ,China,electronics|manufacturing,20.5,2024,1.02,21.2,27.5,2.0,,False,34.16,10.9,-1,0.87,,4,,5,4.6,2,0,3.27,3.92,5
+trane-technologies,Trane Technologies,TT,Ireland,,86.8,2025,21.32,11.4,7.5,10.1,13.2,True,17.25,4.6,1.01,-1.73,3.27,3,3,3,3.8,4,3,3.26,3.16,6
+amgen,Amgen,AMGN,USA,pharmaceuticals|biotech,255.1,2025,36.75,7.6,10.0,11.8,26.4,True,24.42,14.1,5.61,-1.79,3.18,2,5,1,4.0,4,3,3.25,2.5,6
+csl,CSL,CSL.AX,Australia,pharmaceuticals|biotech,61.3,2025,15.43,19.7,5.0,13.7,14.1,True,,,3.19,1.3,4.77,4,3,2,,2,4,3.25,3.2,5
+idexx-laboratories,IDEXX Laboratories,IDXX,USA,diagnostics,55.7,2025,4.3,9.7,10.4,8.5,22.1,True,30.77,5.2,0.63,-1.31,1.9,2,4,4,5.0,4,1,3.25,2.9,6
+essilor-luxottica,EssilorLuxottica,EL.PA,France,luxury-goods,84.4,2025,33.47,13.5,21.3,8.4,13.0,True,11.21,1.4,2.88,1.36,5.24,4,3,2,3.2,2,4,3.24,3.64,6
+t-mobile-us,T-Mobile US,TMUS,USA,telecom,171.2,2025,88.31,5.2,8.5,3.5,16.0,True,16.17,14.1,6.48,-2.19,10.51,2,4,0,3.4,5,5,3.23,2.58,6
+ametek,Ametek,AME,USA,electronics|manufacturing,52.3,2025,7.4,10.3,6.6,6.4,23.8,True,24.3,2.3,1.09,0.0,3.2,2,4,3,4.4,3,3,3.23,2.98,6
+heico,HEICO,HEI,USA,electronics,49.6,2025,4.49,20.2,16.3,26.6,16.2,True,19.92,4.7,2.26,,1.74,4,4,2,3.8,,1,3.23,3.66,5
+straumann,Straumann,STMN.SW,Switzerland,medical-devices,20.5,2025,3.29,15.4,18.8,9.4,,False,17.47,6.6,-1,,,4,,5,3.8,,0,3.23,3.76,4
+bristol-myers-squibb,Bristol-Myers Squibb,BMY,USA,pharmaceuticals|biotech,125.8,2025,48.19,2.5,-0.2,1.4,27.9,True,19.35,36.7,2.72,-2.04,10.21,1,5,2,2.6,5,5,3.22,2.12,6
+caterpillar,Caterpillar,CAT,USA,machinery|manufacturing,244.5,2025,67.59,10.1,4.3,4.4,15.2,True,17.08,5.9,3.74,-3.16,3.65,2,4,2,3.8,5,3,3.21,2.46,6
+gilead-sciences,Gilead Sciences,GILD,USA,pharmaceuticals|biotech,210.1,2025,29.44,3.6,2.4,2.6,31.8,True,33.27,30.9,1.84,-0.16,4.5,1,5,3,3.8,3,4,3.21,2.06,6
+schneider-electric,Schneider Electric,SU.PA,France,software|tech|engineering|professional-services,145.0,2025,47.17,8.8,18.8,8.8,12.9,True,15.39,2.0,2.62,0.35,4.1,3,3,2,3.8,3,4,3.21,3.26,6
+hca-healthcare,HCA Healthcare,HCA,USA,healthcare,98.8,2025,75.6,8.0,7.1,7.9,8.5,True,13.01,4.9,5.91,-7.79,7.78,2,3,1,3.8,5,5,3.21,2.86,6
+delta-electronics-thailand,Delta Electronics (Thailand),DELTA.BK,Thailand,tech|tech-hardware|electronics|manufacturing,64.4,2025,6.3,24.4,30.6,22.3,6.6,True,14.61,6.5,-1,0.0,0.71,5,2,5,3.8,3,0,3.21,4.06,6
+spotify,Spotify,SPOT,Sweden,internet|tech|entertainment,130.3,2025,20.19,15.8,23.8,17.1,12.1,True,12.94,16.8,-1,1.03,2.59,4,3,5,3.0,2,2,3.2,3.4,6
+accton-technology,Accton Technology,2345.TW,Taiwan,networking-hardware|electronics|manufacturing|telecom-equipment,28.6,2024,3.42,13.7,26.7,17.1,,False,13.71,4.3,-1,0.0,,4,,5,3.8,3,0,3.2,3.76,5
+eli-lilly,Eli Lilly,LLY,USA,pharmaceuticals|biotech,1220.7,2025,65.18,21.6,44.7,31.7,8.1,True,39.48,20.3,3.93,-0.22,0.74,5,3,2,4.2,3,0,3.19,3.34,6
+catl,CATL,300750.SZ,China,electricity|batteries,140.0,2025,60.56,51.0,22.1,8.3,,False,21.13,10.0,-1,13.66,,5,,5,4.0,0,0,3.19,3.9,5
+imperial-oil,Imperial Oil,IMO,Canada,oil-gas|energy,57.0,2025,34.26,14.4,-4.3,-7.9,7.3,True,9.43,7.3,0.61,-7.66,6.03,2,2,4,3.2,5,5,3.19,2.94,6
+okta,Okta,OKTA,USA,software|internet|tech|it-security,34.4,2025,2.61,34.8,15.3,26.1,18.2,True,1.76,67.1,0.73,,2.16,5,4,4,0.6,,2,3.19,3.82,5
+mindray,Mindray,300760.SZ,China,medical-devices|manufacturing,33.6,2024,5.1,16.4,3.7,9.3,,False,35.45,1.9,-1,0.0,,3,,5,5.0,3,0,3.19,3.5,5
+cameco,Cameco,CCJ,Canada,energy|mining|uranium,27.4,2025,2.54,12.5,16.4,22.7,24.6,True,25.07,28.0,-1,1.97,2.86,3,4,5,3.2,2,2,3.19,3.34,6
+allegro-eu,Allegro.eu,ALE.WA,Poland,internet|tech|e-commerce,16.9,2025,3.19,24.3,21.1,15.6,21.6,True,16.23,43.6,1.45,0.58,3.18,4,4,3,2.2,2,3,3.19,3.74,6
+intercontinental-exchange,Intercontinental Exchange,ICE,USA,financial-services|exchanges,101.3,2025,12.64,8.9,7.5,9.5,34.5,True,34.38,43.4,4.38,0.35,4.24,2,5,1,3.4,3,4,3.18,2.68,6
+agilent-technologies,Agilent Technologies,A,USA,biotech|manufacturing,49.8,2025,6.95,5.4,6.7,0.5,19.7,True,20.65,3.8,1.36,-1.37,2.31,2,4,3,4.4,4,2,3.18,2.88,6
+mettler-toledo,Mettler Toledo,MTD,USA,scientific-instruments|manufacturing,33.3,2025,4.03,5.5,4.0,0.9,22.0,True,26.05,1.8,2.46,-3.01,2.55,2,4,2,4.4,5,2,3.18,3.08,6
+marriott-international,Marriott International,MAR,USA,travel,108.4,2025,26.19,19.9,4.3,8.0,9.8,True,12.96,6.5,6.41,-4.07,2.41,4,3,0,3.8,5,2,3.16,3.56,6
+zscaler,Zscaler,ZS,USA,software|tech|it-security,43.1,2025,2.67,44.0,23.3,34.8,27.4,True,-0.68,37.5,-1,2.9,1.88,5,5,5,0.8,1,1,3.16,3.56,6
+nvent-electric,nVent Electric,NVT,UK,electricity|energy,17.8,2025,3.89,14.3,29.5,10.2,14.2,True,14.13,1.6,3.56,0.0,2.09,4,3,2,3.8,3,2,3.16,3.96,6
+deutsche-telekom,Deutsche Telekom,DTE.DE,Germany,telecom,138.5,2025,139.89,2.4,16.1,4.5,23.6,True,22.01,14.0,4.68,0.58,24.01,2,4,1,4.0,2,5,3.15,2.9,6
+china-yangtze-power,China Yangtze Power,600900.SS,China,electricity|utilities,111.0,2025,12.33,6.8,,17.8,58.0,False,59.42,17.4,6.74,1.47,5.42,2,5,0,4.2,2,4,3.14,2.84,6
+thales,Thales,HO.PA,France,defense,60.4,2025,26.0,4.5,21.4,11.3,8.9,True,10.5,3.1,0.66,-0.97,4.99,2,3,4,3.2,4,4,3.14,2.84,6
+square,Block,XYZ,USA,tech|financial-services,44.4,2025,24.19,20.6,0.3,11.3,5.4,False,12.59,12.8,0.99,,5.46,3,2,4,3.4,,4,3.14,3.38,5
+altria-group,Altria Group,MO,USA,tobacco,129.1,2025,23.28,-2.3,-3.1,-2.5,37.3,True,46.62,48.7,2.34,-2.03,7.03,0,5,2,3.4,5,5,3.13,1.78,6
+oneok,Oneok,OKE,USA,oil-gas|energy,58.0,2025,33.63,31.5,55.0,14.5,12.2,True,18.65,12.2,13.85,7.1,4.22,5,3,0,3.4,0,4,3.13,4.38,6
+aselsan,Aselsan,ASELS.IS,Turkey,defense,31.2,2025,4.2,14.0,23.4,30.5,12.1,True,14.63,37.1,0.4,,2.6,4,3,4,2.6,,2,3.13,3.72,5
+palo-alto-networks,Palo Alto Networks,PANW,USA,software|tech|it-security|networking-hardware,364.6,2025,9.22,22.0,14.9,18.8,38.1,True,17.31,28.2,-1,2.6,0.95,4,5,5,2.6,1,0,3.12,2.72,6
+cigna,The Cigna Group,CI,USA,healthcare|insurance,69.9,2025,274.9,11.4,11.2,15.0,4.0,True,2.84,2.5,2.84,-6.3,12.0,3,2,2,2.6,5,5,3.12,3.32,6
+naspers,Naspers,NPSNY,South Africa,internet|media|entertainment,27.2,2025,7.18,12.4,11.7,-3.3,11.0,False,,,5.31,0.0,6.58,3,3,1,,3,5,3.12,3.0,5
+colgate-palmolive,Colgate-Palmolive,CL,USA,consumer-goods,77.5,2025,20.38,4.4,1.4,4.3,17.0,True,15.01,4.9,1.84,-1.21,4.69,1,4,3,3.8,4,4,3.11,2.46,6
+schlumberger,SLB (Schlumberger),SLB,USA,oil-gas|energy,68.9,2025,35.71,8.6,-1.6,8.3,13.5,True,12.02,5.6,1.79,1.4,6.95,2,3,3,3.8,2,5,3.11,3.06,6
+delta-air-lines,Delta Air Lines,DAL,USA,transportation|travel|airlines,53.1,2025,63.36,30.0,2.8,7.8,4.2,True,9.76,8.4,2.34,0.63,7.24,4,2,2,2.8,2,5,3.11,3.86,6
+coca-cola-european-partners,Coca-Cola European Partners,CCEP,UK,beverages,52.3,2025,24.55,13.5,15.4,9.7,11.1,True,12.29,2.8,4.44,-0.45,4.95,3,3,1,3.8,3,4,3.11,3.46,6
+inditex,Inditex,ITX.MC,Spain,retail,197.4,2025,40.17,5.2,3.0,9.1,18.6,True,20.53,13.0,-1,0.0,3.73,1,4,5,4.0,3,3,3.1,2.0,6
+union-pacific-corporation,Union Pacific Corporation,UNP,USA,transportation|railways,170.0,2025,24.51,4.6,1.1,-0.5,22.2,True,37.4,4.8,5.56,-2.51,3.24,1,4,1,5.0,5,3,3.1,2.2,6
+british-american-tobacco,British American Tobacco,BTI,UK,tobacco,126.0,2025,34.49,-0.4,6.2,1.0,32.5,True,38.5,101.0,5.4,-1.17,6.19,1,5,1,3.0,4,5,3.1,2.2,6
+glaxo-smith-kline,GSK plc,GSK,UK,pharmaceuticals|biotech,102.2,2025,43.99,-1.1,11.7,7.4,18.0,True,24.76,11.6,2.24,0.05,8.43,1,4,2,4.0,3,5,3.1,2.4,6
+edwards-lifesciences,Edwards Lifesciences,EW,USA,medical-devices,60.6,2025,6.07,6.7,11.5,4.1,12.7,True,20.98,13.1,-1,-1.32,2.2,2,3,5,4.0,4,2,3.1,2.8,6
+centene,Centene,CNC,USA,healthcare|insurance,30.7,2025,194.78,11.9,19.4,10.5,2.2,False,-3.45,6.1,-1,-2.98,14.09,3,1,5,2.0,5,5,3.1,3.4,6
+disco-corp,Disco Corp.,6146.T,Japan,semiconductors|tech,30.2,2025,2.83,12.5,15.0,10.6,,False,42.75,13.5,-1,,,3,,5,4.6,,0,3.1,3.42,4
+biontech,BioNTech,BNTX,Germany,pharmaceuticals|biotech,22.2,2025,3.37,41.6,17.8,-43.4,47.0,False,-36.61,115.9,-1,0.82,1.49,5,5,5,0.0,2,1,3.1,3.6,6
+east-money,East Money Information,300059.SZ,China,internet|financial-services,43.4,2025,2.3,35.7,44.4,50.7,94.9,False,87.6,16.4,99,12.91,-3.42,5,5,0,4.2,0,0,3.09,4.14,6
+gen-digital,Gen Digital,GEN,USA,software|tech|it-security,19.0,2025,3.94,9.6,3.2,12.1,35.6,True,26.15,25.5,6.06,0.67,6.36,2,5,0,3.2,2,5,3.09,3.14,6
+procter-and-gamble,Procter & Gamble,PG,USA,consumer-goods,403.8,2025,84.28,3.5,0.3,1.7,17.7,True,23.93,1.6,1.8,-1.17,3.48,1,4,3,4.4,4,3,3.08,1.88,6
+taqa,TAQA,TAQA.AE,UAE,electricity|utilities|oil-gas|energy,81.4,2025,14.93,18.0,-0.6,3.1,20.0,True,,,,,2.4,3,4,,,,2,3.08,2.3,3
+vertiv-holdings,Vertiv Holdings,VRT,USA,,65.7,2025,10.23,18.5,27.7,21.6,14.7,True,17.03,14.1,0.79,3.5,2.88,4,3,4,3.4,1,2,3.08,3.68,6
+saudi-telecom-company,Saudi Telecom Company,7010.SR,S. Arabia,telecom,55.0,2025,20.76,5.7,2.6,5.0,15.0,True,20.37,3.4,0.62,-0.08,3.15,1,4,4,4.4,3,3,3.08,2.48,6
+mckesson,McKesson,MCK,USA,healthcare,123.8,2025,359.05,9.2,16.2,10.8,1.5,True,1.21,3.8,-1,-4.36,4.48,3,1,5,2.6,5,4,3.07,3.02,6
+home-depot,Home Depot,HD,USA,retail,344.1,2025,159.51,7.7,4.5,1.8,9.8,True,12.17,2.2,3.71,-1.54,4.74,2,3,2,3.8,4,4,3.06,2.36,6
+siemens,Siemens,SIE.DE,Germany,engineering,219.1,2025,92.61,6.7,9.5,9.6,13.1,True,15.8,6.2,3.84,-1.21,5.79,2,3,2,3.8,4,4,3.06,2.56,6
+sandvik,Sandvik,SAND.ST,Sweden,machinery|manufacturing|engineering,41.4,2025,13.12,4.5,17.7,6.7,13.1,True,16.12,6.2,1.96,0.0,4.3,2,3,3,3.8,3,4,3.06,2.96,6
+vestas-wind-systems,Vestas Wind Systems,VWS.CO,Denmark,electricity|renewable-energy|energy,22.6,2025,22.11,3.9,22.9,12.5,7.0,True,,,-1,-0.2,7.61,2,2,5,,3,5,3.06,2.5,5
+jazz-pharmaceuticals,Jazz Pharmaceuticals,JAZZ,Ireland,pharmaceuticals|biotech,16.0,2025,4.27,12.5,4.9,5.3,30.5,True,-14.71,26.3,3.06,1.75,8.09,3,5,2,0.8,2,5,3.06,3.16,6
+astera-labs,Astera Labs,ALAB,USA,semiconductors|tech|tech-hardware,31.8,2025,0.85,,117.9,,29.7,False,25.59,97.7,-1,,0.89,,5,5,2.4,,0,3.05,1.48,4
+symbotic,Symbotic,SYM,USA,tech|robotics,19.6,2025,2.25,,25.7,55.9,15.9,False,-4.1,44.5,-1,,4.01,,4,5,0.4,,4,3.05,1.48,4
+johnson-and-johnson,Johnson & Johnson,JNJ,USA,pharmaceuticals|biotech,626.4,2025,94.19,2.7,6.0,-0.3,21.6,True,34.59,16.9,1.43,-1.81,3.14,1,4,3,4.2,4,3,3.04,1.84,6
+cintas,Cintas,CTAS,USA,,88.0,2025,10.34,7.9,7.7,9.6,16.3,True,21.9,3.8,1.36,-0.51,2.0,2,4,3,4.4,4,1,3.03,2.58,6
+waters-corporation,Waters Corporation,WAT,USA,scientific-instruments|manufacturing,45.1,2025,3.17,6.0,7.0,2.1,17.7,True,23.85,5.1,1.52,-0.82,1.2,2,4,3,4.4,4,1,3.03,2.78,6
+daiichi-sankyo,Daiichi Sankyō,4568.T,Japan,pharmaceuticals|biotech,34.1,2025,12.58,6.6,18.9,13.6,10.9,False,18.85,11.8,-1,-2.27,-1.22,3,3,5,3.4,5,0,3.03,3.18,6
+eni,ENI,E,Italy,oil-gas|energy,75.2,2025,96.51,12.3,4.4,-12.1,5.7,True,16.98,6.7,5.64,-2.7,7.23,2,2,1,3.8,5,5,3.01,3.06,6
+dassault-aviation,Dassault Aviation,AM.PA,France,defense|manufacturing,28.9,2025,8.72,5.3,34.4,5.4,,False,16.68,7.5,-1,-1.58,,3,,5,3.8,4,0,3.01,3.26,5
+eurofins-scientific,Eurofins Scientific,ERF.PA,Luxembourg,diagnostics,16.7,2025,8.57,5.1,18.5,6.0,11.2,True,8.97,9.2,3.88,-1.08,6.61,2,3,2,2.8,4,5,3.01,3.06,6
+comcast,Comcast,CMCSA,USA,telecom|media|entertainment,93.9,2025,123.71,3.6,-0.0,0.6,14.5,True,20.83,13.2,4.09,-4.5,23.31,1,3,1,4.0,5,5,3.0,2.4,6
+kinder-morgan,Kinder Morgan,KMI,USA,oil-gas|energy|transportation,71.6,2025,16.94,7.7,12.2,-4.1,21.4,True,23.57,10.2,10.97,-0.36,4.04,2,4,0,4.0,3,4,3.0,3.0,6
+meituan-dianping,Meituan,3690.HK,China,internet|tech|e-commerce,53.4,2025,52.15,24.3,12.7,17.8,,False,,,-1,,,4,,5,,,0,3.0,2.8,3
+techtronic-industries,Techtronic Industries,0669.HK,Hong Kong,electronics|manufacturing,33.3,2025,15.26,9.2,4.4,4.8,12.1,True,,,0.04,-0.11,5.07,2,3,4,,3,4,3.0,2.4,5
+hansoh-pharma,Hansoh Pharma,3692.HK,China,pharmaceuticals|biotech,28.3,2025,2.14,10.0,27.4,16.3,,False,,,-1,0.3,,4,,5,,3,0,3.0,3.0,4
+hua-hong-semiconductor-limited,Hua Hong Semiconductor Limited,1347.HK,China,semiconductors|tech|tech-hardware|manufacturing,19.2,2025,2.4,20.1,20.0,-1.0,,False,,,-1,,,4,,5,,,0,3.0,3.0,3
+shinhan-financial-group,Shinhan Financial Group,SHG,S. Korea,financial-services,31.0,2025,12.96,-6.3,1.8,-2.4,25.3,True,37.68,16.6,10.75,-1.62,21.26,0,5,0,4.2,4,5,2.99,2.34,6
+capgemini,Capgemini,CAP.PA,France,it-services|professional-services,22.1,2025,26.39,6.2,14.8,3.8,10.0,True,9.66,1.5,2.52,0.0,11.64,2,3,2,3.2,3,5,2.99,3.14,6
+motorola-solutions,Motorola Solutions,MSI,USA,telecom-equipment,89.9,2025,11.68,9.5,8.0,8.6,19.9,True,24.07,7.4,3.34,0.0,2.86,2,4,2,4.4,3,2,2.98,2.68,6
+illinois-tool-works,Illinois Tool Works,ITW,USA,manufacturing,78.7,2025,16.04,5.0,0.9,0.2,18.0,True,24.72,4.8,3.0,-1.32,3.44,1,4,2,4.4,4,3,2.98,2.48,6
+nxp-semiconductors,NXP Semiconductors,NXPI,Netherlands,semiconductors|tech|tech-hardware,63.8,2025,12.27,7.3,-2.7,-2.4,18.8,True,21.71,5.8,3.7,-1.53,3.8,1,4,2,4.4,4,3,2.98,2.48,6
+jingdong-mall,JD.com,JD,China,internet|tech|e-commerce|retail,35.8,2025,187.12,10.4,17.8,7.2,3.0,False,1.93,4.7,-1,-1.87,4.46,3,1,5,2.6,4,4,2.97,3.42,6
+st-engineering,ST Engineering,S63.SI,Singapore,engineering,21.7,2025,9.62,12.2,15.9,12.6,9.0,True,5.68,2.6,3.54,0.0,4.31,3,3,2,2.6,3,4,2.97,3.42,6
+totalenergies,TotalEnergies,TTE,France,oil-gas|energy,187.7,2025,201.2,10.9,-6.2,-10.5,7.4,True,12.31,4.1,3.26,-3.65,5.54,2,2,2,3.8,5,4,2.96,2.56,6
+honeywell,Honeywell,HON,USA,aerospace|defense,72.9,2025,37.44,2.8,-2.7,1.8,13.0,True,14.63,6.4,4.26,-2.09,7.44,1,3,1,3.8,5,5,2.96,2.56,6
+broadridge-financial-solutions,Broadridge Financial Solutions,BR,USA,financial-services|professional-services,22.1,2025,6.89,8.8,5.9,6.5,14.9,True,15.37,3.6,2.39,0.0,5.11,2,3,2,3.8,3,4,2.96,3.16,6
+omega-healthcare,Omega Healthcare Investors,OHI,USA,healthcare|investment|reit|real-estate|medical-care,15.3,2025,1.19,5.9,13.2,10.7,65.3,True,52.47,25.5,5.29,5.68,5.21,2,5,1,3.8,0,4,2.96,3.16,6
+nasdaq,Nasdaq,NDAQ,USA,financial-services|exchanges,62.7,2025,8.26,8.0,11.6,9.9,24.3,True,30.25,5.3,4.22,3.07,3.17,2,4,1,5.0,1,3,2.95,3.1,6
+divis-laboratories,Divis Laboratories,DIVISLAB.NS,India,pharmaceuticals|biotech,36.5,2024,1.07,7.9,20.2,-0.6,,False,27.74,14.1,-1,0.0,,3,,5,4.0,3,0,2.94,3.3,5
+alcon,Alcon,ALC,Switzerland,medical-devices,34.8,2025,10.32,8.8,4.9,6.0,13.6,True,11.15,7.6,1.86,0.0,4.97,2,3,3,3.2,3,4,2.94,3.04,6
+konami,Konami Holdings,9766.T,Japan,tech|video-games|entertainment,27.2,2025,4.53,12.9,16.2,24.5,,False,24.67,12.0,-1,0.0,,3,,5,4.0,3,0,2.94,3.3,5
+abbvie,AbbVie,ABBV,USA,pharmaceuticals|biotech,517.3,2025,61.16,6.0,8.6,1.8,33.8,True,10.79,16.6,3.49,0.0,3.44,2,5,2,2.4,3,3,2.93,1.98,6
+cisco,Cisco,CSCO,USA,tech|networking-hardware|tech-hardware|electronics|telecom-equipment,461.1,2025,56.65,2.8,5.3,3.2,25.3,True,19.59,8.5,1.49,-1.31,2.88,1,5,3,3.4,4,2,2.93,1.58,6
+compagnie-financiere-richemont,Compagnie Financière Richemont,CFR.SW,Switzerland,luxury-goods,116.1,2025,23.15,8.1,4.0,2.9,17.6,True,,,1.63,,3.17,2,4,3,,,3,2.93,1.9,4
+fastenal,Fastenal,FAST,USA,,59.6,2025,8.2,7.7,8.7,5.5,14.2,True,20.18,0.7,-1,0.0,1.76,2,3,5,4.4,3,1,2.93,2.78,6
+otsuka-holdings,Otsuka Holdings,4578.T,Japan,pharmaceuticals|biotech,42.3,2025,15.78,2.7,6.4,5.9,11.1,True,18.96,11.9,-1,-0.37,4.77,1,3,5,3.4,3,4,2.93,2.38,6
+naturgy,Naturgy,NTGY.MC,Spain,electricity|utilities|energy,32.3,2025,22.85,3.9,14.0,-14.4,10.8,True,16.54,9.1,5.21,0.0,8.64,2,3,1,3.4,3,5,2.93,3.18,6
+hubbell,Hubbell,HUBB,USA,electronics,22.5,2025,5.84,6.9,3.8,5.7,14.2,True,20.24,8.0,2.11,-0.41,3.89,2,3,2,4.4,3,3,2.93,3.18,6
+valero,Valero Energy,VLO,USA,oil-gas|energy,95.8,2025,122.69,13.6,-5.5,-11.4,4.4,False,2.45,7.3,0.7,-5.59,5.33,2,2,4,2.6,5,4,2.92,2.52,6
+canadian-national-railway,Canadian National Railway,CNI,Canada,transportation|railways,73.4,2025,12.64,3.1,6.4,0.1,20.2,True,36.2,9.5,6.15,-2.99,3.37,1,4,0,4.6,5,3,2.92,2.52,6
+ericsson,Ericsson,ERIC,Sweden,tech|telecom-equipment,32.6,2025,25.74,-1.9,14.5,-0.5,10.7,True,16.18,25.0,-1,0.13,10.12,1,3,5,2.6,3,5,2.92,2.52,6
+innovent-biologics,Innovent Biologics,1801.HK,China,pharmaceuticals|biotech,20.7,2025,1.86,26.2,44.2,41.3,,False,,,-1,4.35,,5,,5,,0,0,2.92,3.5,4
+medtronic,Medtronic,MDT,Ireland,medical-devices,110.3,2025,33.54,3.0,3.6,1.9,15.4,True,16.78,4.5,5.07,-0.91,4.7,1,4,1,3.8,4,4,2.91,2.26,6
+corteva,Corteva,CTVA,USA,chemicals,51.8,2025,17.4,4.1,2.9,-0.1,11.0,True,9.7,8.6,-1,-1.97,5.43,1,3,5,2.8,4,4,2.91,2.26,6
+autozone,AutoZone,AZO,USA,retail,49.9,2025,18.94,8.4,2.4,5.2,10.7,True,16.55,2.4,4.76,-6.15,3.58,2,3,1,3.8,5,3,2.91,2.86,6
+west-pharma,West Pharmaceutical Services,WST,USA,pharmaceuticals,25.4,2025,3.07,7.4,6.3,2.1,13.0,True,19.55,6.9,-1,-0.54,1.85,2,3,5,3.8,4,1,2.91,2.86,6
+leidos,Leidos,LDOS,USA,software|tech|it-security,17.4,2025,17.17,6.9,3.1,6.1,7.7,True,11.12,8.5,2.54,-3.04,9.36,2,2,2,2.8,5,5,2.91,3.06,6
+parker-hannifin,Parker-Hannifin,PH,USA,,117.5,2025,19.85,7.7,-0.4,7.8,15.1,True,22.75,11.0,2.64,0.0,2.84,2,4,2,4.0,3,2,2.9,2.6,6
+chipotle-mexican-grill,Chipotle Mexican Grill,CMG,USA,food|restaurants,49.6,2025,11.93,14.8,5.4,11.4,12.6,True,16.85,7.0,3.26,,2.92,3,3,2,3.8,,2,2.9,3.26,5
+teradyne,Teradyne,TER,USA,electronics,33.4,2025,3.19,0.4,13.1,0.4,15.6,True,20.48,11.7,-1,-1.28,1.35,1,4,5,4.0,4,1,2.9,2.4,6
+mtu-aero-engines,MTU Aero Engines,MTX.DE,Germany,aerospace,20.5,2025,10.29,16.0,33.5,21.7,5.5,True,15.54,19.4,1.76,0.19,2.4,4,2,3,3.0,3,2,2.9,3.8,6
+roche,Roche,RO.SW,Switzerland,pharmaceuticals|biotech,375.5,2025,77.7,3.3,16.0,4.3,24.2,False,26.79,8.8,-1,,,2,4,5,4.0,,0,2.89,2.0,5
+airbus,Airbus,AIR.PA,Netherlands,aerospace|manufacturing,171.4,2025,86.25,7.0,19.7,11.0,5.3,True,8.65,2.4,-1,0.0,2.76,3,2,5,3.2,3,2,2.89,2.74,6
+deutsche-post,DHL Group (Deutsche Post),DHL.DE,Germany,transportation|delivery,71.5,2025,97.33,3.4,11.1,-1.3,7.2,True,6.33,3.0,3.49,-1.34,10.39,2,2,2,3.2,4,5,2.89,2.94,6
+gigadevice-semiconductor,GigaDevice Semiconductor,603986.SS,China,semiconductors|tech|tech-hardware,23.9,2024,1.02,17.8,25.9,-8.0,,False,15.28,27.5,-1,,,4,,5,2.6,,0,2.89,3.52,4
+walt-disney,Walt Disney,DIS,USA,entertainment,226.8,2025,94.42,7.6,3.4,4.5,8.5,True,12.71,8.9,3.89,-0.33,4.44,2,3,2,3.4,3,4,2.88,2.48,6
+china-mobile,China Mobile,0941.HK,China,telecom,214.7,2025,150.11,5.0,5.3,3.4,11.6,True,,,0.05,1.12,5.06,2,3,4,,2,4,2.88,1.8,5
+cummins,Cummins,CMI,USA,machinery|manufacturing,58.0,2025,33.67,11.2,-1.3,6.2,5.3,True,12.75,9.6,1.97,-1.47,4.11,2,2,3,3.4,4,4,2.88,2.88,6
+kone,KONE,KNEBV.HE,Finland,engineering|professional-services,34.2,2025,13.21,1.6,14.4,4.1,9.7,True,11.8,3.1,0.35,,3.99,2,3,4,3.2,,3,2.88,2.94,5
+celestica,Celestica,CLS,Canada,electronics|manufacturing,25.3,2025,12.39,16.6,28.5,19.6,3.6,True,7.93,5.5,0.38,,1.81,4,2,4,3.2,,1,2.88,3.74,5
+united-health,UnitedHealth,UNH,USA,healthcare|insurance,313.6,2025,447.57,11.7,11.8,11.4,5.2,True,3.28,4.9,3.36,-0.87,5.13,3,2,2,2.6,4,4,2.87,2.62,6
+thermo-fisher-scientific,Thermo Fisher Scientific,TMO,USA,biotech|diagnostics|scientific-instruments,250.9,2025,44.56,6.7,3.9,-0.3,15.7,True,16.4,7.9,4.69,-1.05,2.51,2,4,1,3.8,4,2,2.86,2.36,6
+anheuser-busch-inbev,Anheuser-Busch Inbev,BUD,Belgium,beverages,151.5,2025,59.32,4.8,-0.7,0.9,17.4,True,19.1,3.7,5.47,1.16,7.41,1,4,1,3.8,2,5,2.86,2.16,6
+o-reilly-automotive,O'Reilly Automotive,ORLY,USA,,72.8,2025,17.78,8.9,6.4,7.3,11.3,True,18.22,2.7,3.66,-4.44,2.19,2,3,2,3.8,5,2,2.86,2.76,6
+quest-diagnostics,Quest Diagnostics,DGX,USA,diagnostics,29.2,2025,11.04,3.2,11.8,3.7,10.3,True,11.94,12.2,4.53,-3.29,4.65,2,3,1,2.8,5,4,2.86,2.96,6
+equifax,Equifax,EFX,USA,financial-services,20.5,2025,6.07,8.0,6.9,5.8,14.3,True,18.23,4.0,4.35,0.0,5.53,2,3,1,3.8,3,4,2.86,3.16,6
+zimmer-biomet,Zimmer Biomet,ZBH,USA,medical-devices,19.9,2025,8.23,3.2,7.2,5.9,17.4,True,10.09,8.6,4.7,-1.02,7.4,1,4,1,2.8,4,5,2.86,2.56,6
+tenaga-nasional,Tenaga Nasional,TNABY,Malaysia,electricity|utilities|energy,18.2,2025,16.74,9.0,31.7,13.2,20.0,False,15.1,4.4,99,0.42,-0.6,4,4,0,3.8,3,0,2.86,3.76,6
+transdigm,TransDigm Group,TDG,USA,aerospace,69.1,2025,8.83,11.6,11.2,17.6,21.0,True,29.77,14.9,14.98,0.68,2.63,3,4,0,4.0,2,2,2.85,3.3,6
+nestle,Nestlé,NESN.SW,Switzerland,food,257.0,2025,113.04,3.4,11.8,3.4,11.9,True,11.96,2.5,4.68,-1.77,5.59,2,3,1,3.2,4,4,2.84,2.44,6
+williams-companies,Williams Companies,WMB,USA,oil-gas|energy,89.5,2025,11.95,9.1,13.8,2.9,20.9,True,30.33,20.9,29.18,0.16,1.12,3,4,0,4.2,3,1,2.84,3.04,6
+amd,AMD,AMD,USA,semiconductors|tech|tech-hardware|electronics,683.5,2025,34.64,28.8,34.3,13.6,11.2,True,11.95,20.2,-1,6.19,0.98,5,3,5,2.4,0,0,2.83,3.18,6
+exxon-mobil,Exxon Mobil,XOM,USA,oil-gas|energy,654.1,2025,323.9,12.6,-4.5,-6.7,8.8,True,12.74,8.2,1.39,-0.05,3.61,2,3,3,3.4,3,3,2.83,2.18,6
+nike,Nike,NKE,USA,,51.1,2025,46.31,4.4,-9.8,-0.3,9.8,True,8.39,6.6,1.09,,6.39,1,3,3,3.2,,5,2.82,2.44,5
+recruit,Recruit,6098.T,Japan,professional-services,152.0,2025,23.73,3.7,5.2,0.2,14.8,True,15.12,7.5,-1,-1.98,2.64,1,3,5,3.8,4,2,2.81,1.86,6
+fast-retailing,Fast Retailing,9983.T,Japan,retail,151.6,2025,23.12,4.1,9.0,11.9,14.5,True,19.51,6.7,-1,0.0,2.0,2,3,5,3.8,3,1,2.81,2.26,6
+waste-management,Waste Management,WM,USA,,96.5,2025,25.2,10.6,14.2,8.6,10.0,True,13.59,2.6,8.06,-0.97,2.92,3,3,0,3.8,4,2,2.81,3.06,6
+republic-services,Republic Services,RSG,USA,,75.2,2025,16.59,10.3,3.5,7.1,13.6,True,15.63,2.1,5.61,-0.65,3.2,2,3,1,3.8,4,3,2.81,2.86,6
+ww-grainger,W. W. Grainger,GWW,USA,,66.9,2025,17.94,8.7,4.5,5.6,8.7,True,13.54,3.8,1.71,-2.39,1.99,2,3,3,3.8,5,1,2.81,2.66,6
+compass-group,Compass Group,CPG.L,UK,food,61.9,2025,46.07,12.3,9.7,17.5,5.9,True,,,2.27,0.0,4.56,3,2,2,,3,4,2.81,2.7,5
+fisher-paykel-healthcare,Fisher & Paykel Healthcare,FPH.NZ,New Zealand,healthcare|medical-devices,15.4,2025,1.15,8.8,9.8,-0.6,11.1,True,39.31,25.9,-1,0.35,1.75,2,3,5,3.8,3,1,2.81,2.86,6
+tenet-healthcare,Tenet Healthcare,THC,USA,healthcare,21.9,2025,21.31,3.9,3.1,3.6,8.4,True,13.14,18.4,4.07,-2.55,11.54,1,3,1,3.0,5,5,2.8,2.6,6
+bhp-group,BHP Group,BHP,Australia,mining,189.2,2025,51.26,3.6,-7.9,-7.7,20.6,True,39.46,19.9,1.36,11.51,4.91,1,4,3,4.2,0,4,2.79,2.14,6
+lockheed-martin,Lockheed Martin,LMT,USA,aerospace|defense|manufacturing,143.8,2025,75.05,2.8,5.6,4.4,8.6,True,7.89,4.1,2.72,-3.16,4.8,1,3,2,3.2,5,4,2.79,2.14,6
+merck-kgaa,Merck KGaA,MRK.DE,Germany,pharmaceuticals|chemicals,72.5,2025,24.79,2.8,12.6,1.3,11.4,True,15.68,4.2,3.93,,3.8,2,3,2,3.8,,3,2.79,2.86,5
+galderma-group,Galderma Group,GALD.SW,Switzerland,pharmaceuticals|biotech,51.2,2025,5.24,11.1,18.0,11.1,9.9,True,,,1.84,,2.09,3,3,3,,,2,2.79,2.5,4
+l3harris-technologies,L3Harris Technologies,LHX,USA,defense,49.3,2025,21.86,3.7,2.5,8.6,10.3,True,8.84,6.5,3.74,-3.04,5.44,1,3,2,3.2,5,4,2.79,2.34,6
+endesa,Endesa,ELE.MC,Spain,electricity|utilities|energy,47.9,2025,25.17,4.2,13.5,-10.7,9.3,True,13.87,9.6,4.84,0.0,5.41,2,3,1,3.4,3,4,2.78,2.88,6
+rio-tinto,Rio Tinto,RIO,UK,mining,128.0,2025,57.64,5.3,7.4,1.2,11.3,True,28.45,21.1,2.9,0.0,3.51,2,3,2,3.6,3,3,2.77,2.62,6
+cencora,Cencora,COR,USA,healthcare,67.8,2025,321.33,11.1,9.3,10.4,1.1,True,0.7,0.4,1.03,-1.02,4.73,3,1,3,2.6,4,4,2.77,3.22,6
+saab,SAAB AB,SAAB-B.ST,Sweden,aerospace|defense,37.2,2025,8.61,14.7,48.8,28.7,6.5,True,10.13,3.6,1.82,,1.75,4,2,3,3.2,,1,2.77,3.74,5
+united-microelectronics,United Microelectronics,UMC,Taiwan,semiconductors|tech,32.8,2025,7.6,3.8,7.2,-5.8,7.3,False,20.24,19.1,-1,0.26,5.09,1,2,5,3.6,3,4,2.77,2.62,6
+coupang,Coupang,CPNG,USA,internet|tech|e-commerce|retail,30.6,2025,34.53,17.0,14.1,18.8,4.0,True,1.73,10.8,-1,,1.71,4,2,5,2.2,,1,2.77,3.54,5
+merck,Merck,MRK,USA,pharmaceuticals|biotech,344.9,2025,65.01,6.3,1.3,3.1,20.8,True,32.41,29.3,2.81,-0.4,3.58,1,4,2,3.8,3,3,2.76,1.76,6
+eaton,Eaton,ETN,Ireland,conglomerate,125.2,2025,27.45,9.0,10.3,9.8,13.1,True,17.97,4.3,2.79,-0.52,2.84,2,3,2,3.8,4,2,2.76,2.56,6
+cenovus-energy,Cenovus Energy,CVE,Canada,oil-gas|energy,50.4,2025,36.29,28.5,-4.1,-9.7,6.8,True,8.49,9.5,2.5,9.03,4.81,4,2,2,2.8,0,4,2.76,3.76,6
+ebay,eBay,EBAY,USA,internet|tech|e-commerce,44.3,2025,11.1,1.6,7.9,4.3,17.3,True,20.78,53.0,3.29,-7.93,3.35,1,4,2,2.8,5,3,2.76,2.16,6
+fujikura,Fujikura,5803.T,Japan,electronics|manufacturing,24.5,2025,7.51,4.7,26.2,8.4,,False,12.4,12.2,-1,,,3,,5,3.4,,0,2.76,3.18,4
+linde,Linde,LIN,UK,chemicals,234.5,2025,33.99,4.5,3.0,0.6,15.6,True,26.18,9.6,4.31,-2.42,2.17,1,4,1,4.0,5,2,2.75,1.9,6
+china-telecom,China Telecom,0728.HK,China,telecom,50.4,2025,75.69,4.6,4.3,2.7,9.8,True,,,-1,2.97,14.58,1,3,5,,1,5,2.75,1.8,5
+globalfoundries,GlobalFoundries,GFS,USA,semiconductors|tech|tech-hardware,20.5,2025,6.79,0.8,0.6,-5.7,11.8,True,13.41,21.6,-1,0.93,4.93,1,3,5,3.0,2,4,2.75,2.5,6
+pt-dci-indonesia-tbk,PT DCI Indonesia Tbk,DCII.JK,Indonesia,tech,16.5,2025,0.15,22.6,34.9,31.2,7.7,False,50.05,6.2,99,3.33,-0.07,5,2,0,5.0,1,0,2.75,4.5,6
+sony,Sony,SONY,Japan,tech|tech-hardware|electronics|video-games|conglomerate|entertainment,147.6,2025,86.43,2.4,0.5,2.0,5.4,False,11.16,1.9,0.73,-0.26,7.57,1,2,4,3.2,3,5,2.74,2.24,6
+mitsui-bussan,Mitsui Bussan,8031.T,Japan,,81.4,2025,97.81,8.8,11.1,0.4,5.0,True,7.74,4.3,5.75,-2.47,5.5,2,2,1,3.2,5,4,2.74,2.64,6
+becton-dickinson,Becton Dickinson,BDX,USA,medical-devices,55.5,2025,21.84,5.0,8.2,5.0,12.9,True,8.61,1.4,6.94,-0.7,4.81,2,3,0,3.2,4,4,2.74,2.84,6
+shriram-transport-finance,Shriram Transport Finance,SHRIRAMFIN.NS,India,financial-services,22.9,2024,2.58,17.3,13.2,29.1,,False,50.74,13.6,99,,,4,,0,4.6,,0,2.74,3.92,4
+ibm,IBM,IBM,USA,software|tech|artificial-intelligence,258.7,2025,67.53,-1.7,7.6,3.7,19.4,True,18.16,14.2,3.94,0.88,4.68,1,4,2,3.4,2,4,2.73,1.98,6
+siemens-energy,Siemens Energy,ENR.F,Germany,electricity|energy,113.8,2025,45.86,7.3,19.5,17.4,5.2,True,5.66,16.5,-1,3.62,4.22,3,2,5,1.8,1,4,2.71,2.86,6
+mondelez,Mondelez International,MDLZ,USA,food,82.9,2025,38.54,7.7,5.8,7.0,9.4,True,7.82,9.4,5.9,-2.04,3.9,2,3,1,2.8,5,3,2.71,2.46,6
+picc-property-and-casualty-company-limited,PICC Property and Casualty Company Limited,2328.HK,China,financial-services,47.1,2025,73.13,1.9,10.0,5.8,6.2,True,,,-1,,12.02,1,2,5,,,5,2.71,1.8,4
+raymond-james,Raymond James Financial,RJF,USA,financial-services,29.7,2025,14.06,11.5,-5.7,7.5,0.2,False,19.61,2.3,-1,7.89,7.55,2,1,5,3.8,0,5,2.71,3.26,6
+woodward,Woodward,WWD,USA,aerospace|manufacturing,20.7,2025,3.57,7.4,7.3,14.4,9.3,True,14.62,6.2,1.1,-0.95,1.64,2,3,3,3.8,4,1,2.71,2.86,6
+verizon,Verizon,VZ,USA,telecom,197.7,2025,138.19,1.5,2.5,0.3,14.4,True,21.25,9.3,6.91,0.38,10.18,1,3,0,4.0,3,5,2.7,2.2,6
+biogen,Biogen,BIIB,USA,pharmaceuticals|biotech,44.3,2025,9.89,-6.0,2.2,-0.9,20.6,True,18.44,22.0,1.6,-1.37,4.63,0,4,3,3.0,4,4,2.7,1.8,6
+wiwynn,Wiwynn,6669.TW,Taiwan,tech|tech-hardware,26.2,2025,30.81,36.8,175.3,47.2,,False,7.29,2.5,99,,,5,,0,3.2,,0,2.7,4.14,4
+general-dynamics,General Dynamics,GD,USA,defense,101.7,2025,52.55,6.7,10.1,10.1,7.7,True,9.71,0.8,1.43,-0.72,3.89,2,2,3,3.2,4,3,2.69,2.54,6
+leonardo,Leonardo,LDO.MI,Italy,aerospace|defense,35.7,2025,22.91,6.8,23.9,13.2,3.3,True,8.46,3.1,1.7,0.0,2.42,3,2,3,3.2,3,2,2.69,3.34,6
+china-shenhua-energy,China Shenhua Energy,601088.SS,China,energy|mining,161.8,2025,42.15,3.3,-9.1,-5.5,14.1,True,26.9,5.0,0.55,-3.65,2.51,0,3,4,4.4,5,2,2.68,1.48,6
+danaher,Danaher,DHR,USA,conglomerate,157.2,2025,24.57,2.0,2.9,-7.9,22.6,True,17.23,9.6,2.62,-0.28,3.35,1,4,2,3.4,3,3,2.68,1.88,6
+united-rentals,United Rentals,URI,USA,,66.2,2025,16.1,13.5,4.9,11.4,6.2,True,25.18,4.5,13.23,-2.48,1.57,3,2,0,4.4,5,1,2.68,3.28,6
+ross-stores,Ross Stores,ROST,USA,retail,60.5,2025,21.13,5.7,3.7,3.8,7.3,True,13.05,12.2,0.58,-1.78,2.71,2,2,4,3.4,4,2,2.68,2.68,6
+howmet-aerospace,Howmet Aerospace,HWM,USA,aerospace,89.7,2025,8.25,9.4,11.1,13.4,13.6,True,22.3,15.8,1.61,-1.44,1.6,2,3,3,3.6,4,1,2.67,2.42,6
+chevron,Chevron,CVX,USA,oil-gas|energy,409.7,2025,184.43,14.3,-4.6,-7.9,8.9,True,10.7,10.4,2.08,1.56,4.05,2,3,2,2.8,2,4,2.66,2.16,6
+ecolab,Ecolab,ECL,USA,,84.6,2025,16.08,6.4,2.2,4.3,11.4,True,15.84,6.9,3.99,0.0,2.25,2,3,2,3.8,3,2,2.66,2.56,6
+kongsberg-gruppen,Kongsberg Gruppen,KOG.OL,Norway,aerospace|defense,35.5,2025,3.14,0.9,-27.2,-1.2,22.2,True,16.9,6.2,-1,0.0,2.89,0,4,5,3.8,3,2,2.66,1.96,6
+snowflake,Snowflake,SNOW,USA,software|tech,100.6,2025,3.63,57.3,29.2,43.8,26.5,True,-35.44,60.4,0.06,8.13,0.91,5,5,4,0.0,0,0,2.65,3.1,6
+diageo,Diageo,DEO,UK,beverages,56.9,2025,27.96,5.0,0.3,0.8,8.9,True,22.92,11.3,8.27,-1.04,4.72,1,3,0,4.0,4,4,2.65,2.5,6
+global-payments,Global Payments,GPN,USA,tech|financial-services,22.9,2025,7.71,0.7,-23.7,-5.0,23.7,True,16.35,17.3,6.63,-4.53,8.89,0,4,0,3.0,5,5,2.65,2.1,6
+adani-green-energy,Adani Green Energy,ADANIGREEN.NS,India,electricity|renewable-energy|energy,21.1,2025,1.38,30.1,9.5,19.4,,False,63.84,11.6,99,1.01,,4,,0,4.6,2,0,2.65,3.92,5
+takeda-pharmaceutical,Takeda Pharmaceutical,TAK,Japan,pharmaceuticals|biotech,70.8,2025,30.56,-0.0,8.5,1.4,17.4,True,3.82,10.2,4.82,0.26,8.07,1,4,1,2.2,3,5,2.64,2.24,6
+wesfarmers,Wesfarmers,WES.AX,Australia,retail|chemicals,55.7,2025,30.06,7.1,1.9,5.8,7.4,True,9.24,1.9,3.08,0.0,4.04,2,2,2,3.2,3,4,2.64,2.84,6
+ciena,Ciena,CIEN,USA,telecom|telecom-equipment,32.9,2025,4.77,6.2,18.8,9.5,8.3,True,3.28,9.8,0.79,-1.37,2.02,2,3,4,2.2,4,2,2.64,2.64,6
+alnylam-pharmaceuticals,Alnylam Pharmaceuticals,ALNY,USA,pharmaceuticals|biotech,23.3,2025,3.71,49.8,65.2,53.0,4.3,False,8.7,117.3,-1,3.4,2.0,5,2,5,1.2,1,1,2.64,3.84,6
+victory-giant-technology,Victory Giant Technology,300476.SZ,China,electronics|manufacturing,19.2,2024,1.49,22.1,34.2,9.0,,False,12.22,2.8,99,2.47,,5,,0,3.8,1,0,2.64,4.26,5
+ipsen,Ipsen,IPN.PA,France,pharmaceuticals|biotech,15.7,2025,4.61,6.9,24.3,10.9,,False,14.73,16.6,-1,,,3,,5,3.0,,0,2.64,3.1,4
+hindustan-aeronautics,Hindustan Aeronautics,HAL.NS,India,aerospace|defense,39.5,2025,3.76,5.0,5.9,4.9,,False,36.1,17.3,-1,,,2,,5,4.2,,0,2.63,2.84,4
+abb,ABB,ABBN.SW,Switzerland,engineering,144.9,2025,33.22,4.9,1.1,4.1,12.0,True,,,0.82,-1.95,3.08,1,3,4,,4,3,2.62,1.4,5
+bp,BP,BP,UK,oil-gas|energy,113.7,2025,189.34,1.0,0.1,-7.8,6.2,True,4.09,7.7,3.61,-5.1,8.76,1,2,2,2.6,5,5,2.62,2.12,6
+crh,Cement Roadstone Holding,CRH,Ireland,,60.5,2025,37.45,6.3,5.3,4.6,7.9,True,12.83,2.7,5.36,,4.81,2,2,1,3.8,,4,2.62,2.96,5
+sun-pharmaceutical,Sun Pharmaceutical,SUNPHARMA.NS,India,pharmaceuticals|biotech,49.7,2024,6.06,6.3,7.4,6.3,,False,23.72,14.9,-1,0.0,,2,,5,4.0,3,0,2.62,2.6,5
+hp,HP,HPQ,USA,tech|tech-hardware|electronics,25.8,2025,55.3,-0.5,3.2,-4.2,5.5,True,4.83,7.1,2.56,-6.6,10.85,1,2,2,2.6,5,5,2.62,2.52,6
+heineken,Heineken,HEIA.AS,Netherlands,beverages,51.6,2025,40.24,6.6,7.6,2.7,7.7,True,10.42,13.0,5.04,0.0,6.55,2,2,1,2.8,3,5,2.61,2.86,6
+japan-tobacco,Japan Tobacco,2914.T,Japan,tobacco,66.9,2025,22.17,1.8,10.5,3.0,13.8,True,21.33,15.0,2.28,0.0,3.54,1,3,2,4.0,3,3,2.6,2.4,6
+general-motors,General Motors,GM,USA,automakers|manufacturing,68.6,2025,185.02,8.6,-1.3,5.7,6.8,True,1.68,8.3,6.28,-8.25,25.6,2,2,0,2.2,5,5,2.59,2.74,6
+quanta-computer,Quanta Computer,2382.TW,Taiwan,tech|tech-hardware|electronics|manufacturing,33.2,2025,68.58,12.8,56.5,17.5,,False,4.49,2.0,99,0.0,,5,,0,2.6,3,0,2.59,4.02,5
+att,AT&T,T,USA,telecom,150.2,2025,125.65,-6.1,2.7,1.3,15.8,True,26.91,24.4,6.06,-0.11,12.94,0,4,0,3.6,3,5,2.57,1.62,6
+nokia,Nokia,NOK,Finland,tech,42.9,2025,23.36,-2.8,16.8,-4.4,7.0,True,4.6,6.3,-1,0.32,4.01,1,2,5,2.6,3,4,2.57,2.22,6
+jabil,Jabil,JBL,USA,electronics|manufacturing,23.8,2025,29.8,1.8,3.2,-3.8,3.1,True,2.99,3.1,1.22,-7.79,4.93,1,2,3,2.6,5,4,2.57,2.42,6
+api-group,APi Group,APG,USA,engineering,18.4,2025,7.91,17.1,12.7,6.5,7.4,True,5.22,3.8,3.25,20.71,3.59,4,2,2,2.6,0,3,2.57,3.82,6
+deere-company,Deere & Company (John Deere),DE,USA,machinery|manufacturing,172.2,2025,45.68,5.2,-11.7,-4.6,13.2,True,14.01,7.6,9.18,-2.73,3.54,1,3,0,3.8,5,3,2.56,1.96,6
+unilever,Unilever,UL,UK,consumer-goods|food,141.0,2025,59.33,-1.0,-6.2,-2.7,13.3,True,17.21,1.3,3.41,-1.32,5.78,0,3,2,3.8,4,4,2.56,1.76,6
+marathon-petroleum,Marathon Petroleum,MPC,USA,oil-gas|energy,97.3,2025,132.7,13.7,-4.4,-9.2,5.4,True,6.35,8.8,6.22,-14.33,4.9,2,2,0,2.8,5,4,2.56,2.56,6
+emerson,Emerson,EMR,USA,manufacturing|engineering,84.9,2025,18.02,1.4,3.0,-2.8,11.1,True,16.12,7.5,4.34,-1.04,3.14,1,3,1,3.8,4,3,2.56,2.16,6
+sherwin-williams,Sherwin-Williams,SHW,USA,,83.7,2025,23.57,5.1,2.1,2.1,10.6,True,16.13,3.8,4.02,-1.59,3.17,1,3,1,3.8,4,3,2.56,2.16,6
+pure-storage,Everpure,P,USA,tech,36.3,2025,3.17,14.0,11.9,13.3,18.6,True,4.67,20.7,-1,4.1,1.45,3,4,5,1.8,0,1,2.56,2.96,6
+terna,Terna,TRN.MI,Italy,electricity|energy,20.1,2024,3.9,8.4,15.0,9.8,,False,41.23,6.0,99,0.0,,3,,0,5.0,3,0,2.56,3.5,5
+coca-cola,Coca-Cola,KO,USA,beverages,407.9,2025,47.94,7.7,1.9,3.7,14.1,True,33.37,6.2,6.65,0.05,1.3,2,3,0,5.0,3,1,2.55,2.3,6
+cambricon-technologies,Cambricon Technologies,688256.SS,China,semiconductors|tech|tech-hardware|artificial-intelligence,96.0,2025,0.93,67.5,477.1,106.3,-94.5,False,31.7,213.1,-1,0.98,-0.16,5,0,5,3.0,2,0,2.55,3.7,6
+northrop-grumman,Northrop Grumman,NOC,USA,aerospace|defense,81.7,2025,41.95,2.7,2.2,4.7,6.5,True,13.66,19.3,3.81,-2.64,4.05,1,2,2,3.0,5,4,2.55,2.1,6
+canadian-pacific-railway,CPKC (Canadian Pacific Kansas City),CP,Canada,transportation|railways,78.5,2025,11.01,12.7,8.6,19.2,14.9,True,36.36,71.3,10.61,-0.44,2.05,3,3,0,3.0,3,2,2.55,3.1,6
+sartorius,Sartorius,SRT.DE,Germany,scientific-instruments,17.7,2025,4.16,7.7,18.1,-2.5,12.2,True,14.45,18.2,9.47,0.01,2.63,3,3,0,3.0,3,2,2.55,3.3,6
+raytheon-technologies,RTX,RTX,USA,aerospace|defense,276.5,2025,88.6,9.4,9.7,9.7,7.5,True,9.86,4.3,3.84,-2.36,2.87,2,2,2,3.2,5,2,2.54,2.24,6
+shell,Shell,SHEL,UK,oil-gas|energy,274.8,2025,266.89,8.1,-6.1,-11.2,10.4,True,11.15,6.7,1.9,6.74,8.7,1,3,3,3.2,0,5,2.54,2.04,6
+elbit-systems,Elbit Systems,ESLT,Israel,aerospace|defense,35.7,2025,7.94,11.2,16.3,12.9,3.5,False,7.08,3.5,0.59,1.0,1.55,3,2,4,3.2,2,1,2.54,3.24,6
+samsung-sds,Samsung SDS,018260.KS,S. Korea,it-services|professional-services,17.2,2025,9.69,-0.9,2.8,-10.8,6.5,True,7.72,1.7,-1,0.0,3.6,1,2,5,3.2,3,3,2.54,2.44,6
+enbridge,Enbridge,ENB,Canada,oil-gas|energy,106.8,2025,47.61,9.2,27.8,6.6,12.6,True,15.02,9.5,31.52,1.54,2.25,3,3,0,3.4,2,2,2.53,2.98,6
+ge-vernova,GE Vernova,GEV,USA,electricity|renewable-energy|energy,184.1,2025,38.06,,9.0,,7.3,False,3.65,11.5,-1,,2.02,,2,5,2.2,,2,2.52,1.04,4
+pfizer,Pfizer,PFE,USA,pharmaceuticals|biotech,160.8,2025,62.58,8.3,-1.6,-14.6,12.7,True,12.02,32.5,6.68,0.46,5.64,2,3,0,2.6,3,4,2.52,2.32,6
+affirm,Affirm,AFRM,USA,financial-services,20.6,2025,3.22,38.7,38.8,33.7,8.1,False,1.91,64.2,10.79,,2.92,5,3,0,0.6,,2,2.52,3.82,5
+singtel,Singtel,Z74.SI,Singapore,telecom,52.9,2025,10.53,-2.0,0.5,-2.4,17.9,True,32.47,27.6,3.59,0.22,3.48,0,4,2,3.8,3,3,2.51,1.86,6
+bandai-namco,Bandai Namco,7832.T,Japan,tech|video-games|entertainment,29.0,2025,8.6,4.4,6.6,4.3,,False,14.86,5.1,-1,,,2,,5,3.8,,0,2.51,2.76,4
+terumo,Terumo,4543.T,Japan,medical-devices,22.7,2025,7.32,5.0,10.9,6.9,,False,14.92,2.1,-1,,,2,,5,3.8,,0,2.51,2.76,4
+macom,MACOM Technology Solutions,MTSI,USA,semiconductors|tech|tech-hardware,16.6,2025,0.97,12.8,32.6,12.7,20.4,True,-3.0,39.0,2.17,1.97,1.16,4,4,2,0.8,2,1,2.51,3.26,6
+csx-corporation,CSX Corporation,CSX,USA,transportation|railways,89.3,2025,14.09,5.9,-3.1,-1.7,17.7,True,26.75,12.8,10.92,-3.39,1.92,1,4,0,4.0,5,1,2.5,2.0,6
+vistra,Vistra,VST,USA,electricity|energy,44.7,2025,17.74,9.2,3.0,8.9,15.8,True,11.87,35.6,14.62,-7.22,2.95,2,4,0,2.0,5,2,2.5,2.4,6
+bajaj-finserv,Bajaj Finserv,BAJAJFINSV.NS,India,financial-services,31.7,2025,14.35,17.9,5.4,17.0,,False,39.82,6.1,99,,,3,,0,5.0,,0,2.5,3.5,4
+texas-instruments,Texas Instruments,TXN,USA,semiconductors|tech|tech-hardware,247.3,2025,17.68,4.1,13.0,-4.1,10.7,True,32.29,17.8,4.2,-0.22,1.05,2,3,1,4.2,3,1,2.49,2.34,6
+pepsico,Pepsico,PEP,USA,beverages,182.1,2025,93.92,5.9,2.3,2.8,8.2,True,10.91,2.1,5.22,-0.29,4.21,1,3,1,3.2,3,4,2.49,1.94,6
+lowes-companies,Lowe's Companies,LOW,USA,retail,128.7,2025,83.67,3.0,-3.1,-4.6,7.8,True,10.94,3.1,4.92,-5.16,5.98,1,2,1,3.2,5,4,2.49,2.14,6
+mitsubishi-corporation,Mitsubishi Corporation,8058.T,Japan,conglomerate,119.7,2025,124.19,-2.0,-3.9,-4.3,6.0,True,7.48,5.8,2.98,-2.92,7.1,0,2,2,3.2,5,5,2.49,1.74,6
+norfolk-southern,Norfolk Southern,NSC,USA,railways,72.5,2025,12.18,4.5,0.5,-1.5,12.8,True,30.09,15.7,7.21,-2.52,2.98,1,3,0,4.2,5,2,2.49,2.34,6
+luxshare-precision,Luxshare Precision,002475.SZ,China,,53.0,2025,47.5,27.3,29.0,15.2,4.1,False,6.41,0.8,99,0.82,-0.16,5,2,0,3.2,2,0,2.49,3.94,6
+astellas-pharma,Astellas Pharma,4503.T,Japan,pharmaceuticals|biotech,31.5,2025,12.76,1.1,20.4,6.2,11.9,True,2.56,10.2,4.08,-1.46,3.33,2,3,1,2.2,4,3,2.49,2.74,6
+cez-group,ČEZ Group,CEZ.PR,Czech Republic,electricity|oil-gas|energy,31.3,2025,16.17,10.0,13.3,7.9,16.0,True,24.98,30.0,156.7,0.0,0.23,3,4,0,3.2,3,0,2.49,3.14,6
+enel,Enel,ENEL.MI,Italy,electricity|utilities|energy,107.0,2025,94.38,3.4,14.9,-14.4,5.2,True,16.66,10.7,11.7,0.0,5.95,2,2,0,3.4,3,4,2.48,2.68,6
+murata-seisakusho,Murata Manufacturing (Murata Seisakusho),6981.T,Japan,tech|tech-hardware|electronics,60.7,2025,11.63,-4.0,7.3,-7.9,12.2,True,17.46,9.3,-1,-0.6,2.95,0,3,5,3.4,4,2,2.48,1.68,6
+rockwell-automation,Rockwell Automation,ROK,USA,,42.8,2025,8.34,5.7,0.9,2.4,12.5,True,12.86,10.3,2.34,0.0,3.18,1,3,2,3.4,3,3,2.48,2.28,6
+quanta-services,Quanta Services,PWR,USA,engineering,91.0,2025,28.48,20.5,20.3,18.6,5.8,True,4.88,1.0,3.68,1.49,1.78,4,2,2,2.6,2,1,2.47,3.22,6
+loblaw-companies,Loblaw Companies,L.TO,Canada,retail,56.6,2025,46.56,2.4,9.9,3.8,6.8,True,5.76,1.2,3.37,-3.58,5.86,1,2,2,2.6,5,4,2.47,2.22,6
+global-unichip-corp,Global Unichip Corp.,3443.TW,Taiwan,semiconductors|tech|tech-hardware,26.6,2024,0.77,17.8,-8.3,12.6,,False,16.22,10.7,-1,0.0,,2,,5,3.4,3,0,2.47,2.68,5
+abb-india,ABB India,ABB.NS,India,engineering,17.0,2025,1.42,13.0,-0.7,10.2,,False,17.07,10.2,-1,0.0,,2,,5,3.4,3,0,2.47,2.68,5
+tjx-companies,TJX Companies,TJX,USA,retail,146.2,2025,56.36,6.2,4.0,5.1,6.9,True,11.5,11.2,1.77,-1.55,2.87,2,2,3,2.8,4,2,2.46,2.36,6
+air-liquide,Air Liquide,AI.PA,France,chemicals,128.2,2025,31.65,4.7,12.4,-0.5,10.2,True,18.12,5.1,3.15,3.93,2.45,2,3,2,3.8,1,2,2.46,2.56,6
+synopsys,Synopsys,SNPS,USA,semiconductors|software|tech|tech-hardware|electronics,84.4,2025,7.05,13.9,15.1,11.6,22.0,True,19.75,5.6,8.45,4.84,1.6,3,4,0,3.8,0,1,2.46,2.96,6
+softbank-corp,SoftBank Corp.,9434.T,Japan,telecom,71.7,2025,46.33,-0.6,11.0,1.6,8.9,False,13.45,3.0,6.87,,5.78,1,3,0,3.8,,4,2.46,2.46,5
+nexon,Nexon,3659.T,Japan,tech|video-games|entertainment,16.6,2025,3.17,2.8,8.6,6.2,,False,29.56,19.8,-1,-2.13,,1,,5,3.6,5,0,2.46,2.22,5
+occidental-petroleum,Occidental Petroleum,OXY,USA,oil-gas|energy,52.8,2025,21.59,3.9,-19.2,-16.2,19.0,True,14.13,24.4,5.21,1.05,7.78,0,4,1,3.0,2,5,2.45,1.9,6
+tesla,Tesla,TSLA,USA,tech|artificial-intelligence|electric-vehicles|automakers|manufacturing|autonomous-driving,1371.9,2025,94.83,24.6,-2.9,5.2,4.9,True,5.92,11.2,-1,2.32,0.45,4,2,5,2.2,1,0,2.44,2.44,6
+paccar,Paccar,PCAR,USA,manufacturing,56.3,2025,28.44,8.7,-15.5,-0.4,11.4,True,10.63,6.1,2.54,8.87,6.52,1,3,2,3.2,0,5,2.44,2.44,6
+naura-technology-group,NAURA Technology Group,002371.SZ,China,semiconductors|tech|tech-hardware|manufacturing,60.3,2025,5.63,43.4,37.6,38.2,-0.1,False,14.85,8.8,-1,8.0,-0.03,5,0,5,3.4,0,0,2.43,3.98,6
+titan-company,Titan Company,TITAN.NS,India,luxury-goods,46.1,2024,6.96,18.3,21.9,21.1,,False,9.08,4.9,99,0.0,,4,,0,3.2,3,0,2.43,3.44,5
+amadeus-it-group,Amadeus IT Group,AMS.MC,Spain,software|tech|travel,28.2,2025,7.5,24.7,13.5,16.9,,False,27.62,31.6,99,0.0,,4,,0,3.2,3,0,2.43,3.64,5
+toyota,Toyota,TM,Japan,automakers|manufacturing,243.0,2025,320.43,2.9,7.6,7.5,4.3,True,13.35,5.6,16.65,-1.17,4.91,1,2,0,3.8,4,4,2.41,2.06,6
+hindustan-unilever,Hindustan Unilever,HINDUNILVR.NS,India,consumer-goods|food,56.3,2025,7.15,4.3,-2.5,-0.6,,False,23.82,1.4,-1,-0.09,,1,,5,4.4,3,0,2.41,2.18,5
+fedex,FedEx,FDX,USA,transportation|delivery,70.4,2025,87.93,4.9,0.3,-2.0,3.3,True,6.19,2.7,10.7,-2.42,4.23,1,2,0,3.2,5,4,2.39,2.34,6
+energy-transfer-partners,Energy Transfer LP,ET,USA,oil-gas|energy,65.1,2025,85.54,17.0,3.5,-1.6,7.2,True,7.08,3.4,17.44,4.98,5.91,3,2,0,3.2,0,4,2.39,3.34,6
+htsc,Huatai Securities,601688.SS,China,financial-services,23.4,2024,5.44,11.3,13.6,-0.1,,False,49.27,9.9,99,,,3,,0,4.6,,0,2.39,3.42,4
+shionogi,Shionogi,4507.T,Japan,pharmaceuticals|biotech,17.7,2025,3.1,1.6,9.9,-3.5,,False,45.81,14.0,-1,,,1,,5,4.6,,0,2.39,2.42,4
+royal-caribbean,Royal Caribbean Group,RCL,USA,travel,87.5,2025,17.93,52.0,8.8,26.6,7.7,True,24.38,367.7,17.05,3.26,1.41,5,2,0,2.4,1,1,2.38,3.68,6
+volvo,Volvo Group,VOLV-A.ST,Sweden,manufacturing,66.4,2025,52.11,4.7,9.1,4.6,4.8,True,9.89,3.2,6.37,,4.46,2,2,0,3.2,,4,2.38,2.84,5
+labcorp,LabCorp,LH,USA,pharmaceuticals|biotech,30.6,2025,13.95,-0.0,7.2,-2.1,8.5,False,7.94,17.3,4.96,-3.17,3.94,1,3,1,2.4,5,3,2.38,2.28,6
+on-semiconductor,ON Semiconductor,ON,USA,semiconductors|tech|electronics,24.2,2025,6.0,2.7,-15.3,-10.4,15.2,True,3.37,28.3,0.6,-0.49,5.87,0,4,4,1.4,3,4,2.38,1.68,6
+samsung,Samsung,005930.KS,S. Korea,semiconductors|tech|tech-hardware|electronics|manufacturing|conglomerate,915.6,2025,232.01,1.3,13.2,-1.1,4.4,False,14.83,14.8,-1,,2.87,1,2,5,3.4,,2,2.37,1.58,5
+cvs-health,CVS Health,CVS,USA,healthcare|pharmaceuticals|retail,105.9,2025,402.07,8.4,7.8,7.6,2.2,True,0.53,3.1,9.16,-0.62,7.37,2,1,0,2.6,4,5,2.37,2.62,6
+dnb,DNB,DNB.OL,Norway,financial-services,46.5,2025,9.02,6.4,18.1,10.0,,False,59.7,5.7,99,-1.19,,2,,0,5.0,4,0,2.37,2.8,5
+celltrion,Celltrion,068270.KS,S. Korea,pharmaceuticals|biotech,37.9,2025,2.89,11.2,19.4,16.9,16.5,True,29.53,21.1,4.84,12.09,0.99,3,4,1,3.6,0,0,2.37,3.22,6
+flex,Flex,FLEX,Singapore,electronics|manufacturing,24.8,2025,25.81,1.3,-2.3,-0.3,2.7,True,3.96,1.4,1.73,-6.36,4.3,1,1,3,2.6,5,4,2.37,2.42,6
+ihh-healthcare,IHH Healthcare,Q0F.SI,Malaysia,healthcare,16.1,2025,6.36,13.9,16.5,15.9,7.3,True,,,6.55,0.14,3.26,3,2,0,,3,3,2.37,2.8,5
+iberdrola,Iberdrola,IBE.MC,Spain,electricity|utilities|energy,165.7,2025,53.51,5.6,14.9,-2.6,9.4,True,18.37,6.7,13.3,1.02,2.86,2,3,0,3.8,2,2,2.36,2.36,6
+starbucks,Starbucks,SBUX,USA,beverages,118.5,2025,37.18,9.6,2.8,4.9,8.7,True,6.74,11.7,9.58,-0.69,2.06,2,3,0,2.8,4,2,2.36,2.36,6
+kddi,KDDI,9433.T,Japan,telecom,64.4,2025,39.48,-4.1,3.9,-4.1,14.1,True,18.39,3.0,6.62,-0.98,5.91,0,3,0,3.8,4,4,2.36,1.96,6
+infineon,Infineon,IFX.DE,Germany,semiconductors|tech|tech-hardware,64.0,2025,17.21,11.4,3.3,7.3,8.2,True,9.38,14.7,4.13,0.0,2.6,2,3,1,2.8,3,2,2.36,2.56,6
+argenx,Argenx,ARGX,Netherlands,pharmaceuticals|biotech,72.8,2025,4.15,147.4,89.9,110.5,-7.6,False,30.78,208.3,-1,5.4,0.93,5,0,5,3.0,0,0,2.35,3.9,6
+lafargeholcim,Holcim Group,HOLN.SW,Switzerland,,49.0,2025,19.86,-5.4,-32.1,-14.3,13.6,True,5.94,9.7,1.9,-1.7,4.45,0,3,3,2.2,4,4,2.34,1.64,6
+tdk,TDK,6762.T,Japan,electronics,29.1,2025,15.98,4.0,13.4,-1.3,,False,10.79,3.1,-1,,,2,,5,3.2,,0,2.34,2.64,4
+avic-shenyang-aircraft-company-limited,AVIC Shenyang Aircraft Company Limited,600760.SS,China,aerospace|defense,18.3,2024,5.91,11.5,-9.2,3.8,,False,9.15,3.7,-1,,,2,,5,3.2,,0,2.34,2.64,4
+wistron-corporation,Wistron Corporation,3231.TW,Taiwan,electronics|manufacturing,16.2,2025,71.02,19.6,118.0,29.6,,False,3.49,1.6,99,2.4,,5,,0,2.6,1,0,2.34,4.02,5
+petro-china,PetroChina,0857.HK,China,oil-gas|energy,218.0,2025,409.44,-0.1,1.7,-4.5,4.5,True,,,,,7.88,1,2,,,,5,2.33,1.4,3
+yageo,Yageo,2327.TW,Taiwan,electronics|manufacturing,22.9,2025,4.29,12.9,13.5,2.3,,False,25.57,2.4,99,,,3,,0,4.4,,0,2.33,3.38,4
+kering,Kering,KER.PA,France,luxury-goods,22.3,2025,17.24,1.4,-3.7,-7.6,11.0,True,7.33,19.2,3.54,0.0,11.98,0,3,2,2.4,3,5,2.33,1.98,6
+lattice-semiconductor,Lattice Semiconductor,LSCC,USA,semiconductors|tech|tech-hardware|manufacturing,19.8,2025,0.52,5.1,2.7,-7.5,27.6,True,2.56,26.6,-1,0.0,0.67,1,5,5,1.4,3,0,2.33,1.78,6
+elevance-health,Elevance Health,ELV,USA,healthcare|insurance,81.8,2025,199.12,10.3,12.5,8.3,2.7,True,3.37,2.4,7.1,-1.73,3.88,3,1,0,2.6,4,3,2.32,2.92,6
+lenovo,Lenovo,0992.HK,Hong Kong,tech|tech-hardware|electronics,30.1,2025,69.08,6.4,21.5,-1.2,2.7,True,,,0.86,0.64,2.48,3,1,4,,2,2,2.31,2.7,5
+mongodb,MongoDB,MDB,USA,software|tech,21.0,2025,2.01,36.6,19.2,31.9,3.8,False,-6.16,28.8,-1,6.2,0.57,5,2,5,0.8,0,0,2.31,3.66,6
+seagate,Seagate Technology,STX,Ireland,tech|tech-hardware|electronics,116.8,2025,9.1,-2.8,38.9,-7.9,9.2,True,16.63,23.3,5.4,-3.43,0.7,2,3,1,3.0,5,0,2.3,2.2,6
+adani-energy-solutions,Adani Energy Solutions,ADANIENSOL.NS,India,electricity|energy,17.5,2024,2.59,11.5,43.9,21.3,,False,10.88,6.7,99,1.08,,4,,0,3.2,2,0,2.3,3.64,5
+arm-holdings,Arm Holdings,ARM,UK,semiconductors|tech|tech-hardware,165.3,2025,4.67,,26.6,,15.4,False,,,,,0.11,,4,,,,0,2.29,0.4,2
+itochu-shoji,Itōchū Shōji,8001.T,Japan,conglomerate,98.4,2025,98.22,-0.8,6.0,-0.9,5.6,True,7.84,4.4,5.29,0.0,5.22,1,2,1,3.2,3,4,2.29,2.14,6
+enterprise-products,Enterprise Products,EPD,USA,oil-gas|energy,79.1,2025,52.6,14.1,-6.4,-3.3,6.9,True,11.22,2.0,11.4,-0.18,3.75,2,2,0,3.2,3,3,2.29,2.74,6
+larsen-and-toubro,Larsen & Toubro,LT.NS,India,construction|engineering|conglomerate,61.1,2025,29.92,9.2,12.8,13.2,8.2,False,9.28,0.3,99,-0.43,,3,3,0,3.2,3,0,2.29,2.94,6
+alimentation-couche-tard,Alimentation Couche-Tard,ATD.TO,Canada,retail,53.8,2025,72.86,6.1,5.2,5.1,3.8,True,,,4.31,,5.04,2,2,1,,,4,2.29,2.2,4
+mercedes-benz-group,Mercedes-Benz,MBG.DE,Germany,automakers|manufacturing|autonomous-driving,37.0,2025,155.32,-3.9,2.5,-1.2,8.6,True,4.75,8.8,5.59,-1.96,39.75,0,3,1,2.2,4,5,2.29,1.94,6
+illumina,Illumina,ILMN,USA,biotech|manufacturing,30.6,2025,4.34,6.0,-0.7,-1.8,14.6,True,25.01,119.6,1.22,1.39,3.04,1,3,3,2.4,2,3,2.28,2.28,6
+foxconn-industrial-internet,Foxconn Industrial Internet,601138.SS,China,networking-hardware|manufacturing|telecom-equipment,111.5,2025,129.06,14.3,54.6,20.3,2.6,False,4.55,0.8,99,-0.02,-1.54,5,1,0,2.6,3,0,2.27,3.62,6
+byd,BYD,002594.SZ,China,electric-vehicles|automakers|manufacturing,99.2,2025,114.92,37.3,7.9,23.2,0.1,False,4.94,4.3,99,0.0,-14.07,5,1,0,2.6,3,0,2.27,3.62,6
+target,Target,TGT,USA,retail,75.2,2025,106.57,6.4,-0.8,0.2,2.1,False,4.94,5.3,3.38,-2.09,5.95,1,1,2,2.6,5,4,2.27,2.22,6
+marvell,Marvell Technology,MRVL,USA,semiconductors|tech|tech-hardware|manufacturing,132.5,2025,5.77,,4.7,8.9,20.4,True,-15.51,16.9,2.43,0.0,1.05,,4,2,1.2,3,1,2.25,0.94,5
+freeport-mcmoran,Freeport-McMoRan,FCX,USA,mining,73.7,2025,25.91,12.8,1.8,4.4,5.2,True,26.01,10.1,4.98,-0.28,1.51,2,2,1,4.0,3,1,2.25,2.7,6
+general-electric,General Electric,GE,USA,aerospace|conglomerate,349.0,2025,45.85,-10.4,18.5,-15.7,10.2,True,21.81,39.6,1.11,-0.74,2.08,0,3,3,3.2,4,2,2.24,1.04,6
+carvana,Carvana,CVNA,USA,internet|e-commerce,81.4,2025,20.32,29.5,48.6,14.3,5.7,True,-4.38,24.2,3.59,14.68,1.09,5,2,2,1.2,0,1,2.24,3.44,6
+beigene,BeOne Medicines,ONC,USA,pharmaceuticals|biotech,50.3,2025,5.34,76.8,40.2,55.7,-23.0,False,7.8,146.3,-1,3.92,1.87,5,0,5,1.2,1,1,2.24,3.64,6
+cloudflare,Cloudflare,NET,USA,software|internet|tech|it-security,119.7,2025,2.17,38.1,29.8,30.5,11.9,True,-4.28,33.5,8.93,,0.24,5,3,0,0.8,,0,2.23,3.26,5
+targa-resources,Targa Resources,TRGP,USA,oil-gas|energy,65.9,2025,17.03,15.6,3.9,-6.6,4.2,True,14.6,12.0,29.71,-0.93,0.89,3,2,0,3.4,4,0,2.23,2.98,6
+china-cssc,China State Shipbuilding Corporation (CSSC),600150.SS,China,defense|manufacturing|shipbuilding,41.1,2024,10.91,16.2,3.8,5.6,,False,4.08,3.5,-1,9.17,,3,,5,2.6,0,0,2.21,2.82,5
+china-galaxy-securities,China Galaxy Securities,601881.SS,China,financial-services,18.0,2023,2.64,13.7,,7.6,,False,43.02,12.8,99,2.82,,3,,0,4.6,1,0,2.21,3.42,5
+oracle,Oracle,ORCL,USA,software|tech|artificial-intelligence,301.7,2025,57.4,8.0,8.4,10.6,12.9,False,24.67,14.1,99,-0.48,-0.13,2,3,0,4.0,3,0,2.2,2.0,6
+synchrony,Synchrony Financial,SYF,USA,financial-services,19.8,2025,14.98,6.1,7.2,8.7,,False,30.85,32.7,99,-9.1,,2,,0,3.8,5,0,2.2,2.76,5
+johnson-controls,Johnson Controls,JCI,Ireland,conglomerate,80.9,2025,23.6,1.1,2.8,-2.3,6.6,True,8.34,6.1,4.48,-3.26,2.62,1,2,1,3.2,5,2,2.19,1.94,6
+nec-corp,NEC Corp,6701.T,Japan,tech|electronics,45.6,2025,22.84,-4.5,-0.6,-2.7,5.0,True,7.0,2.2,0.37,0.0,3.19,0,2,4,3.2,3,3,2.19,1.74,6
+fujitsu,Fujitsu,6702.T,Japan,it-services|professional-services,42.9,2025,23.68,-8.0,-4.5,-7.0,3.8,True,7.7,5.2,0.04,0.0,3.93,0,2,4,3.2,3,3,2.19,1.74,6
+lpl-financial,LPL Financial,LPLA,USA,financial-services,19.8,2025,16.99,23.7,37.2,25.5,-2.3,False,6.77,7.6,99,0.19,-4.96,5,0,0,3.2,3,0,2.19,4.14,6
+corning,Corning,GLW,USA,,86.6,2025,15.63,6.7,19.1,3.3,7.1,True,15.28,10.6,4.89,2.26,1.63,3,2,1,3.4,1,1,2.18,2.88,6
+unity-software,Unity Software,U,USA,software|tech|video-games,23.5,2025,1.85,19.1,2.0,10.0,15.3,True,-21.37,42.1,0.43,9.24,1.72,3,4,4,0.4,0,1,2.18,2.68,6
+costco,Costco,COST,USA,retail,475.1,2025,275.24,10.5,8.2,6.6,2.7,True,3.93,0.5,-1,0.0,1.65,2,1,5,2.6,3,1,2.17,1.82,6
+grupo-acs,Grupo ACS,ACS.MC,Spain,construction|engineering,24.0,2025,72.35,13.9,28.8,,,False,3.33,3.1,99,,,4,,0,2.6,,0,2.17,3.52,4
+kimberly-clark,Kimberly-Clark,KMB,USA,consumer-goods|manufacturing,64.3,2025,16.45,-3.0,-18.0,-6.6,12.0,True,14.03,4.9,4.03,-0.6,2.55,0,3,1,3.8,4,2,2.16,1.76,6
+adani-power,Adani Power,ADANIPOWER.NS,India,electricity|energy,39.4,2024,6.54,11.4,16.6,27.4,,False,47.69,36.4,99,,,3,,0,3.8,,0,2.16,3.26,4
+saudi-electricity,Saudi Electricity,5110.SR,S. Arabia,electricity|energy,17.4,2025,27.28,8.3,15.3,12.4,,False,18.86,11.8,99,0.05,,3,,0,3.4,3,0,2.16,3.18,5
+maaden,Ma'aden,1211.SR,S. Arabia,mining,60.1,2025,10.29,15.7,18.7,-1.3,,False,26.0,23.5,99,9.54,,4,,0,3.6,0,0,2.15,3.52,5
+bajaj-finance,Bajaj Finance,BAJFINANCE.NS,India,financial-services,73.4,2025,8.15,18.4,23.6,25.1,-111.7,False,53.23,20.2,99,0.33,-10.95,4,0,0,4.2,3,0,2.14,3.64,6
+neste,Neste,NESTE.HE,Finland,oil-gas|energy|engineering,18.4,2025,22.34,9.1,4.0,-6.8,2.2,False,1.05,13.5,4.55,0.0,5.36,2,1,1,2.2,3,4,2.14,2.84,6
+cardinal-health,Cardinal Health,CAH,USA,healthcare,61.5,2025,222.58,7.8,-1.9,7.1,1.1,True,0.94,1.4,2.51,-4.53,3.01,1,1,2,2.6,5,3,2.12,2.12,6
+sofi,SoFi,SOFI,USA,internet|tech|banks|financial-services,16.4,2025,3.61,38.4,35.1,31.9,-167.9,False,14.55,63.4,-1,8.45,-24.35,5,0,5,1.8,0,0,2.11,3.86,6
+unimicron,Unimicron,3037.TW,Taiwan,tech|tech-hardware|electronics,33.4,2024,3.58,6.0,7.2,-1.4,,False,6.35,22.0,-1,0.81,,2,,5,2.4,2,0,2.1,2.48,5
+dr-sulaiman-al-habib-medical-services-group,Dr. Sulaiman Al Habib Medical Services Group Company,4013.SR,S. Arabia,healthcare|medical-care,19.4,2024,2.98,17.6,17.8,15.6,-7.7,False,21.54,3.6,99,,-1.18,4,0,0,4.4,,0,2.09,3.88,5
+gree-electric-appliances,Gree Electric Appliances,000651.SZ,China,electronics|manufacturing,32.8,2024,26.39,-1.8,-8.4,-3.5,,False,19.42,5.3,-1,-1.76,,0,,5,3.8,4,0,2.08,1.76,5
+nebius-group,Nebius Group,NBIS,Netherlands,software|internet|tech,26.4,2025,0.53,-29.0,350.9,-57.9,-391.9,False,,,,,-13.96,5,0,,,,0,2.08,3.5,3
+viatris,Viatris,VTRS,USA,pharmaceuticals|biotech,22.4,2025,14.3,3.7,-2.7,-4.2,14.2,True,-25.63,42.9,6.9,-1.06,8.66,1,3,0,0.4,4,5,2.08,2.08,6
+tc-energy,TC Energy,TRP,Canada,oil-gas|energy|transportation,68.8,2025,11.13,1.8,16.0,0.3,6.4,False,35.72,39.0,29.12,2.04,2.2,2,2,0,3.8,1,2,2.06,2.76,6
+mitsubishi-heavy-industries,Mitsubishi Heavy Industries,7011.T,Japan,manufacturing,63.9,2025,33.53,-2.3,9.0,1.9,2.7,False,9.54,8.2,1.63,0.0,3.03,1,1,3,2.8,3,3,2.06,2.16,6
+dte-energy,DTE Energy,DTE,USA,electricity|utilities|energy,28.4,2025,15.81,5.4,26.9,-6.3,,False,16.48,10.0,99,1.03,,3,,0,3.4,2,0,2.04,3.18,5
+amazon,Amazon,AMZN,USA,internet|tech|e-commerce|retail,2703.1,2025,716.92,13.2,12.4,11.7,3.9,True,13.57,14.7,8.6,0.94,0.28,3,2,0,3.4,2,0,2.03,2.18,6
+vingroup-company,Vingroup Company,VIC.VN,Vietnam,conglomerate,71.4,2025,12.65,21.5,70.5,43.2,-21.0,False,16.64,12.2,99,2.48,-0.37,5,0,0,3.4,1,0,2.03,3.98,6
+foxconn,Foxconn (Hon Hai Precision Industry),2317.TW,Taiwan,tech|tech-hardware|electronics|manufacturing,90.7,2025,259.35,6.3,23.9,6.2,2.2,True,3.62,0.8,5.08,0.2,1.87,3,1,1,2.6,3,1,2.02,2.72,6
+hitachi-energy-india,Hitachi Energy India,POWERINDIA.NS,India,electricity|energy,15.2,2024,0.71,12.1,24.6,3.5,,False,4.35,2.8,99,2.76,,4,,0,2.6,1,0,2.02,3.52,5
+shengyi-technology-sytech,Shengyi Technology (SYTECH),600183.SS,China,electronics|manufacturing,23.8,2024,2.83,8.3,21.5,-3.4,,False,10.14,8.7,99,0.09,,3,,0,2.8,3,0,2.01,3.06,5
+tech-mahindra,Tech Mahindra,TECHM.NS,India,it-services|professional-services,19.1,2024,6.24,3.9,-2.3,3.1,,False,6.2,10.5,-1,0.23,,1,,5,2.8,3,0,2.01,2.06,5
+brookfield-infrastructure-partners,Brookfield Infrastructure Partners,BIP,Bermuda,,53.2,2025,23.1,21.1,9.8,17.0,2.4,False,13.51,19.6,99,0.89,-0.1,4,1,0,3.0,2,0,2.0,3.4,6
+sandoz-group,Sandoz Group,SDZ.SW,Switzerland,pharmaceuticals|biotech,42.1,2025,11.15,,7.4,6.2,4.1,False,,,3.59,,2.61,,2,2,,,2,2.0,1.0,3
+microchip-technology,Microchip Technology,MCHP,USA,semiconductors|tech|tech-hardware,31.5,2025,4.4,-3.6,-42.3,-13.6,29.6,True,6.6,30.2,6.33,-0.37,2.45,0,5,0,2.0,3,2,2.0,1.6,6
+edp-renovaveis,EDP Renováveis,EDPR.LS,Spain,electricity|utilities|renewable-energy|energy,15.7,2023,3.16,9.8,26.4,16.7,,False,24.98,26.3,99,,,3,,0,3.2,,0,1.99,3.14,4
+micron-technology,Micron Technology,MU,USA,semiconductors|tech|tech-hardware,818.9,2025,37.38,11.8,48.9,6.7,-11.5,False,25.83,67.5,2.95,0.18,0.2,4,0,2,2.4,3,0,1.98,2.68,6
+walmart,Walmart,WMT,USA,retail,989.1,2025,680.99,5.4,5.1,5.9,2.1,True,3.86,1.1,2.37,-1.09,1.28,2,1,2,2.6,4,1,1.97,1.82,6
+wolters-kluwer,Wolters Kluwer,WKL.AS,Netherlands,software|tech,22.5,2025,7.19,4.9,16.9,7.2,,False,26.92,7.5,99,,,2,,0,4.4,,0,1.97,2.88,4
+jacobs-engineering,Jacobs Engineering,J,USA,engineering|professional-services,17.4,2025,12.03,-2.4,4.6,-6.9,6.1,True,4.52,2.2,2.41,-1.73,3.48,0,2,2,2.6,4,3,1.97,1.82,6
+reliance-industries,Reliance Industries,RELIANCE.NS,India,conglomerate,186.8,2025,114.68,7.1,4.5,6.5,0.6,False,13.28,2.8,6.79,1.32,2.43,2,1,0,3.8,2,2,1.96,2.36,6
+ups,United Parcel Service,UPS,USA,transportation|delivery,93.1,2025,88.66,0.9,-2.6,-4.0,5.9,True,9.23,8.7,3.83,,5.12,0,2,2,2.8,,4,1.96,1.56,5
+bayer,Bayer,BAYN.DE,Germany,pharmaceuticals|biotech|chemicals,57.1,2025,53.54,1.0,10.4,-0.5,7.5,True,-6.87,16.1,8.65,0.0,7.08,1,2,0,1.2,3,5,1.94,2.04,6
+northern-trust,Northern Trust,NTRS,USA,financial-services,28.3,2025,8.09,5.8,-2.5,6.1,,False,28.93,10.4,99,-2.09,,1,,0,4.0,5,0,1.94,2.3,5
+charles-river-laboratories,Charles River Laboratories,CRL,USA,biotech,15.7,2025,4.02,6.5,-0.9,0.3,11.4,True,-2.48,18.1,4.54,-0.21,3.3,1,3,1,1.2,3,3,1.94,2.04,6
+revvity,Revvity,RVTY,USA,biotech|diagnostics,16.5,2025,2.86,-5.5,3.7,-4.8,12.6,True,9.39,24.8,4.85,0.0,3.09,0,3,1,2.4,3,3,1.93,1.78,6
+phillips-66,Phillips 66,PSX,USA,oil-gas|energy,95.5,2025,132.38,15.6,-7.5,-8.0,2.3,True,4.09,7.0,6.82,-1.44,2.86,2,1,0,2.6,4,2,1.92,2.32,6
+sobi,Swedish Orphan Biovitrum,SOBI.ST,Sweden,pharmaceuticals|biotech,17.2,2024,2.45,10.2,16.7,11.7,,False,16.93,14.3,99,2.53,,3,,0,3.4,1,0,1.91,3.18,5
+glencore,Glencore,GLCNF,Switzerland,energy|mining,72.4,2025,247.53,11.7,7.2,-1.1,1.6,False,0.13,9.4,99,-2.25,-0.4,3,1,0,2.2,5,0,1.89,2.74,6
+china-international-capital-corporation,China International Capital Corporation,601995.SS,China,financial-services,30.9,2025,5.73,1.8,35.5,2.7,,False,,,,,,3,,,,,0,1.88,2.5,2
+philips,Philips,PHG,Netherlands,electronics,27.5,2025,20.95,-2.7,11.7,3.1,6.6,True,6.63,16.3,5.86,1.3,3.86,1,2,1,2.4,2,3,1.88,2.28,6
+torrent-pharmaceuticals,Torrent Pharmaceuticals,TORNTPHARM.NS,India,pharmaceuticals|biotech,20.4,2025,1.43,6.4,8.3,7.8,,False,23.62,9.1,99,,,2,,0,4.0,,0,1.86,2.8,4
+coloplast,Coloplast,COLO-B.CO,Denmark,medical-devices,15.4,2024,3.96,7.6,9.1,8.5,,False,23.66,8.4,99,,,2,,0,4.0,,0,1.86,2.8,4
+power-assets,Power Assets,0006.HK,Hong Kong,electricity|utilities,18.2,2025,0.88,1.4,1.1,4.6,,False,93.36,8.3,99,0.0,,1,,0,4.6,3,0,1.84,2.42,5
+lonza,Lonza,LONN.SW,Switzerland,pharmaceuticals|biotech,56.1,2025,8.25,10.0,13.3,7.0,-3.0,False,16.86,11.5,99,-1.17,-0.49,3,0,0,3.4,4,0,1.83,2.98,6
+entegris,Entegris,ENTG,USA,semiconductors|tech,20.8,2025,3.2,11.4,-1.4,-0.9,9.0,True,7.96,15.9,8.66,2.9,1.91,2,3,0,2.4,1,1,1.83,2.58,6
+fresenius,Fresenius,FRE.DE,Germany,healthcare,30.9,2025,26.87,-9.6,18.3,-15.0,6.0,True,9.57,6.1,7.04,,5.58,0,2,0,3.2,,4,1.82,2.04,5
+aristocrat,Aristocrat,ALL.AX,Australia,video-games|entertainment,26.4,2025,4.16,7.0,-8.8,5.1,,False,28.88,9.1,99,-0.63,,1,,0,4.0,4,0,1.81,2.3,5
+sgs,SGS,SGSN.SW,Switzerland,diagnostics|professional-services,23.4,2025,8.77,6.7,16.6,6.9,,False,13.85,2.3,99,,,2,,0,3.8,,0,1.8,2.76,4
+lens-technology,Lens Technology,300433.SZ,China,electronics|manufacturing,18.6,2024,9.7,17.5,26.3,11.4,,False,5.51,10.7,99,4.7,,4,,0,2.2,0,0,1.8,3.44,5
+advantech,Advantech,2395.TW,Taiwan,tech,17.8,2024,1.85,1.0,-10.6,-4.1,,False,18.36,3.1,-1,,,0,,5,3.8,,0,1.8,1.76,4
+wec-energy,WEC Energy Group,WEC,USA,electricity|utilities|energy,38.8,2025,9.8,6.2,14.0,0.7,0.2,False,26.21,6.4,99,0.64,-2.62,2,1,0,4.4,2,0,1.78,2.88,6
+coherent,Coherent Corp.,COHR,USA,semiconductors|tech|tech-hardware,46.9,2025,5.81,19.5,23.4,20.5,3.8,True,1.62,18.2,14.41,8.45,0.41,4,2,0,1.8,0,0,1.76,3.16,6
+sonova,Sonova,SOON.SW,Switzerland,medical-devices,20.6,2025,4.08,6.1,1.5,3.9,,False,18.94,5.2,99,-1.37,,1,,0,3.8,4,0,1.76,2.26,5
+elia-group,Elia Group,ELI.BR,Belgium,electricity|energy,16.9,2025,5.22,13.9,33.1,5.8,-82.3,False,19.54,5.2,99,7.79,-18.12,4,0,0,3.8,0,0,1.76,3.76,6
+sinopec,Sinopec,600028.SS,China,oil-gas|energy,101.2,2025,397.88,4.3,-5.6,-6.1,0.8,True,,,,,4.08,1,1,,,,4,1.75,1.5,3
+natera,Natera,NTRA,USA,diagnostics,41.3,2025,2.31,42.6,35.9,41.1,-5.9,False,-11.63,64.1,-1,8.78,0.26,5,0,5,0.0,0,0,1.75,3.3,6
+rocket-lab-usa,Rocket Lab,RKLB,USA,aerospace,38.1,2025,0.6,76.3,38.0,41.8,-47.6,False,-37.54,163.1,-1,4.94,-0.84,5,0,5,0.0,0,0,1.75,3.5,6
+lg-electronics,LG Electronics,066570.KS,S. Korea,tech|tech-hardware|electronics,21.0,2025,62.04,1.3,3.8,-2.1,2.2,True,,,,,5.52,1,1,,,,4,1.75,1.9,3
+e-on,E.ON,EOAN.DE,Germany,electricity|utilities|energy,55.3,2025,92.46,4.3,10.9,-9.3,-1.1,False,3.82,9.0,-1,0.08,-1.99,2,0,5,2.2,3,0,1.74,2.24,6
+nextera-energy,Nextera Energy,NEE,USA,electricity|utilities|renewable-energy|energy,173.6,2025,27.41,8.8,10.7,9.4,,False,16.53,9.4,99,1.3,,2,,0,3.4,2,0,1.73,2.08,5
+china-national-nuclear-power,China National Nuclear Power,601985.SS,China,defense|energy|uranium,29.8,2024,10.73,10.1,1.5,3.5,,False,29.2,5.4,99,4.01,,2,,0,4.4,0,0,1.73,2.88,5
+bloom-energy,Bloom Energy,BE,USA,renewable-energy|energy,53.7,2025,2.02,20.6,37.3,19.1,-9.7,False,-4.17,24.4,2.86,12.09,0.11,5,0,2,1.2,0,0,1.69,3.54,6
+hana-financial-group,Hana Financial Group,086790.KS,S. Korea,financial-services,25.3,2025,10.18,3.1,4.4,3.3,-48.9,False,37.93,9.6,99,-2.09,-9.93,1,0,0,4.6,5,0,1.67,2.42,6
+equinix,Equinix,EQIX,USA,internet|tech|investment|reit|real-estate,97.9,2025,9.22,9.0,5.4,8.3,1.0,False,16.36,7.2,99,1.96,-0.41,2,1,0,3.8,2,0,1.66,2.36,6
+ase-group,ASE Group,ASX,Taiwan,semiconductors|tech,69.3,2025,20.66,4.0,13.7,-1.9,2.9,False,7.95,7.1,99,0.41,-1.03,2,1,0,3.2,3,0,1.64,2.44,6
+ntpc-limited,NTPC Limited,NTPC.NS,India,electricity|utilities|energy,32.8,2025,21.46,6.9,-2.0,0.7,,False,15.3,1.7,99,-0.39,,1,,0,3.8,3,0,1.64,2.26,5
+boe-tech,BOE Technology,000725.SZ,China,electronics|manufacturing,24.1,2024,27.55,10.5,11.9,-6.8,,False,2.56,15.8,99,1.11,,3,,0,1.8,2,0,1.64,2.86,5
+ameren,Ameren,AEE,USA,electricity|energy,30.4,2025,8.8,8.7,15.4,3.4,-14.3,False,18.15,2.4,99,2.38,-2.55,3,0,0,3.8,1,0,1.61,3.26,6
+laurus-labs,Laurus Labs,LAURUSLABS.NS,India,pharmaceuticals|biotech,16.0,2024,0.62,11.5,5.1,-1.6,,False,8.16,20.6,99,0.0,,2,,0,2.4,3,0,1.6,2.48,5
+fortum,Fortum,FORTUM.HE,Finland,electricity|energy,22.0,2025,5.86,-37.3,-2.9,-14.7,13.7,True,18.76,48.7,5.39,0.23,1.82,0,3,1,2.2,3,1,1.59,1.54,6
+mitsubishi-electric,Mitsubishi Electric,6503.T,Japan,electronics|manufacturing,61.1,2025,36.83,-2.4,6.1,0.1,3.2,True,,,,,2.86,1,2,,,,2,1.58,1.5,3
+best-buy,Best Buy,BBY,USA,electronics|retail,20.8,2025,41.53,-1.0,-4.4,-7.1,2.3,True,,,,,6.69,0,1,,,,5,1.58,1.5,3
+computershare,Computershare,CPU.AX,Australia,financial-services,18.7,2025,3.11,14.8,6.9,6.7,,False,,,99,1.44,,3,,0,,2,0,1.58,2.5,4
+hewlett-packard-enterprise,Hewlett Packard Enterprise,HPE,USA,tech|networking-hardware,58.5,2025,34.3,4.9,13.8,6.4,4.6,True,-0.83,13.7,26.46,0.61,1.07,2,2,0,1.6,2,1,1.57,2.22,6
+acwa-power,ACWA POWER Company,2082.SR,S. Arabia,electricity|utilities|renewable-energy|energy,35.3,2025,1.98,8.9,17.9,12.1,-0.3,False,29.92,15.5,200.4,3.5,0.09,3,0,0,3.6,1,0,1.57,3.22,6
+hydro-one,Hydro One,H.TO,Canada,electricity|utilities|energy,24.3,2025,6.6,2.9,11.7,4.8,-1.5,False,17.34,1.5,99,0.0,-0.83,2,0,0,3.8,3,0,1.56,2.76,6
+sdic-power-holdings,SDIC Power Holdings,600886.SS,China,electricity|energy,19.2,2024,8.04,5.6,0.5,5.9,,False,27.16,14.7,99,0.97,,1,,0,4.0,2,0,1.56,2.3,5
+teva-pharmaceutical-industries,Teva Pharmaceutical Industries,TEVA,Israel,pharmaceuticals|biotech,43.6,2025,17.26,0.7,4.3,5.0,5.5,True,7.09,28.3,11.79,0.9,2.64,1,2,0,2.0,2,2,1.55,1.9,6
+eversource-energy,Eversource Energy,ES,USA,electricity|utilities|energy,26.7,2025,13.55,8.8,13.8,3.3,-14.1,False,13.58,18.2,99,1.71,-0.17,3,0,0,3.0,2,0,1.55,3.1,6
+3m,3M,MMM,USA,,96.4,2025,24.95,-5.0,1.5,-10.0,7.9,True,20.68,66.4,5.28,-1.44,1.45,0,2,1,2.4,4,1,1.53,1.18,6
+ppl,PPL,PPL,USA,electricity|energy,25.7,2025,9.04,3.5,6.9,4.6,-9.5,False,25.22,7.1,99,-0.8,-5.46,1,0,0,4.4,4,0,1.53,2.38,6
+nisource,NiSource,NI,USA,electricity|utilities|energy,21.1,2025,6.64,7.2,21.8,4.3,-11.5,False,18.31,4.0,99,4.34,-1.99,3,0,0,3.8,0,0,1.51,3.26,6
+constellation-energy,Constellation Energy,CEG,USA,electricity|utilities|energy,82.4,2025,25.53,6.8,8.3,1.5,-15.8,False,13.75,21.4,4.15,,1.56,2,0,1,3.0,,1,1.5,2.3,5
+nucor,Nucor,NUE,USA,,57.2,2025,32.49,10.0,5.7,-7.8,5.4,False,,,,,-0.33,2,2,,,,0,1.5,1.8,3
+smic,SMIC,0981.HK,China,semiconductors|tech,56.2,2025,9.33,19.0,16.2,8.6,-59.8,False,,,99,0.69,-9.26,4,0,0,,2,0,1.5,2.8,5
+engie,ENGIE,ENGI.PA,France,electricity|utilities|energy,71.8,2025,84.51,4.3,10.0,-5.7,-0.0,False,12.36,13.9,99,0.17,-14.31,2,0,0,3.4,3,0,1.48,2.48,6
+duke-energy,Duke Energy,DUK,USA,electricity|utilities|oil-gas|energy,100.9,2025,32.24,6.2,6.2,3.9,-4.8,False,17.72,3.5,99,1.07,-1.68,2,0,0,3.8,2,0,1.46,2.36,6
+american-electric-power,American Electric Power,AEP,USA,electricity|energy,67.9,2025,21.88,8.0,10.9,3.7,-7.9,False,17.02,5.4,99,1.96,-2.22,2,0,0,3.8,2,0,1.46,2.56,6
+fortis,Fortis,FTS,Canada,electricity|utilities|energy,30.6,2025,8.89,4.9,10.8,3.0,-9.7,False,19.34,3.0,99,1.68,-4.48,2,0,0,3.8,2,0,1.46,2.76,6
+edison-international,Edison International,EIX,USA,electricity|utilities|energy,24.4,2025,19.32,7.3,9.8,3.9,-6.7,False,31.02,27.2,99,0.53,-2.94,2,0,0,3.8,2,0,1.46,2.76,6
+edp-group,EDP Group,EDP.F,Portugal,electricity|utilities|energy,22.9,2025,18.33,3.7,17.7,-6.1,-11.2,False,12.6,4.8,99,1.09,-2.01,2,0,0,3.8,2,0,1.46,2.76,6
+alliant-energy,Alliant Energy,LNT,USA,electricity|utilities|energy,18.8,2025,4.36,5.0,9.6,1.2,-23.0,False,15.15,3.1,99,0.82,-5.91,2,0,0,3.8,2,0,1.46,2.76,6
+ascendis-pharma,Ascendis Pharma,ASND,Denmark,pharmaceuticals|biotech,17.6,2025,0.85,150.6,123.6,148.9,-84.8,False,-29.53,4906.8,5.55,2.89,0.3,5,0,1,0.0,1,0,1.45,3.5,6
+credo-technology,Credo Technology,CRDO,USA,semiconductors|tech|tech-hardware,16.7,2025,0.44,,126.3,60.1,-3.2,False,12.56,55.7,-1,,0.17,,0,5,2.2,,0,1.45,1.44,4
+clp-group,CLP Group,0002.HK,Hong Kong,electricity|energy,25.6,2025,11.31,2.0,-3.4,-4.2,,False,16.13,15.5,99,0.0,,1,,0,3.0,3,0,1.44,2.1,5
+dominion-energy,Dominion Energy,D,USA,electricity|utilities|energy,58.0,2025,16.51,3.1,14.2,-1.3,-39.7,False,21.88,19.5,99,0.97,-12.56,2,0,0,3.6,2,0,1.42,2.52,6
+cms-energy,CMS Energy,CMS,USA,electricity|utilities|energy,22.2,2025,8.54,5.0,13.6,-0.2,-9.5,False,14.62,4.4,99,,-7.16,2,0,0,3.8,,0,1.4,2.76,5
+southern-company,Southern Company,SO,USA,electricity|utilities|oil-gas|energy,109.7,2025,29.55,7.7,10.6,0.3,-4.3,False,16.92,8.4,99,0.93,-2.67,2,0,0,3.4,2,0,1.38,2.28,6
+entergy,Entergy,ETR,USA,electricity|utilities|energy,50.7,2025,12.95,5.1,9.0,-2.0,-7.9,False,17.54,9.8,99,1.92,-5.0,2,0,0,3.4,2,0,1.38,2.48,6
+consolidated-edison,Consolidated Edison,ED,USA,electricity|energy,44.1,2025,16.92,6.7,10.9,2.6,-7.4,False,15.35,10.4,742.81,1.76,0.08,2,0,0,3.4,2,0,1.38,2.48,6
+sse,SSE,SSE.L,UK,electricity|utilities|energy,42.8,2025,13.09,9.2,-0.9,5.0,5.4,False,,,99,1.31,-0.64,2,2,0,,2,0,1.38,1.8,5
+boeing,Boeing,BA,USA,aerospace|manufacturing,125.1,2025,89.46,9.0,34.5,10.3,-6.0,False,2.95,21.3,99,6.3,-1.5,4,0,0,1.8,0,0,1.36,2.96,6
+xcel-energy,Xcel Energy,XEL,USA,electricity|utilities|energy,50.5,2025,14.67,4.9,9.1,-1.4,-23.5,False,12.09,1.6,99,3.58,-13.52,2,0,0,3.8,1,0,1.36,2.56,6
+centerpoint-energy,CenterPoint Energy,CNP,USA,electricity|energy,27.4,2025,9.36,4.8,8.3,0.1,-19.7,False,13.33,5.9,99,3.78,-8.71,2,0,0,3.8,1,0,1.36,2.76,6
+china-state-construction-engineering,China State Construction Engineering,601668.SS,China,construction|engineering,29.2,2024,303.5,8.2,-5.0,1.1,,False,4.66,2.0,99,0.21,,1,,0,2.6,3,0,1.34,2.02,5
+firstenergy,FirstEnergy,FE,USA,electricity|energy,26.8,2025,15.09,6.9,12.0,6.6,-10.1,False,10.33,3.7,99,1.09,-3.75,2,0,0,3.2,2,0,1.34,2.64,6
+insmed,Insmed,INSM,USA,pharmaceuticals|biotech,37.5,2025,0.61,29.8,66.7,35.2,-177.9,False,-209.71,54.5,99,16.0,-2.58,5,0,0,0.4,0,0,1.33,3.58,6
+pseg,PSEG,PEG,USA,electricity|energy,36.7,2025,12.17,4.8,18.3,7.5,-2.5,False,19.51,38.6,925.69,-0.4,0.07,2,0,0,2.6,3,0,1.32,2.52,6
+powergrid-india,Powergrid Corporation of India,POWERGRID.NS,India,electricity,26.5,2024,5.21,-0.2,-3.2,-2.1,,False,43.18,14.3,99,,,0,,0,4.6,,0,1.31,1.92,4
+dell,Dell,DELL,USA,tech|tech-hardware|electronics,242.9,2025,95.57,0.7,8.1,-1.9,3.1,True,5.28,3.1,11.2,,0.77,1,2,0,2.6,,0,1.3,1.42,5
+brookfield-renewable-partners,Brookfield Renewable Partners,BEP,Bermuda,electricity|renewable-energy|energy,23.0,2025,6.41,11.0,9.0,10.8,-48.5,False,1.53,14.7,99,2.13,-23.61,3,0,0,2.2,1,0,1.29,2.94,6
+hyundai,Hyundai,005380.KS,S. Korea,automakers|manufacturing,55.1,2025,129.53,6.2,8.5,4.6,-7.1,False,7.43,4.1,99,,-18.12,2,0,0,3.2,,0,1.27,2.44,5
+enbw-energie,EnBW Energie,EBK.DE,Germany,electricity|energy,22.8,2025,40.4,10.8,12.4,-12.4,-7.6,False,2.44,6.2,99,4.1,-11.83,3,0,0,2.6,0,0,1.27,3.02,6
+sumitomo-mitsui-trust,Sumitomo Mitsui Trust Holdings,8309.T,Japan,financial-services,29.2,2025,10.33,1.3,16.5,5.9,,False,,,,,,2,,,,,0,1.25,2.0,2
+gf-securities,GF Securities,000776.SZ,China,financial-services,22.7,2024,3.66,2.5,15.1,-10.3,,False,,,,,,2,,,,,0,1.25,2.0,2
+guardant-health,Guardant Health,GH,USA,healthcare,21.1,2025,0.98,27.9,32.9,29.8,-40.7,False,-42.52,102.8,99,5.39,-1.1,5,0,0,0.0,0,0,1.25,3.5,6
+bridgebio-pharma,BridgeBio Pharma,BBIO,USA,pharmaceuticals|biotech,17.3,2025,0.5,127.4,126.3,86.3,-2003.6,False,-145.89,6876.0,99,9.63,-2.59,5,0,0,0.0,0,0,1.25,3.5,6
+rivian,Rivian,RIVN,USA,electric-vehicles|automakers|manufacturing,16.0,2025,5.39,214.6,8.4,48.1,-78.9,False,-67.2,8456.4,99,8.2,-15.52,5,0,0,0.0,0,0,1.25,3.5,6
+digital-realty,Digital Realty,DLR,USA,internet|investment|reit|real-estate,63.0,2025,6.11,9.4,10.0,9.2,-19.1,False,29.17,32.6,99,3.96,-1.22,2,0,0,3.2,1,0,1.24,2.44,6
+evergy,Evergy,EVRG,USA,electricity|utilities|energy,19.9,2025,5.96,3.9,2.0,0.6,-8.4,False,14.95,4.3,99,0.89,-3.77,1,0,0,3.8,2,0,1.21,2.26,6
+royalty-pharma,Royalty Pharma,RPRX,UK,pharmaceuticals|biotech,40.8,2025,2.38,2.3,5.1,2.1,,False,55.68,61.9,99,2.02,,1,,0,3.0,1,0,1.19,1.9,5
+samsung-ct-corporation,Samsung C&T Corporation,028260.KS,S. Korea,construction|engineering,38.4,2025,28.33,0.4,-1.2,-6.1,3.6,True,,,,,2.33,0,2,,,,2,1.17,1.2,3
+tcl-technology-group-corporation,TCL Technology Group Corporation,000100.SZ,China,electronics|manufacturing,16.0,2024,22.92,16.0,-6.8,-3.3,,False,-2.4,13.1,99,,,2,,0,1.6,,0,1.17,2.32,4
+huaneng-power,Huaneng Power International,600011.SS,China,electricity|energy,17.9,2024,34.13,6.4,-5.0,2.5,,False,7.37,14.2,99,,,1,,0,2.8,,0,1.16,2.06,4
+glaukos,Glaukos,GKOS,USA,pharmaceuticals|biotech,15.2,2025,0.51,17.7,32.3,21.5,-15.6,False,-38.04,25.7,99,5.02,-0.15,4,0,0,0.8,0,0,1.16,3.16,6
+baidu,Baidu,BIDU,China,internet|tech,21.0,2025,18.45,2.4,1.1,1.0,5.7,False,,,,,-10.28,1,2,,,,0,1.08,1.5,3
+nan-ya-plastics,Nan Ya Plastics,1303.TW,Taiwan,chemicals,59.3,2025,8.32,-3.1,5.0,-10.5,7.1,True,2.49,23.4,10.68,0.0,0.84,0,2,0,1.8,3,0,1.06,1.16,6
+national-grid,National Grid,NGG,UK,electricity|utilities|energy,82.0,2025,23.75,5.6,-5.3,-0.7,-3.5,False,29.71,10.9,99,6.3,-3.11,1,0,0,4.0,0,0,1.05,1.9,6
+nintendo,Nintendo,7974.T,Japan,tech|tech-hardware|electronics|video-games|entertainment,65.4,2025,7.77,-8.6,-29.6,-17.7,15.0,False,,,,,-0.07,0,3,,,,0,1.0,0.8,3
+bombardier,Bombardier,BBD-B.TO,Canada,aerospace|manufacturing,23.8,2025,9.55,8.0,10.2,11.4,,False,,,99,,,2,,0,,,0,1.0,2.0,3
+samsung-electro-mechanics,Samsung Electro-Mechanics,009155.KS,S. Korea,electronics,19.8,2025,7.87,0.8,12.2,1.7,2.9,False,,,,,1.04,1,1,,,,1,1.0,1.6,3
+sk-group,SK Group,034730.KS,S. Korea,it-services|telecom,24.8,2025,85.33,2.5,0.4,-7.2,-4.9,False,2.15,6.8,99,0.6,-9.78,1,0,0,2.6,2,0,0.97,2.02,6
+sempra-energy,Sempra,SRE,USA,electricity|oil-gas|energy,51.9,2025,13.7,3.8,3.9,-1.7,-27.4,False,8.53,14.3,99,3.03,-11.66,1,0,0,2.8,1,0,0.91,1.86,6
+pacific-gas-and-electric,PG&E Corporation,PCG,USA,electricity|oil-gas|energy,31.0,2025,24.93,6.2,2.1,4.8,-14.1,False,9.72,7.5,99,6.16,-9.91,1,0,0,3.2,0,0,0.89,2.14,6
+western-digital,Western Digital,WDC,USA,electronics,111.5,2025,9.52,-10.7,-26.8,-20.3,-0.8,False,11.87,25.4,2.06,2.53,1.15,0,0,2,2.0,1,1,0.85,1.1,6
+lumentum,Lumentum,LITE,USA,tech|tech-hardware,50.7,2025,1.65,-0.4,21.0,-1.3,-3.8,False,,,,,-0.21,2,0,,,,0,0.83,1.8,3
+orsted,Ørsted,ORSTED.CO,Denmark,electricity|energy,28.8,2025,11.52,6.8,16.2,-15.4,-29.6,False,,,,,-16.96,2,0,,,,0,0.83,2.0,3
+ihi-corporation,IHI Corporation,7013.T,Japan,engineering,17.6,2025,10.72,-1.5,1.9,2.9,,False,8.51,14.0,99,,,0,,0,2.8,,0,0.8,1.56,4
+samsara,Samsara,IOT,USA,software|tech|tech-hardware,23.9,2025,1.25,,33.3,42.9,-4.8,False,-12.04,72.0,-1,,0.47,,0,5,0.0,,0,0.77,1.0,4
+take-2-interactive,Take-Two Interactive,TTWO,USA,tech|video-games|entertainment,42.3,2025,5.63,12.8,5.3,17.1,-3.5,False,-79.72,99.8,99,10.35,-0.51,3,0,0,0.0,0,0,0.75,2.3,6
+kepco,KEPCO,9503.T,Japan,electricity|utilities|energy,18.4,2025,27.66,-0.5,0.2,0.0,,False,13.71,15.9,99,4.52,,0,,0,3.0,0,0,0.75,1.6,5
+uniper,Uniper,UN0.DE,Germany,electricity|energy,16.8,2025,71.61,2.7,-1.2,-37.6,1.5,False,,,,,-11.11,1,1,,,,0,0.75,1.5,3
+axia-energia-sa,AXIA Energia SA,AXIA3.SA,Brazil,electricity|utilities|energy,19.7,2025,7.53,6.9,4.4,5.6,,False,-16.91,48.9,99,7.12,,2,,0,0.4,0,0,0.73,2.08,5
+air-products-and-chemicals,Air Products and Chemicals,APD,USA,chemicals,66.5,2025,12.04,6.3,-0.5,-1.8,-22.9,False,-3.66,43.5,99,0.0,-5.66,1,0,0,0.4,3,0,0.63,1.38,6
+hitachi,Hitachi,6501.T,Japan,engineering|conglomerate,153.5,2025,68.63,-2.9,10.2,-6.2,,False,,,,,,1,,,,,0,0.62,0.9,2
+chugai-pharmaceutical,Chugai Pharmaceutical,4519.T,Japan,pharmaceuticals|biotech,74.8,2025,8.04,1.1,7.9,-5.8,,False,,,,,,1,,,,,0,0.62,1.3,2
+lg-energy-solution,LG Energy Solution,373220.KS,S. Korea,electricity|energy|batteries,60.0,2025,16.46,2.3,-5.7,-6.7,-23.9,False,1.75,4.7,99,2.83,-7.42,0,0,0,2.6,1,0,0.62,1.32,6
+china-general-nuclear-power-group-cgn,China General Nuclear Power Group (CGN),003816.SZ,China,electricity|energy,36.7,2025,10.81,0.2,0.0,-3.4,,False,,,,,,1,,,,,0,0.62,1.5,2
+renesas-electronics,Renesas Electronics,6723.T,Japan,semiconductors|tech|tech-hardware|electronics,30.8,2025,8.83,5.5,0.2,-7.8,,False,,,,,,1,,,,,0,0.62,1.5,2
+coinbase,Coinbase,COIN,USA,internet|tech|financial-services,26.2,2025,7.18,-2.2,9.4,31.0,,False,,,,,,1,,,,,0,0.62,1.5,2
+canon,Canon,7751.T,Japan,tech|tech-hardware|electronics,26.1,2025,30.9,0.7,5.1,0.7,,False,,,,,,1,,,,,0,0.62,1.5,2
+z-holdings,LY Corporation,4689.T,Japan,internet,22.3,2025,13.27,3.8,7.1,2.3,,False,,,,,,1,,,,,0,0.62,1.5,2
+china-securities,China Securities (CSC Financial),601066.SS,China,financial-services,21.3,2024,2.92,8.2,-11.0,-14.2,,False,,,,,,1,,,,,0,0.62,1.5,2
+ibiden,Ibiden,4062.T,Japan,electronics,20.7,2025,2.66,-1.8,13.2,-5.4,,False,,,,,,1,,,,,0,0.62,1.5,2
+largan-precision,Largan Precision,3008.TW,Taiwan,electronics,16.9,2024,1.84,-1.5,17.9,3.1,,False,,,,,,1,,,,,0,0.62,1.5,2
+nippon-telegraph-and-telephone,NTT (Nippon Telegraph & Telephone),9432.T,Japan,telecom,87.2,2025,91.42,-3.8,3.5,-2.9,2.3,True,,,,,1.77,0,1,,,,1,0.58,0.7,3
+rubrik,Rubrik,RBRK,USA,software|tech|it-security,22.2,2025,1.31,,48.9,,2.4,False,,,,,0.14,,1,,,,0,0.57,1.0,2
+moderna,Moderna,MRNA,USA,pharmaceuticals|biotech,96.3,2025,1.94,19.3,-39.9,-53.4,-95.8,False,,,,,-2.14,1,0,,,,0,0.42,1.1,3
+microstrategy,"Strategy 
+ (MicroStrategy)",MSTR,USA,software|tech,27.4,2025,0.48,-0.1,3.0,-1.5,-8.6,False,,,,,-0.28,1,0,,,,0,0.42,1.5,3
+panasonic,Panasonic,6752.T,Japan,tech|tech-hardware|electronics,43.7,2025,56.42,-4.1,0.5,-2.4,1.8,True,,,,,0.36,0,1,,,,0,0.33,0.8,3
+stmicroelectronics,STMicroelectronics,STM,Switzerland,semiconductors|tech|tech-hardware|manufacturing,35.6,2025,11.8,2.9,-11.1,-9.9,2.8,False,,,,,0.12,0,1,,,,0,0.33,1.0,3
+intel,Intel,INTC,USA,semiconductors|tech|tech-hardware|manufacturing,287.0,2025,52.85,-7.5,-0.5,-5.7,-21.7,False,,,,,-1.72,0,0,,,,0,0.0,0.4,3
+sandisk,Sandisk,SNDK,USA,tech|tech-hardware,98.0,2025,8.92,,23.5,,-1.3,False,,,,,-0.12,,0,,,,0,0.0,0.6,2
+aflac,Aflac,AFL,USA,,59.4,2025,17.16,-5.0,-9.3,-4.2,,False,,,,,,0,,,,,0,0.0,0.8,2
+rwe,RWE,RWE.DE,Germany,electricity|energy,50.4,2025,20.71,4.2,-17.9,-20.5,-14.4,False,,,,,-11.79,0,0,,,,0,0.0,0.8,3
+exelon-corporation,Exelon Corporation,EXC,USA,electricity,46.4,2025,24.26,-6.0,5.3,8.3,-9.5,False,,,,,-4.91,0,0,,,,0,0.0,0.8,3
+eternal-zomato,Eternal (Zomato),ETERNAL.NS,India,internet|tech|food,40.4,2024,2.13,,67.7,64.3,,False,,,,,,,,,,,0,0.0,0.8,1
+revolution-medicines,Revolution Medicines,RVMD,USA,pharmaceuticals|biotech,39.4,2023,0.01,-30.6,-67.3,-35.4,-1427.3,False,,,,,-0.91,0,0,,,,0,0.0,1.0,3
+nanya-technology,Nanya Technology,2408.TW,Taiwan,semiconductors|tech|tech-hardware|electronics,33.9,2024,1.06,-8.8,11.6,-29.8,,False,,,,,,0,,,,,0,0.0,1.0,2
+roivant-sciences,Roivant Sciences,ROIV,UK,pharmaceuticals|biotech,31.7,2025,0.03,,-76.7,-19.3,-1638.8,False,,,,,-2.67,,0,,,,0,0.0,1.0,2
+hexagon,Hexagon AB,HEXA-B.ST,Sweden,scientific-instruments,27.4,2025,5.05,3.0,-13.1,-2.3,,False,,,99,,,0,,0,,,0,0.0,1.0,3
+z-ai,Z.AI,2513.HK,China,software|tech|artificial-intelligence,24.7,2025,0.1,,133.6,129.1,,False,,,,,,,,,,,0,0.0,1.0,1
+summit-therapeutics,Summit Therapeutics,SMMT,UK,pharmaceuticals|biotech,19.9,2022,0.0,-69.1,-61.1,-21.4,-5240.8,False,,,,,-0.21,0,0,,,,0,0.0,1.0,3
+hwatsing-technology,Hwatsing Technology,688120.SS,China,semiconductors|tech|tech-hardware|machinery|manufacturing,18.1,2024,0.47,,34.3,57.6,,False,,,,,,,,,,,0,0.0,1.0,1
+sichuan-biokin-pharmaceutical,Sichuan Biokin Pharmaceutical,688506.SS,China,pharmaceuticals|biotech,16.1,2024,0.8,,909.7,,,False,,,,,,,,,,,0,0.0,1.0,1
+kymera-therapeutics,Kymera Therapeutics,KYMR,USA,pharmaceuticals|biotech,15.8,2025,0.04,2.9,-16.7,-5.7,-404.3,False,,,,,-1.48,0,0,,,,0,0.0,1.0,3
+talen-energy,Talen Energy,TLN,USA,electricity|energy,15.7,2025,2.62,,26.6,,,False,,,,,,,,,,,0,0.0,1.0,1

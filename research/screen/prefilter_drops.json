@@ -1,0 +1,327 @@
+[
+{
+"slug": "spacex",
+"name": "SpaceX",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "anthropic",
+"name": "Anthropic",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "cxmt",
+"name": "CXMT",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "intel",
+"name": "Intel",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "petro-china",
+"name": "PetroChina",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "arm-holdings",
+"name": "Arm Holdings",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "hitachi",
+"name": "Hitachi",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "jio-platforms-limited",
+"name": "Jio Platforms Limited",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "sinopec",
+"name": "Sinopec",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "sandisk",
+"name": "Sandisk",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "moderna",
+"name": "Moderna",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "kioxia-holdings-corporation",
+"name": "KIOXIA Holdings Corporation",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "nippon-telegraph-and-telephone",
+"name": "NTT (Nippon Telegraph & Telephone)",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "adnoc-gas",
+"name": "ADNOC Gas",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "chugai-pharmaceutical",
+"name": "Chugai Pharmaceutical",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "nintendo",
+"name": "Nintendo",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "national-stock-exchange-of-india",
+"name": "National Stock Exchange of India",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "mitsubishi-electric",
+"name": "Mitsubishi Electric",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "aflac",
+"name": "Aflac",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "nucor",
+"name": "Nucor",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "medline",
+"name": "Medline",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "honeywell-aerospace",
+"name": "Honeywell Aerospace",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "lumentum",
+"name": "Lumentum",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "rwe",
+"name": "RWE",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "exelon-corporation",
+"name": "Exelon Corporation",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "panasonic",
+"name": "Panasonic",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "eternal-zomato",
+"name": "Eternal (Zomato)",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "revolution-medicines",
+"name": "Revolution Medicines",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "samsung-ct-corporation",
+"name": "Samsung C&T Corporation",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "china-general-nuclear-power-group-cgn",
+"name": "China General Nuclear Power Group (CGN)",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "stmicroelectronics",
+"name": "STMicroelectronics",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "nanya-technology",
+"name": "Nanya Technology",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "roivant-sciences",
+"name": "Roivant Sciences",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "china-international-capital-corporation",
+"name": "China International Capital Corporation",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "renesas-electronics",
+"name": "Renesas Electronics",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "sumitomo-mitsui-trust",
+"name": "Sumitomo Mitsui Trust Holdings",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "orsted",
+"name": "\u00d8rsted",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "microstrategy",
+"name": "Strategy \n (MicroStrategy)",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "nebius-group",
+"name": "Nebius Group",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "coinbase",
+"name": "Coinbase",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "canon",
+"name": "Canon",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "bending-spoons",
+"name": "Bending Spoons",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "cerebras-systems",
+"name": "Cerebras Systems",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "z-ai",
+"name": "Z.AI",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "coreweave",
+"name": "CoreWeave",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "moore-threads",
+"name": "Moore Threads",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "gf-securities",
+"name": "GF Securities",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "z-holdings",
+"name": "LY Corporation",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "rubrik",
+"name": "Rubrik",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "qnity-electronics",
+"name": "Qnity Electronics",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "china-securities",
+"name": "China Securities (CSC Financial)",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "baidu",
+"name": "Baidu",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "lg-electronics",
+"name": "LG Electronics",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "best-buy",
+"name": "Best Buy",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "ibiden",
+"name": "Ibiden",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "summit-therapeutics",
+"name": "Summit Therapeutics",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "samsung-electro-mechanics",
+"name": "Samsung Electro-Mechanics",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "hwatsing-technology",
+"name": "Hwatsing Technology",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "largan-precision",
+"name": "Largan Precision",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "uniper",
+"name": "Uniper",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "sichuan-biokin-pharmaceutical",
+"name": "Sichuan Biokin Pharmaceutical",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "kymera-therapeutics",
+"name": "Kymera Therapeutics",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "jio-financial-services",
+"name": "Jio Financial Services",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "talen-energy",
+"name": "Talen Energy",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+},
+{
+"slug": "china-national-uranium",
+"name": "China National Uranium",
+"reason": "revenue shrank over 4 years and FCF margin <= 5% (or < 4 years of data)"
+}
+]

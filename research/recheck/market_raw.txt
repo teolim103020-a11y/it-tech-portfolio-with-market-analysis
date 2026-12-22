@@ -1,0 +1,20 @@
+^GSPC      last 2026-12-10 close 7067.66 USD  | 2025-end 2025-12-31 6845.5 | YTD price +3.2%
+^SP500TR   last 2026-12-10 close 15887.98 USD  | 2025-end 2025-12-31 15220.4501953125 | YTD price +4.4%
+^KS11      last 2026-12-09 close 5260.88 KRW  | 2025-end 2025-12-30 4214.169921875 | YTD price +24.8%
+005930.KS  last 2026-12-09 close 182400.00 KRW  | 2025-end 2025-12-30 119900.0 | YTD price +52.1%
+000660.KS  last 2026-12-09 close 1229000.00 KRW  | 2025-end 2025-12-30 651000.0 | YTD price +88.8%
+MU         last 2026-12-10 close 719.52 USD  | 2025-end 2025-12-31 285.4100036621094 | YTD price +152.1%
+DELL       last 2026-12-10 close 333.45 USD  | 2025-end 2025-12-31 125.87999725341797 | YTD price +164.9%
+AMD        last 2026-12-10 close 412.00 USD  | 2025-end 2025-12-31 214.16000366210938 | YTD price +92.4%
+NVDA       last 2026-12-10 close 126.43 USD  | 2025-end 2025-12-31 186.5 | YTD price -32.2%
+NOW        last 2026-12-10 close 80.16 USD  | 2025-end 2025-12-31 153.19000244140625 | YTD price -47.7%
+ADBE       last 2026-12-10 close 199.39 USD  | 2025-end 2025-12-31 349.989990234375 | YTD price -43.0%
+NET        last 2026-12-10 close 335.23 USD  | 2025-end 2025-12-31 197.14999389648438 | YTD price +70.0%
+ORCL       last 2026-12-10 close 96.62 USD  | 2025-end 2025-12-31 194.91000366210938 | YTD price -50.4%
+CRWV       last 2026-12-10 close 44.10 USD  | 2025-end 2025-12-31 71.61000061035156 | YTD price -38.4%
+ANT        last 2026-12-10 116.53 (listed in 2026; first 2026-11-19 97.17)
+SPCX       last 2026-12-10 137.77 (listed in 2026; first 2026-06-12 160.95)
+MU since 1 Oct 2026-10-01 -34.4% | 2026 peak 2026-06-25 1213.56 now vs peak -40.7%
+005930.KS since 1 Oct 2026-10-01 -33.9% | 2026 peak 2026-06-18 362500.0 now vs peak -49.7%
+000660.KS since 1 Oct 2026-10-01 -33.0% | 2026 peak 2026-06-22 2919000.0 now vs peak -57.9%
+source example: {'url': 'https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1y&interval=1d&events=div%2Csplits&includeAdjustedClose=true', 'fetched_utc': '2026-12-10T19:06:13Z'}

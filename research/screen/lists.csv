@@ -1,0 +1,41 @@
+list,name,ticker,country,access,sector,mcap_bn,cagr5,g1,g3,fcf_margin3,op_margin,dil_pa,fcf_yield,total,vol1y,risk_score
+strong,Booking Holdings (Booking.com),BKNG,USA,US listing,internet,113.2,31.7,13.4,16.3,33.3,31.39,-4.68,8.03,4.74,,
+strong,Adobe,ADBE,USA,US listing,software,77.5,13.1,10.5,10.5,37.9,36.75,-2.69,12.71,4.4,,
+strong,MercadoLibre,MELI,Argentina,US listing,internet,71.9,48.7,39.1,40.0,34.4,10.39,0.37,14.99,4.34,,
+strong,Novo Nordisk,NVO,Denmark,US listing,healthcare,180.2,18.3,20.0,24.0,26.8,42.24,,5.15,4.33,,
+strong,Hermès,RMS.PA,France,Europe/other: check your broker (or a US OTC ADR),luxury-goods,139.4,19.1,19.1,14.7,26.8,42.34,0.0,3.75,4.25,,
+strong,Hong Kong Exchanges & Clearing,0388.HK,Hong Kong,offered by major Korean brokers,financials,58.6,7.0,36.6,12.1,76.8,,0.0,5.24,4.25,,
+strong,Intuit,INTU,USA,US listing,software,72.1,19.7,15.6,14.0,31.7,25.67,0.76,8.49,4.23,,
+strong,ASML,ASML,Netherlands,US listing,semiconductors,485.2,17.4,30.5,19.1,26.0,34.92,-1.51,2.68,4.2,,
+strong,Lam Research,LRCX,USA,US listing,semiconductors,224.6,12.9,23.7,2.3,28.3,32.32,-1.94,2.41,4.2,,
+strong,Airbnb,ABNB,USA,US listing,internet,109.7,29.4,10.3,13.4,38.9,25.63,,4.2,4.16,,
+strong,Mastercard,MA,USA,US listing,financials,577.4,16.5,16.4,13.8,49.8,58.86,,2.97,4.11,,
+strong,KLA,KLAC,USA,US listing,semiconductors,177.4,15.9,23.9,9.7,31.1,38.21,-2.82,2.11,4.1,,
+strong,QUALCOMM,QCOM,USA,US listing,semiconductors,163.9,13.5,13.7,0.1,28.4,28.59,-1.09,7.82,4.1,,
+strong,Deutsche Börse,DB1.DE,Germany,Europe/other: check your broker (or a US OTC ADR),financials,61.0,12.2,23.7,15.2,43.4,38.71,0.0,5.3,4.1,,
+strong,NetEase,NTES,China,US listing,tech,68.4,7.3,11.6,4.8,37.5,36.25,-0.91,10.39,4.07,,
+strong,Tencent,TCEHY,China,US listing,internet,396.5,7.8,18.8,10.1,30.4,36.88,-1.0,7.77,4.04,,
+strong,ServiceNow,NOW,USA,US listing,software,83.1,24.1,20.9,22.4,31.9,17.03,1.03,5.51,3.98,,
+strong,Arista Networks,ANET,USA,US listing,networking-hardware,240.2,31.2,28.6,27.1,44.6,47.19,0.66,1.77,3.94,,
+strong,Amphenol,APH,USA,US listing,electronics,182.3,21.8,51.7,22.3,16.7,25.84,0.33,2.4,3.93,,
+strong,Ferrari,RACE,Italy,US listing,automakers,70.2,14.6,20.8,15.4,23.4,28.88,-1.14,3.12,3.93,,
+risky,Advantest,6857.T,Japan,offered by major Korean brokers,semiconductors,120.7,15.2,61.9,15.0,15.1,29.51,0.0,1.48,3.8,77.7,4.45
+risky,Reddit,RDDT,USA,US listing,internet,18.1,46.3,69.2,49.4,23.9,24.0,,3.79,3.87,76.7,4.41
+risky,Robinhood,HOOD,USA,US listing,internet,62.8,25.3,51.6,48.8,31.2,47.13,,2.58,3.61,70.1,4.4
+risky,SK Hynix,000660.KS,S. Korea,Korea,semiconductors,672.7,18.1,49.8,24.1,11.7,51.95,0.58,2.67,3.35,94.7,4.4
+risky,Monolithic Power Systems,MPWR,USA,US listing,semiconductors,63.5,27.0,26.4,15.9,28.3,26.11,1.22,1.05,3.98,64.8,4.21
+risky,Hanwha Aerospace,012450.KS,S. Korea,Korea,aerospace,27.9,30.5,142.4,53.0,8.7,10.11,0.36,5.83,3.43,66.2,4.21
+risky,Datadog,DDOG,USA,US listing,software,63.6,41.5,27.7,26.9,30.0,3.71,,1.57,3.6,71.5,4.18
+risky,Roblox,RBLX,USA,US listing,video-games,50.0,26.3,35.8,30.0,16.8,-21.84,,2.71,3.32,76.0,4.13
+risky,AMD,AMD,USA,US listing,semiconductors,683.5,28.8,34.3,13.6,11.2,11.95,6.19,0.98,2.83,77.3,4.11
+risky,Okta,OKTA,USA,US listing,software,34.4,34.8,15.3,26.1,18.2,1.76,,2.16,3.19,71.9,4.04
+risky,Vertiv Holdings,VRT,USA,US listing,other,65.7,18.5,27.7,21.6,14.7,17.03,3.5,2.88,3.08,74.5,4.01
+risky,Lasertec,6920.T,Japan,offered by major Korean brokers,semiconductors,20.6,26.9,5.0,28.1,,47.5,-0.01,,3.4,80.7,3.99
+risky,Zscaler,ZS,USA,US listing,software,43.1,44.0,23.3,34.8,27.4,-0.68,2.9,1.88,3.16,75.3,3.97
+risky,Sea Limited,SE,Singapore,US listing,internet,42.8,39.3,36.4,22.6,17.1,10.09,9.86,10.54,3.7,51.0,3.95
+risky,AppLovin,APP,USA,US listing,software,145.0,18.4,16.4,24.8,49.5,72.12,,2.72,3.67,81.3,3.95
+risky,Bloom Energy,BE,USA,US listing,renewable-energy,53.7,20.6,37.3,19.1,-9.7,-4.17,12.09,0.11,1.69,112.6,3.93
+risky,Palantir,PLTR,USA,US listing,software,440.1,32.6,56.2,32.9,39.4,31.59,,0.48,3.72,60.4,3.9
+risky,Celestica,CLS,Canada,US listing,electronics,25.3,16.6,28.5,19.6,3.6,7.93,,1.81,2.88,82.8,3.88
+risky,Foxconn Industrial Internet,601138.SS,China,offered by major Korean brokers,networking-hardware,111.5,14.3,54.6,20.3,2.6,4.55,-0.02,-1.54,2.27,59.0,3.84
+risky,First Solar,FSLR,USA,US listing,renewable-energy,15.1,14.0,24.1,25.8,-2.7,30.29,0.0,7.84,3.31,54.6,3.77

@@ -1,0 +1,24 @@
+USD/KRW 1317.46 on 2026-12-04 (FRED DEXKOUS)
+
+=== C49 worked example: $380,000 of US-situs assets (e.g. US shares / US-domiciled ETFs), no deductions ===
+  tentative tax  $115,000  (= $70,800 + 34% x $130,000)
+  unified credit -$13,000
+  net US estate tax $102,000  = 26.8% of the US assets  ≈ ₩134M at 1317.46
+  Form 706-NA required (US-situs gross estate > $60,000); due 9 months after death
+
+=== Tax at other US-situs values ===
+  $   60,000: $        0  ( 0.0%)  ≈ ₩0M
+  $  100,000: $   10,800  (10.8%)  ≈ ₩14M
+  $  151,808: $   26,379  (17.4%)  ≈ ₩35M
+  $  250,000: $   57,800  (23.1%)  ≈ ₩76M
+  $  500,000: $  142,800  (28.6%)  ≈ ₩188M
+  $1,000,000: $  332,800  (33.3%)  ≈ ₩438M
+  $2,000,000: $  732,800  (36.6%)  ≈ ₩965M
+
+=== Does Korea give the money back? (art. 29 credit) ===
+  worldwide estate ₩601M: Korean tax before credit ₩0.0M, after US credit ₩0.0M; US tax ₩134M; net extra cost of holding US-situs assets ₩134M
+  worldwide estate ₩1,500M: Korean tax before credit ₩174.6M, after US credit ₩65.3M; US tax ₩134M; net extra cost of holding US-situs assets ₩25M
+  worldwide estate ₩3,000M: Korean tax before credit ₩737.2M, after US credit ₩606.9M; US tax ₩134M; net extra cost of holding US-situs assets ₩4M
+  (no spouse; all assets financial; filing credits applied; simplified art. 22/29 caps)
+
+=== Same money in non-US-situs vehicles (Irish UCITS ETF, Korea-listed ETF): US estate tax = $0 ===
