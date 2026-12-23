@@ -1,0 +1,65 @@
+USD/KRW 1317.46 (2026-12-04, FRED)
+core 42.0M | strong 21.0M = 10 x 2.10M | risky 7.0M = 5 x 1.40M
+caps: 5% 3.50M, 10% 7.00M, 25% 17.50M
+
+list    ticker      price            date        lot  min buy (won)  target   fits?
+strong  BKNG             151.58 USD 2026-12-10    1        199,701    2.1M  yes
+strong  ADBE             199.39 USD 2026-12-10    1        262,688    2.1M  yes
+strong  MELI           1,420.00 USD 2026-12-10    1      1,870,793    2.1M  yes
+strong  NVO               40.57 USD 2026-12-10    1         53,449    2.1M  yes
+strong  RMS.PA         1,195.00 EUR 2026-12-23    1      1,680,039    2.1M  yes
+strong  0388.HK          363.40 HKD 2026-12-10  100      6,109,712    2.1M  NO
+strong  INTU             275.83 USD 2026-12-23    1        363,395    2.1M  yes
+strong  ASML           1,247.01 USD 2026-12-10    1      1,642,886    2.1M  yes
+strong  LRCX             176.21 USD 2026-12-23    1        232,143    2.1M  yes
+strong  ABNB             183.59 USD 2026-12-23    1        241,866    2.1M  yes
+strong  MA               673.82 USD 2026-12-23    1        887,731    2.1M  yes
+strong  KLAC             136.17 USD 2026-12-23    1        179,399    2.1M  yes
+strong  QCOM             162.34 USD 2026-12-23    1        213,870    2.1M  yes
+strong  DB1.DE           322.20 EUR 2026-12-09    1        452,978    2.1M  yes
+strong  NTES             110.93 USD 2026-12-23    1        146,146    2.1M  yes
+strong  TCEHY             45.30 USD 2026-12-23    1         59,681    2.1M  yes
+strong  NOW               80.16 USD 2026-12-10    1        105,608    2.1M  yes
+strong  ANET             188.07 USD 2026-12-10    1        247,775    2.1M  yes
+strong  APH               73.26 USD 2026-12-10    1         96,517    2.1M  yes
+strong  RACE             399.76 USD 2026-12-10    1        526,668    2.1M  yes
+risky   6857.T        27,015.00 JPY 2026-12-10  100     21,985,065    1.4M  NO
+risky   RDDT              93.52 USD 2026-12-10    1        123,209    1.4M  yes
+risky   HOOD              69.20 USD 2026-12-10    1         91,168    1.4M  yes
+risky   000660.KS  1,229,000.00 KRW 2026-12-09    1      1,229,000    1.4M  yes
+risky   MPWR           1,289.46 USD 2026-12-10    1      1,698,812    1.4M  NO
+risky   012450.KS    722,000.00 KRW 2026-12-10    1        722,000    1.4M  yes
+risky   DDOG             174.41 USD 2026-12-10    1        229,778    1.4M  yes
+risky   RBLX              69.66 USD 2026-12-10    1         91,774    1.4M  yes
+risky   AMD              412.00 USD 2026-12-10    1        542,791    1.4M  yes
+risky   OKTA             196.28 USD 2026-12-10    1        258,591    1.4M  yes
+risky   VRT              170.46 USD 2026-12-10    1        224,574    1.4M  yes
+risky   6920.T        37,110.00 JPY 2026-12-10  100     30,200,472    1.4M  NO
+risky   ZS               262.33 USD 2026-12-10    1        345,609    1.4M  yes
+risky   SE                69.48 USD 2026-12-10    1         91,537    1.4M  yes
+risky   APP              438.37 USD 2026-12-10    1        577,535    1.4M  yes
+risky   BE               180.31 USD 2026-12-10    1        237,551    1.4M  yes
+risky   PLTR             180.87 USD 2026-12-10    1        238,289    1.4M  yes
+risky   CLS              198.40 USD 2026-12-10    1        261,384    1.4M  yes
+risky   601138.SS         37.53 CNY 2026-12-10  100        738,614    1.4M  yes
+risky   FSLR             140.74 USD 2026-12-10    1        185,419    1.4M  yes
+
+US estate tax: 
+  70M won = $53,133; $60,000 threshold = 79.0M won; tax now $0
+  if it grows to 1.5x, all US-situs: $79,699 -> tax $5,122
+  if it grows to 1.967x, all US-situs: $104,512 -> tax $12,154
+  if it grows to 3x, all US-situs: $159,398 -> tax $28,807
+
+Gift tax on 70M from a parent, no earlier gifts in 10 yrs:
+  adult 1.94M
+  minor 4.85M
+  adult, if the same parents already gave 500M in the last 10 yrs: 15.52M
+
+Fund type for the core (42M won, 7%/yr assumed, 10 yrs, after Korean tax):
+  VT   73.5M  5.76%/yr
+  IRL  71.6M  5.48%/yr
+  KR   74.3M  5.87%/yr
+
+Old simulation (500M, grade C) as multiples, rescaled:
+  index only: 1.75x -> 123M
+  old index+17 stocks mix: 1.67x -> 117M
